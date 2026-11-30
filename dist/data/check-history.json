@@ -10791,5 +10791,13 @@
     "outcome": "public_page_accessible",
     "evidence": "Проверена только публичная страница; проекты и выплаты не подтверждены",
     "url": "https://stafka.com/ge"
+  },
+  {
+    "record_id": "job-11756e1ac759",
+    "checked_at": "2026-11-30T09:28:01.104Z",
+    "outcome": "closed",
+    "method": "manual",
+    "evidence": "Ручная проверка 30.11.2026: пользователь видит сообщение Bolt о недоступности вакансии; независимый запрос исходной ссылки вернул HTTP 404. Исходная запись сохранена в архиве.",
+    "url": "https://bolt.eu/en/careers/positions/0ebabc4e-e4de-42ce-8d1f-0c594f99b117/"
   }
 ]

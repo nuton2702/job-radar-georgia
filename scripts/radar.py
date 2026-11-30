@@ -165,10 +165,26 @@ def wolt_detail(rec,client):
         return rec
     raise SourceError('No valid JobPosting data')
 
+def check_bolt_page(job,client):
+    """Check missing Bolt listings without treating network errors as closures."""
+    url=job.get('current_url') or job['url']
+    code,body=client.get(url)
+    if code in [404,410]:
+        return 'missing',f'Bolt direct posting HTTP {code}',url
+    if code!=200:
+        return 'unavailable',f'Bolt direct posting HTTP {code}; closure not confirmed',url
+    # Ignore scripts/templates: they may contain translations for every page state.
+    visible=re.sub(r'<(script|style|template)\b[^>]*>.*?</\1>', '', body, flags=re.S|re.I)
+    headings=' '.join(text(x) for x in re.findall(r'<h[1-3]\b[^>]*>(.*?)</h[1-3]>',visible,re.S|re.I))
+    if re.search(r'\b(?:this\s+)?(?:job|position|vacancy)(?:\s+opening)?\s+(?:is\s+)?(?:no longer available|no longer open|not available|has been filled|has been closed)|\b(?:job|position|vacancy)\s+(?:not found|closed)',headings,re.I):
+        return 'closed','Bolt explicitly reports closure in page heading: '+headings[:500],url
+    return 'unavailable','Bolt posting absent from list; page has no unambiguous closure notice',url
+
 def apply_result(record,outcome,at,evidence,url,history,min_hours=12):
     record['last_checked_at']=at
     if outcome=='verified':
         record.update(status='verified',last_verified_at=at,missing_since=None,missing_count=0)
+    elif outcome=='closed':record['status']='closed'
     elif outcome=='missing':
         first=record.get('missing_since') or at
         count=record.get('missing_count',0)+1
@@ -259,6 +275,13 @@ def run(data_dir, client=None, at=None):
         if src and src['id'] in success and src['adapter'] in ['lever','workable'] and src.get('complete_list',src['adapter']=='lever'):
             # Full successfully parsed API list can establish repeated absence.
             apply_result(job,'missing',at,'Not in complete official published list',src['url'],history,cfg['closure_min_hours'])
+        elif src and src['adapter']=='bolt' and job.get('external_id'):
+            try:
+                outcome,evidence,url=check_bolt_page(job,client)
+                apply_result(job,outcome,at,evidence,url,history,cfg['closure_min_hours'])
+                if outcome in ['closed','missing']:job.pop('verification_blocker',None)
+            except SourceError as e:
+                apply_result(job,'unavailable',at,str(e),job['url'],history)
         elif src and src['id'] in success and src['adapter']=='wolt' and job.get('external_id') and not any(r['external_id']==job['external_id'] for r in found):
             try:
                 code,_=client.get(job.get('current_url') or job['url'])

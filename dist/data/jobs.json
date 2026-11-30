@@ -15,21 +15,22 @@
     "source": "bolt.eu",
     "url": "https://bolt.eu/en/careers/positions/0ebabc4e-e4de-42ce-8d1f-0c594f99b117/",
     "priority": "A",
-    "notes": "На Bolt на отдельной карточке некорректная метка Full time; в заголовке и подробном описании part-time. Работодатель через местного партнёра.",
-    "status": "needs_review",
+    "notes": "На Bolt на отдельной карточке некорректная метка Full time; в заголовке и подробном описании part-time. Работодатель через местного партнёра.\nРучная проверка 30.11.2026: пользователь видит сообщение Bolt о недоступности вакансии; независимый запрос исходной ссылки вернул HTTP 404. Исходная запись сохранена в архиве.",
+    "status": "closed",
     "source_status": "Открыто: есть в официальном списке",
     "source_sheet": "02 Part-time Тбилиси",
     "source_manual_checked_on": "2026-11-21",
     "first_seen_at": null,
     "published_at": "2026-11-13T00:00:00.000Z",
-    "last_checked_at": "2026-11-30T06:00:48+00:00",
+    "last_checked_at": "2026-11-30T09:28:01.104Z",
     "last_verified_at": "2026-11-27T06:00:43+00:00",
     "history": [],
     "last_check_result": {
       "record_id": "job-11756e1ac759",
-      "checked_at": "2026-11-30T06:00:48+00:00",
-      "outcome": "unavailable",
-      "evidence": "No matching specific opening in connected sources; original record retained",
+      "checked_at": "2026-11-30T09:28:01.104Z",
+      "outcome": "closed",
+      "method": "manual",
+      "evidence": "Ручная проверка 30.11.2026: пользователь видит сообщение Bolt о недоступности вакансии; независимый запрос исходной ссылки вернул HTTP 404. Исходная запись сохранена в архиве.",
       "url": "https://bolt.eu/en/careers/positions/0ebabc4e-e4de-42ce-8d1f-0c594f99b117/"
     },
     "current_source": {
@@ -56,7 +57,9 @@
     "match_status": "matched",
     "missing_since": null,
     "missing_count": 0,
-    "verification_blocker": "No matching specific opening in connected sources; original record retained"
+    "manual_status": "closed",
+    "manual_reviewed_at": "2026-11-30T09:28:01.104Z",
+    "manual_review_evidence": "Ручная проверка 30.11.2026: пользователь видит сообщение Bolt о недоступности вакансии; независимый запрос исходной ссылки вернул HTTP 404. Исходная запись сохранена в архиве."
   },
   {
     "id": "job-36edd1e60102",
