@@ -81,6 +81,14 @@ def public_page(src,client):
     src['_observation']={'page_title':text(title[1]),'content_hash':uid(text(clean)),'url':src['url'],'evidence':'Public page only; projects, country eligibility, rates and payouts NOT verified'}
     return []
 
+def jobsge_missing_detail(status,body):
+    """Recognize a removed posting, not a generic empty/error response."""
+    from radar import text
+    if status in (404,410):return True
+    if status!=200:return False
+    clean=text(re.sub(r'<(script|style)\b[^>]*>.*?</\1>','',body,flags=re.S|re.I))
+    return bool(re.search(r'Ad title:\s*Provided By:\s*Published:\s*/\s*Deadline:\s*(?:All Jobs|⬅|$)',clean))
+
 def jobsge(src,client):
     from radar import SourceError,make_record,text
     from urllib.parse import parse_qs,urlsplit
@@ -120,13 +128,16 @@ def jobsge(src,client):
         url=urljoin(src['url'],'?view=jobs&id='+id)
         try:
             status,detail=client.get(url)
-            src['_record_results'][id]={'outcome':'missing' if status in (404,410) else 'unavailable','evidence':f'Absent from all {total} current listing pages; direct page HTTP {status}', 'url':url}
+            src['_record_results'][id]={'outcome':'missing' if jobsge_missing_detail(status,detail) else 'unavailable','evidence':f'Absent from all {total} current listing pages; direct page HTTP {status}; empty posting={jobsge_missing_detail(status,detail)}', 'url':url}
         except SourceError as e:
             src['_record_results'][id]={'outcome':'unavailable','evidence':str(e),'url':url}
     for id in ordered:
         title,company,url,published,deadline=candidates[id]
         try:
             status,detail=client.get(url)
+            if jobsge_missing_detail(status,detail):
+                src['_record_results'][id]={'outcome':'missing','evidence':f'Jobs.ge posting removed or empty; HTTP {status}','url':url}
+                continue
             if status!=200:raise SourceError(f'Detail HTTP {status}')
             clean=text(re.sub(r'<(script|style)\b[^>]*>.*?</\1>','',detail,flags=re.S|re.I))
             if not all(x in clean for x in ['Ad title:','Provided By:','Deadline:']) or title.casefold() not in clean.casefold() or company.casefold() not in clean.casefold():

@@ -57,7 +57,7 @@ class HttpClient:
         p=urlsplit(url);origin=f'{p.scheme}://{p.netloc}'
         if origin not in self.robots:
             status,body=self.raw(origin+'/robots.txt')
-            if status==404:body='User-agent: *\nAllow: /'
+            if status in (404,410):body='User-agent: *\nAllow: /'
             elif status!=200:raise SourceError(f'robots unavailable: HTTP {status}')
             rp=RobotFileParser();rp.parse(body.splitlines());self.robots[origin]=rp
         if not self.robots[origin].can_fetch(UA,url):raise SourceError('robots disallows retrieval')
