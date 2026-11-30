@@ -11423,5 +11423,82 @@
     "outcome": "public_page_accessible",
     "evidence": "Проверена только публичная страница; проекты и выплаты не подтверждены",
     "url": "https://stafka.com/ge"
+  },
+  {
+    "record_id": "job-3aee2bef674a",
+    "checked_at": "2026-11-30T10:11:06+00:00",
+    "outcome": "unavailable",
+    "evidence": "Direct posting HTTP 410; source list healthy=False",
+    "url": "https://jobs.ge/en/?view=jobs&id=766787"
+  },
+  {
+    "record_id": "job-3aee2bef674a",
+    "checked_at": "2026-11-30T10:11:06+00:00",
+    "outcome": "closed",
+    "evidence": "30.11.2026: пользователь предоставила снимок пустой карточки jobs.ge 766787. Запись убрана из основного списка по ручной проверке. HTTP 410 всего сайта не использован как доказательство закрытия.",
+    "url": "https://jobs.ge/en/?view=jobs&id=766787"
+  },
+  {
+    "record_id": "job-e1b5328e7a83",
+    "checked_at": "2026-11-30T10:11:06+00:00",
+    "outcome": "unavailable",
+    "evidence": "Direct posting HTTP 410; source list healthy=False",
+    "url": "https://jobs.ge/en/?view=jobs&id=766749"
+  },
+  {
+    "record_id": "job-02e4719170ae",
+    "checked_at": "2026-11-30T10:11:06+00:00",
+    "outcome": "unavailable",
+    "evidence": "Direct posting HTTP 410; source list healthy=False",
+    "url": "https://jobs.ge/en/?view=jobs&id=768110"
+  },
+  {
+    "record_id": "job-3b78b937a9cc",
+    "checked_at": "2026-11-30T10:11:06+00:00",
+    "outcome": "unavailable",
+    "evidence": "Direct posting HTTP 410; source list healthy=False",
+    "url": "https://jobs.ge/en/?view=jobs&id=765175"
+  },
+  {
+    "record_id": "job-ecb0946c9de3",
+    "checked_at": "2026-11-30T10:11:06+00:00",
+    "outcome": "unavailable",
+    "evidence": "Direct posting HTTP 410; source list healthy=False",
+    "url": "https://jobs.ge/en/?view=jobs&id=765333"
+  },
+  {
+    "record_id": "job-5de32b8f363c5aab",
+    "checked_at": "2026-11-30T10:11:06+00:00",
+    "outcome": "closed",
+    "evidence": "Workable redirects this specific posting to not_found=true",
+    "url": "https://apply.workable.com/j/C763FC5D0A"
+  },
+  {
+    "record_id": "job-77d3a33a9cb12012",
+    "checked_at": "2026-11-30T10:11:06+00:00",
+    "outcome": "unavailable",
+    "evidence": "Direct posting HTTP 410; source list healthy=False",
+    "url": "https://jobs.ge/en/?view=jobs&id=769382"
+  },
+  {
+    "record_id": "job-95875d2f3f81c582",
+    "checked_at": "2026-11-30T10:11:06+00:00",
+    "outcome": "unavailable",
+    "evidence": "Direct posting HTTP 410; source list healthy=False",
+    "url": "https://jobs.ge/en/?view=jobs&id=767014"
+  },
+  {
+    "record_id": "job-3a6e9e3e0369d25d",
+    "checked_at": "2026-11-30T10:11:06+00:00",
+    "outcome": "missing",
+    "evidence": "Direct posting HTTP 404; source list healthy=True",
+    "url": "https://cooperation.pharmbills.com/openings/data-entry-georgia-remote"
+  },
+  {
+    "record_id": "job-dae1319bc3e9f493",
+    "checked_at": "2026-11-30T10:11:06+00:00",
+    "outcome": "unavailable",
+    "evidence": "Direct posting HTTP 410; source list healthy=False",
+    "url": "https://jobs.ge/en/?view=jobs&id=770813"
   }
 ]

@@ -1,0 +1,85 @@
+{
+  "checked_at": "2026-11-30T10:11:06+00:00",
+  "results": [
+    {
+      "id": "job-3aee2bef674a",
+      "company": "Big Click / Zip To Zip Moving",
+      "title": "Customer Service Representative",
+      "outcome": "unavailable",
+      "evidence": "Direct posting HTTP 410; source list healthy=False",
+      "url": "https://jobs.ge/en/?view=jobs&id=766787"
+    },
+    {
+      "id": "job-e1b5328e7a83",
+      "company": "WayPoint B2B",
+      "title": "Customer Service Representative",
+      "outcome": "unavailable",
+      "evidence": "Direct posting HTTP 410; source list healthy=False",
+      "url": "https://jobs.ge/en/?view=jobs&id=766749"
+    },
+    {
+      "id": "job-02e4719170ae",
+      "company": "Synchronic",
+      "title": "English Speaking Customer Service Representative",
+      "outcome": "unavailable",
+      "evidence": "Direct posting HTTP 410; source list healthy=False",
+      "url": "https://jobs.ge/en/?view=jobs&id=768110"
+    },
+    {
+      "id": "job-3b78b937a9cc",
+      "company": "Proxied / Anosim",
+      "title": "Customer Support Representative",
+      "outcome": "unavailable",
+      "evidence": "Direct posting HTTP 410; source list healthy=False",
+      "url": "https://jobs.ge/en/?view=jobs&id=765175"
+    },
+    {
+      "id": "job-ecb0946c9de3",
+      "company": "Maxxed",
+      "title": "Customer Support Agent (games / crypto)",
+      "outcome": "unavailable",
+      "evidence": "Direct posting HTTP 410; source list healthy=False",
+      "url": "https://jobs.ge/en/?view=jobs&id=765333"
+    },
+    {
+      "id": "job-5de32b8f363c5aab",
+      "company": "SupportYourApp",
+      "title": "(English C1) Technical Support Consultant, VPS & Trading (remote)",
+      "outcome": "closed",
+      "evidence": "Workable redirects this specific posting to not_found=true",
+      "url": "https://apply.workable.com/j/C763FC5D0A"
+    },
+    {
+      "id": "job-77d3a33a9cb12012",
+      "company": "Wayzen",
+      "title": "Customer Support Specialist",
+      "outcome": "unavailable",
+      "evidence": "Direct posting HTTP 410; source list healthy=False",
+      "url": "https://jobs.ge/en/?view=jobs&id=769382"
+    },
+    {
+      "id": "job-95875d2f3f81c582",
+      "company": "Geo Dispatch",
+      "title": "English Speaking Customer Service Representative",
+      "outcome": "unavailable",
+      "evidence": "Direct posting HTTP 410; source list healthy=False",
+      "url": "https://jobs.ge/en/?view=jobs&id=767014"
+    },
+    {
+      "id": "job-3a6e9e3e0369d25d",
+      "company": "Pharmbills",
+      "title": "Data Entry",
+      "outcome": "missing",
+      "evidence": "Direct posting HTTP 404; source list healthy=True",
+      "url": "https://cooperation.pharmbills.com/openings/data-entry-georgia-remote"
+    },
+    {
+      "id": "job-dae1319bc3e9f493",
+      "company": "Galleria Tbilisi",
+      "title": "Customer Service Specialist",
+      "outcome": "unavailable",
+      "evidence": "Direct posting HTTP 410; source list healthy=False",
+      "url": "https://jobs.ge/en/?view=jobs&id=770813"
+    }
+  ]
+}

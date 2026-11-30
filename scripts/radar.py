@@ -29,7 +29,7 @@ def atomic(path, value):
 
 class SourceError(Exception): pass
 class HttpClient:
-    def __init__(self, hosts=None): self.robots={};self.last={};self.hosts=set(hosts or ['careers.wolt.com','api.lever.co','boards-api.greenhouse.io'])
+    def __init__(self, hosts=None): self.robots={};self.last={};self.final_urls={};self.hosts=set(hosts or ['careers.wolt.com','api.lever.co','boards-api.greenhouse.io'])
     def raw(self,url):
         for attempt in range(3):
             try:
@@ -48,6 +48,7 @@ class HttpClient:
         try:
             with urlopen(Request(url,headers={'User-Agent':UA,'Accept':'application/json,text/html;q=0.9'}),timeout=25) as r:
                 if urlsplit(r.url).hostname not in self.hosts:raise SourceError('Unexpected redirect')
+                self.final_urls[url]=r.url
                 data=r.read(12_000_001)
                 if len(data)>12_000_000: raise SourceError('Response exceeds safety limit')
                 return r.status,data.decode('utf-8')
@@ -200,7 +201,7 @@ def run(data_dir, client=None, at=None):
     d=Path(data_dir);at=at or now_iso()
     jobs=load(d/'jobs.json');platforms=load(d/'platforms.json');projects=load(d/'projects.json');history=load(d/'check-history.json');cfg=load(d/'search-config.json');sources=load(d/'sources.json');status=load(d/'update-status.json')
     from adapters import bolt,workable,telus,public_page,jobsge,pharmbills,concentrix
-    client=client or HttpClient({urlsplit(s['url']).hostname for s in sources if s.get('enabled')})
+    client=client or HttpClient({urlsplit(s['url']).hostname for s in sources if s.get('enabled')} | {'apply.workable.com','careers.wolt.com','cooperation.pharmbills.com'})
     status.update(last_run_at=at,last_run_outcome='running',last_run_event=os.environ.get('GITHUB_EVENT_NAME','local'),last_run_id=os.environ.get('GITHUB_RUN_ID'));
     if os.environ.get('GITHUB_EVENT_NAME')=='schedule':status['last_scheduled_attempt_at']=at
     atomic(d/'update-status.json',status)
@@ -272,6 +273,13 @@ def run(data_dir, client=None, at=None):
         specific=(src or {}).get('_record_results',{}).get(job.get('external_id'))
         if specific:
             apply_result(job,specific['outcome'],at,specific['evidence'],specific['url'],history,cfg['closure_min_hours']);continue
+        if src and src.get('adapter') in ['jobsge','workable','pharmbills','wolt']:
+            from posting_checks import check_posting
+            outcome,evidence,url=check_posting(job,src,client,src['id'] in success)
+            apply_result(job,outcome,at,evidence,url,history,cfg['closure_min_hours'])
+            if outcome=='unavailable':job['verification_blocker']=evidence
+            else:job.pop('verification_blocker',None)
+            continue
         if src and src['id'] in success and src['adapter'] in ['lever','workable'] and src.get('complete_list',src['adapter']=='lever'):
             # Full successfully parsed API list can establish repeated absence.
             apply_result(job,'missing',at,'Not in complete official published list',src['url'],history,cfg['closure_min_hours'])
