@@ -1,6 +1,6 @@
 {
-  "last_database_update": "2026-11-30T09:29:01+00:00",
-  "last_run_at": "2026-11-30T09:28:27+00:00",
+  "last_database_update": "2026-11-30T09:33:35+00:00",
+  "last_run_at": "2026-11-30T09:32:55+00:00",
   "automation_enabled": true,
   "source_manual_updated_on": "2026-11-21",
   "imported_jobs": 19,
@@ -169,7 +169,7 @@
       "status": "error",
       "name": "Jobs.ge",
       "scope": "Текущий список + проверка объявления; до 40 релевантных страниц за запуск; отсутствие не закрывает вакансию",
-      "error": "robots unavailable: HTTP 410"
+      "error": "HTTP 410"
     },
     {
       "source_id": "concentrix",
@@ -234,7 +234,7 @@
   "schedule_configured": true,
   "scheduled_run_confirmed": true,
   "last_run_event": "push",
-  "last_run_id": "46390827578",
+  "last_run_id": "46391549013",
   "last_scheduled_attempt_at": "2026-11-29T22:16:08+00:00",
   "last_scheduled_completed_at": "2026-11-29T22:16:48+00:00",
   "last_scheduled_run_id": "46316821479"
