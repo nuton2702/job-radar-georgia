@@ -225,6 +225,7 @@ def run(data_dir, client=None, at=None):
         except (SourceError,KeyError,ValueError,TypeError) as e:reports.append(dict(source_id=src['id'],status='error',name=src.get('company',src['id']),scope=src.get('scope',''),error=str(e)))
     updated=set();seen=set()
     for rec in found:
+        if canonical(rec['url']) in {canonical(u) for u in cfg.get('excluded_posting_urls',[])}:continue
         blocked_language=language_blocker(rec,cfg)
         match=classify(copy.deepcopy(rec),cfg)
         # Existing records still get availability checks even when preferences change.
@@ -263,6 +264,8 @@ def run(data_dir, client=None, at=None):
             apply_result(existing,'verified',at,rec['evidence'],rec['url'],history)
         updated.add(existing['id'])
     for job in jobs:
+        if canonical(job['url']) in {canonical(u) for u in cfg.get('excluded_posting_urls',[])}:
+            apply_result(job,'excluded',at,'Excluded by user: hockey role does not fit',job['url'],history);continue
         if job['company'].lower() in [x.lower() for x in cfg['excluded_employers']]:
             apply_result(job,'excluded',at,'Employer excluded by configuration',job['url'],history);continue
         if job['id'] in updated:continue

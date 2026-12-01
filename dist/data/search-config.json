@@ -134,5 +134,8 @@
   "allowed_entry_level_titles": [
     "support manager – junior",
     "support manager - junior"
+  ],
+  "excluded_posting_urls": [
+    "https://www.hr.ge/en/announcement/502710/spetsialist-po-razmetke-khokkeynykh-matchey"
   ]
 }
