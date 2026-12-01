@@ -1,6 +1,6 @@
 {
-  "last_database_update": "2026-12-01T08:59:32+00:00",
-  "last_run_at": "2026-12-01T08:58:48+00:00",
+  "last_database_update": "2026-12-01T15:09:58+00:00",
+  "last_run_at": "2026-12-01T15:08:45+00:00",
   "automation_enabled": true,
   "source_manual_updated_on": "2026-11-21",
   "imported_jobs": 19,
@@ -10,7 +10,7 @@
     {
       "source_id": "wolt",
       "status": "ok",
-      "returned": 8,
+      "returned": 7,
       "name": "Wolt",
       "scope": "Официальный список и JobPosting; только доступные на странице позиции",
       "observation": null,
@@ -28,7 +28,7 @@
     {
       "source_id": "bolt",
       "status": "ok",
-      "returned": 185,
+      "returned": 183,
       "name": "Bolt",
       "scope": "Поиск и проверка конкретных вакансий; отсутствие в списке не закрывает запись",
       "observation": null,
@@ -46,7 +46,7 @@
     {
       "source_id": "supportyourapp",
       "status": "ok",
-      "returned": 71,
+      "returned": 70,
       "name": "SupportYourApp",
       "scope": "Публичный список Workable; отсутствие не подтверждает закрытие",
       "observation": null,
@@ -95,7 +95,7 @@
       "scope": "Только доступность публичной страницы. Поиск и проверка отдельных предложений НЕ подключены.",
       "observation": {
         "page_title": "Earn Money Training AI — Remote Projects for Experts | Mindrift AI Training Jobs Remote Work",
-        "content_hash": "b250d7419c032e65",
+        "content_hash": "9cf340cc5ad9bdbb",
         "url": "https://mindrift.ai/apply",
         "evidence": "Public page only; projects, country eligibility, rates and payouts NOT verified"
       },
@@ -109,7 +109,7 @@
       "scope": "Только доступность публичной страницы. Поиск и проверка отдельных предложений НЕ подключены.",
       "observation": {
         "page_title": "Open Freelance Projects | OneForma",
-        "content_hash": "541c768bde8d8ec7",
+        "content_hash": "fb449a0756b4bf0b",
         "url": "https://www.oneforma.com/projects/",
         "evidence": "Public page only; projects, country eligibility, rates and payouts NOT verified"
       },
@@ -224,17 +224,65 @@
       "name": "VOKI Games",
       "scope": "Список наблюдения работодателей. Проверка доступности карьерной страницы при каждом запуске; автоматическое извлечение новых вакансий пока не подключено. На 24.11.2026 robots.txt запрещает чтение; необходим ручной просмотр.",
       "error": "robots disallows retrieval"
+    },
+    {
+      "source_id": "tp-georgia",
+      "status": "ok",
+      "returned": 2,
+      "name": "TP Georgia",
+      "scope": "Официальный каталог: карточки JobPosting, форма отклика и срок подачи; ошибки не закрывают вакансии.",
+      "observation": null,
+      "discovery": null
+    },
+    {
+      "source_id": "tp-georgia",
+      "status": "detail_error",
+      "url": "https://tp-georgia.softgarden.io/job/64298168/Deutschsprachige-r-Kundenexpert-in-Finance-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%97%E1%83%90-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%A1%E1%83%90%E1%83%AE%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A2%E1%83%98?jobDbPVId=291698596&l=en",
+      "error": "No application action"
+    },
+    {
+      "source_id": "tp-georgia",
+      "status": "detail_error",
+      "url": "https://tp-georgia.softgarden.io/job/68568532/Deutschsprachige-r-Operations-Customer-Expert-Volkswagen-FS-Kutaisi-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%97%E1%83%90-%E1%83%9D%E1%83%9E%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A2%E1%83%98-%E1%83%A5%E1%83%A3%E1%83%97%E1%83%90%E1%83%98%E1%83%A1%E1%83%98?jobDbPVId=291698516&l=en",
+      "error": "No application action"
+    },
+    {
+      "source_id": "tp-georgia",
+      "status": "detail_error",
+      "url": "https://tp-georgia.softgarden.io/job/66741861/Deutschsprachige-r-Operations-Customer-Expert-Volkswagen-FS-Tbilisi-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%97%E1%83%90-%E1%83%9D%E1%83%9E%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A2%E1%83%98-%E1%83%97%E1%83%91%E1%83%98%E1%83%9A%E1%83%98%E1%83%A1%E1%83%98?jobDbPVId=291698376&l=en",
+      "error": "No application action"
+    },
+    {
+      "source_id": "tp-georgia",
+      "status": "detail_error",
+      "url": "https://tp-georgia.softgarden.io/job/68521737/TP-Tbilisi-German-Language-Academy-TP-%E1%83%97%E1%83%91%E1%83%98%E1%83%9A%E1%83%98%E1%83%A1%E1%83%98%E1%83%A1-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%98-%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1-%E1%83%90%E1%83%99%E1%83%90%E1%83%93%E1%83%94%E1%83%9B%E1%83%98%E1%83%90?jobDbPVId=291545346&l=en",
+      "error": "No application action"
+    },
+    {
+      "source_id": "tp-georgia",
+      "status": "detail_error",
+      "url": "https://tp-georgia.softgarden.io/job/68543562/TP-Kutaisi-German-Language-Academy-TP-%E1%83%A5%E1%83%A3%E1%83%97%E1%83%90%E1%83%98%E1%83%A1%E1%83%98%E1%83%A1-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%98-%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1-%E1%83%90%E1%83%99%E1%83%90%E1%83%93%E1%83%94%E1%83%9B%E1%83%98%E1%83%90?jobDbPVId=290974185&l=en",
+      "error": "No application action"
+    },
+    {
+      "source_id": "reviewed-postings",
+      "status": "ok",
+      "returned": 1,
+      "name": "Проверенные объявления",
+      "scope": "Повторная проверка конкретных найденных вручную объявлений SOFTSWISS; автоматический поиск по всему каталогу пока не подключён.",
+      "observation": null,
+      "discovery": null
     }
   ],
-  "new_jobs": 0,
-  "checked_jobs": 29,
-  "verified_jobs": 11,
-  "total_jobs": 29,
-  "coverage_note": "Поиск: Wolt, Welo Data, Bolt, RWS TrainAI, SupportYourApp, TELUS Digital AI, Jobs.ge, Concentrix, COLIBRIX ONE, Pharmbills. Общие страницы платформ не подтверждают проекты. Ограничения и ошибки — в результатах источников.",
+  "new_jobs": 3,
+  "checked_jobs": 32,
+  "verified_jobs": 14,
+  "total_jobs": 32,
+  "coverage_note": "Поиск: Wolt, Welo Data, Bolt, RWS TrainAI, SupportYourApp, TELUS Digital AI, Jobs.ge, Concentrix, COLIBRIX ONE, Pharmbills, TP Georgia, Проверенные объявления. Общие страницы платформ не подтверждают проекты. Ограничения и ошибки — в результатах источников.",
   "schedule_configured": true,
   "scheduled_run_confirmed": true,
-  "last_run_event": "schedule",
-  "last_run_id": "46611945541",
+  "last_run_event": "push",
+  "last_run_id": "46675489945",
   "last_scheduled_attempt_at": "2026-12-01T08:58:48+00:00",
   "last_scheduled_completed_at": "2026-12-01T08:59:32+00:00",
   "last_scheduled_run_id": "46611945541"
