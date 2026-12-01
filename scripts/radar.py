@@ -103,7 +103,7 @@ def classify(item,cfg):
     known=languages(title)
     if known and not set(known).intersection(cfg['languages']):return None
     senior=bool(re.search(r'\b(senior|lead|manager|head|director|principal)\b',title))
-    if senior and cfg.get('exclude_senior_titles',True):return None
+    if senior and cfg.get('exclude_senior_titles',True) and title not in cfg.get('allowed_entry_level_titles',[]):return None
     fmt=item.get('work_format','Unknown')
     if fmt!='Unknown' and fmt not in cfg['formats']:return None
     employment=item.get('employment_type','Уточнить')
@@ -201,7 +201,8 @@ def run(data_dir, client=None, at=None):
     d=Path(data_dir);at=at or now_iso()
     jobs=load(d/'jobs.json');platforms=load(d/'platforms.json');projects=load(d/'projects.json');history=load(d/'check-history.json');cfg=load(d/'search-config.json');sources=load(d/'sources.json');status=load(d/'update-status.json')
     from adapters import bolt,workable,telus,public_page,jobsge,pharmbills,concentrix
-    client=client or HttpClient({urlsplit(s['url']).hostname for s in sources if s.get('enabled')} | {'apply.workable.com','careers.wolt.com','cooperation.pharmbills.com'})
+    from curated_sources import softgarden,curated
+    client=client or HttpClient({urlsplit(s['url']).hostname for s in sources if s.get('enabled')} | {urlsplit(p['url']).hostname for s in sources if s.get('enabled') for p in s.get('postings',[])} | {'apply.workable.com','careers.wolt.com','cooperation.pharmbills.com'})
     status.update(last_run_at=at,last_run_outcome='running',last_run_event=os.environ.get('GITHUB_EVENT_NAME','local'),last_run_id=os.environ.get('GITHUB_RUN_ID'));
     if os.environ.get('GITHUB_EVENT_NAME')=='schedule':status['last_scheduled_attempt_at']=at
     atomic(d/'update-status.json',status)
@@ -211,7 +212,7 @@ def run(data_dir, client=None, at=None):
         try:
             src['_config']=cfg
             src['_existing_ids']=[dict(parse_qsl(urlsplit(j['url']).query)).get('id','') for j in jobs if urlsplit(j['url']).hostname in ['jobs.ge','www.jobs.ge']]
-            records={'lever':lever,'wolt':wolt,'bolt':bolt,'workable':workable,'telus':telus,'public_page':public_page,'jobsge':jobsge,'pharmbills':pharmbills,'concentrix':concentrix}[src['adapter']](src,client)
+            records={'softgarden':softgarden,'curated':curated,'lever':lever,'wolt':wolt,'bolt':bolt,'workable':workable,'telus':telus,'public_page':public_page,'jobsge':jobsge,'pharmbills':pharmbills,'concentrix':concentrix}[src['adapter']](src,client)
             success.add(src['id']);reports.append(dict(source_id=src['id'],status='ok',returned=len(records),name=src.get('company',src['id']),scope=src.get('scope',''),observation=src.get('_observation'),discovery=src.get('_discovery_counts')))
             for err in src.get('_detail_errors',[]):reports.append(dict(source_id=src['id'],status='detail_error',**err))
             if src['adapter']=='wolt':
@@ -273,7 +274,7 @@ def run(data_dir, client=None, at=None):
         specific=(src or {}).get('_record_results',{}).get(job.get('external_id'))
         if specific:
             apply_result(job,specific['outcome'],at,specific['evidence'],specific['url'],history,cfg['closure_min_hours']);continue
-        if src and src.get('adapter') in ['jobsge','workable','pharmbills','wolt']:
+        if src and src.get('adapter') in ['jobsge','workable','pharmbills','wolt','softgarden','curated']:
             from posting_checks import check_posting
             outcome,evidence,url=check_posting(job,src,client,src['id'] in success)
             apply_result(job,outcome,at,evidence,url,history,cfg['closure_min_hours'])

@@ -28,7 +28,10 @@
       "player support",
       "technical support",
       "customer success",
-      "support associate"
+      "support associate",
+      "back office expert",
+      "first line support",
+      "support manager"
     ],
     "QA": [
       "game tester",
@@ -54,7 +57,10 @@
       "internet assessor",
       "online data analyst",
       "search engine evaluator",
-      "ad evaluator"
+      "ad evaluator",
+      "voice recording",
+      "model evaluator",
+      "разметке"
     ],
     "Другие направления": [
       "content moderator",
@@ -62,7 +68,8 @@
       "data entry",
       "virtual assistant",
       "transcription",
-      "localization reviewer"
+      "localization reviewer",
+      "trust and safety customer expert"
     ]
   },
   "formats": [
@@ -123,5 +130,9 @@
     "pharmbills:authorizations-representative-georgia-remote": "job-b93de9d2b257",
     "pharmbills:healthcare-customer-support-georgia-remote": "job-397897a202c0"
   },
-  "last_manual_review_at": "2026-11-24T07:52:49.731Z"
+  "last_manual_review_at": "2026-11-24T07:52:49.731Z",
+  "allowed_entry_level_titles": [
+    "support manager – junior",
+    "support manager - junior"
+  ]
 }
