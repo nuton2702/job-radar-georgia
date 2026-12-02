@@ -9407,5 +9407,276 @@
         "discovery": null
       }
     ]
+  },
+  {
+    "run_at": "2026-12-02T06:54:25+00:00",
+    "results": [
+      {
+        "source_id": "wolt",
+        "status": "ok",
+        "returned": 7,
+        "name": "Wolt",
+        "scope": "Официальный список и JobPosting; только доступные на странице позиции",
+        "observation": null,
+        "discovery": null
+      },
+      {
+        "source_id": "welo",
+        "status": "ok",
+        "returned": 468,
+        "name": "Welo Data",
+        "scope": "Публичный API; talent pools отдельно от оплачиваемых работ",
+        "observation": null,
+        "discovery": null
+      },
+      {
+        "source_id": "bolt",
+        "status": "ok",
+        "returned": 186,
+        "name": "Bolt",
+        "scope": "Поиск и проверка конкретных вакансий; отсутствие в списке не закрывает запись",
+        "observation": null,
+        "discovery": null
+      },
+      {
+        "source_id": "rws",
+        "status": "ok",
+        "returned": 137,
+        "name": "RWS TrainAI",
+        "scope": "Публичный список Lever; базы кандидатов отдельно",
+        "observation": null,
+        "discovery": null
+      },
+      {
+        "source_id": "supportyourapp",
+        "status": "ok",
+        "returned": 70,
+        "name": "SupportYourApp",
+        "scope": "Публичный список Workable; отсутствие не подтверждает закрытие",
+        "observation": null,
+        "discovery": null
+      },
+      {
+        "source_id": "telus",
+        "status": "error",
+        "name": "TELUS Digital AI",
+        "scope": "Публичный список AI Community, с проверкой страниц пагинации",
+        "error": "robots unavailable: HTTP 403"
+      },
+      {
+        "source_id": "utest",
+        "status": "error",
+        "name": "uTest",
+        "scope": "Только доступность публичной страницы. Поиск и проверка отдельных предложений НЕ подключены.",
+        "error": "robots disallows retrieval"
+      },
+      {
+        "source_id": "dataforce",
+        "status": "ok",
+        "returned": 0,
+        "name": "DataForce",
+        "scope": "Только доступность публичной страницы. Поиск и проверка отдельных предложений НЕ подключены.",
+        "observation": {
+          "page_title": "Projects | DataForce Community",
+          "content_hash": "486b3b9a1a2ff8d8",
+          "url": "https://dataforcecommunity.transperfect.com/projects",
+          "evidence": "Public page only; projects, country eligibility, rates and payouts NOT verified"
+        },
+        "discovery": null
+      },
+      {
+        "source_id": "modsquad",
+        "status": "error",
+        "name": "ModSquad",
+        "scope": "Только доступность публичной страницы. Поиск и проверка отдельных предложений НЕ подключены.",
+        "error": "No readable public content; projects not verified"
+      },
+      {
+        "source_id": "mindrift",
+        "status": "ok",
+        "returned": 0,
+        "name": "Mindrift",
+        "scope": "Только доступность публичной страницы. Поиск и проверка отдельных предложений НЕ подключены.",
+        "observation": {
+          "page_title": "Earn Money Training AI — Remote Projects for Experts | Mindrift AI Training Jobs Remote Work",
+          "content_hash": "9cf340cc5ad9bdbb",
+          "url": "https://mindrift.ai/apply",
+          "evidence": "Public page only; projects, country eligibility, rates and payouts NOT verified"
+        },
+        "discovery": null
+      },
+      {
+        "source_id": "oneforma",
+        "status": "ok",
+        "returned": 0,
+        "name": "OneForma",
+        "scope": "Только доступность публичной страницы. Поиск и проверка отдельных предложений НЕ подключены.",
+        "observation": {
+          "page_title": "Open Freelance Projects | OneForma",
+          "content_hash": "6198b505cf73646f",
+          "url": "https://www.oneforma.com/projects/",
+          "evidence": "Public page only; projects, country eligibility, rates and payouts NOT verified"
+        },
+        "discovery": null
+      },
+      {
+        "source_id": "crowdgen",
+        "status": "error",
+        "name": "CrowdGen",
+        "scope": "Только доступность публичной страницы. Поиск и проверка отдельных предложений НЕ подключены.",
+        "error": "HTTP 404; public page not checked"
+      },
+      {
+        "source_id": "outlier",
+        "status": "ok",
+        "returned": 0,
+        "name": "Outlier",
+        "scope": "Только доступность публичной страницы. Поиск и проверка отдельных предложений НЕ подключены.",
+        "observation": {
+          "page_title": "Train the Next Generation of AI as an Expert| Outlier AI",
+          "content_hash": "2f3bef3cae3d7bcf",
+          "url": "https://outlier.ai",
+          "evidence": "Public page only; projects, country eligibility, rates and payouts NOT verified"
+        },
+        "discovery": null
+      },
+      {
+        "source_id": "diaspire",
+        "status": "ok",
+        "returned": 0,
+        "name": "Diaspire",
+        "scope": "Только доступность публичной страницы. Поиск и проверка отдельных предложений НЕ подключены.",
+        "observation": {
+          "page_title": "Remote Jobs | Diaspire",
+          "content_hash": "b2ba7de81e65eef5",
+          "url": "https://jobs.diaspire.app",
+          "evidence": "Public page only; projects, country eligibility, rates and payouts NOT verified"
+        },
+        "discovery": null
+      },
+      {
+        "source_id": "stafka",
+        "status": "ok",
+        "returned": 0,
+        "name": "Stafka",
+        "scope": "Только доступность публичной страницы. Поиск и проверка отдельных предложений НЕ подключены.",
+        "observation": {
+          "page_title": "Remote Jobs with US & European Companies in Georgia | Stafka",
+          "content_hash": "0aa6ca68d8309cc0",
+          "url": "https://stafka.com/ge",
+          "evidence": "Public page only; projects, country eligibility, rates and payouts NOT verified"
+        },
+        "discovery": null
+      },
+      {
+        "source_id": "jobsge",
+        "status": "error",
+        "name": "Jobs.ge",
+        "scope": "Текущий список + проверка объявления; до 40 релевантных страниц за запуск; отсутствие не закрывает вакансию",
+        "error": "HTTP 410"
+      },
+      {
+        "source_id": "concentrix",
+        "status": "ok",
+        "returned": 18,
+        "name": "Concentrix",
+        "scope": "Конкретные объявления в публичных данных списка для Грузии; отсутствие не подтверждает закрытие",
+        "observation": null,
+        "discovery": null
+      },
+      {
+        "source_id": "concentrix",
+        "status": "detail_error",
+        "url": "https://jobs.concentrix.com/job-search/?country=Georgia",
+        "error": "Incomplete posting R1762783"
+      },
+      {
+        "source_id": "linkedin",
+        "status": "error",
+        "name": "LinkedIn",
+        "scope": "Только доступность публичной страницы. Поиск и проверка отдельных предложений НЕ подключены.",
+        "error": "robots disallows retrieval"
+      },
+      {
+        "source_id": "colibrix",
+        "status": "ok",
+        "returned": 15,
+        "name": "COLIBRIX ONE",
+        "scope": "Официальный список Workable вместо LinkedIn",
+        "observation": null,
+        "discovery": null
+      },
+      {
+        "source_id": "pharmbills",
+        "status": "ok",
+        "returned": 3,
+        "name": "Pharmbills",
+        "scope": "Список для Грузии + конкретная карточка + ссылка отклика",
+        "observation": null,
+        "discovery": null
+      },
+      {
+        "source_id": "alps2alps",
+        "status": "error",
+        "name": "Alps2Alps Ski Transfers",
+        "scope": "Список наблюдения работодателей. Проверка доступности карьерной страницы при каждом запуске; автоматическое извлечение новых вакансий пока не подключено. На 24.11.2026 robots.txt запрещает чтение; необходим ручной просмотр.",
+        "error": "robots disallows retrieval"
+      },
+      {
+        "source_id": "voki",
+        "status": "error",
+        "name": "VOKI Games",
+        "scope": "Список наблюдения работодателей. Проверка доступности карьерной страницы при каждом запуске; автоматическое извлечение новых вакансий пока не подключено. На 24.11.2026 robots.txt запрещает чтение; необходим ручной просмотр.",
+        "error": "robots disallows retrieval"
+      },
+      {
+        "source_id": "tp-georgia",
+        "status": "ok",
+        "returned": 2,
+        "name": "TP Georgia",
+        "scope": "Официальный каталог: карточки JobPosting, форма отклика и срок подачи; ошибки не закрывают вакансии.",
+        "observation": null,
+        "discovery": null
+      },
+      {
+        "source_id": "tp-georgia",
+        "status": "detail_error",
+        "url": "https://tp-georgia.softgarden.io/job/64298168/Deutschsprachige-r-Kundenexpert-in-Finance-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%97%E1%83%90-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%A1%E1%83%90%E1%83%AE%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A2%E1%83%98?jobDbPVId=291698596&l=en",
+        "error": "No application action"
+      },
+      {
+        "source_id": "tp-georgia",
+        "status": "detail_error",
+        "url": "https://tp-georgia.softgarden.io/job/68568532/Deutschsprachige-r-Operations-Customer-Expert-Volkswagen-FS-Kutaisi-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%97%E1%83%90-%E1%83%9D%E1%83%9E%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A2%E1%83%98-%E1%83%A5%E1%83%A3%E1%83%97%E1%83%90%E1%83%98%E1%83%A1%E1%83%98?jobDbPVId=291698516&l=en",
+        "error": "No application action"
+      },
+      {
+        "source_id": "tp-georgia",
+        "status": "detail_error",
+        "url": "https://tp-georgia.softgarden.io/job/66741861/Deutschsprachige-r-Operations-Customer-Expert-Volkswagen-FS-Tbilisi-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%97%E1%83%90-%E1%83%9D%E1%83%9E%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A2%E1%83%98-%E1%83%97%E1%83%91%E1%83%98%E1%83%9A%E1%83%98%E1%83%A1%E1%83%98?jobDbPVId=291698376&l=en",
+        "error": "No application action"
+      },
+      {
+        "source_id": "tp-georgia",
+        "status": "detail_error",
+        "url": "https://tp-georgia.softgarden.io/job/68521737/TP-Tbilisi-German-Language-Academy-TP-%E1%83%97%E1%83%91%E1%83%98%E1%83%9A%E1%83%98%E1%83%A1%E1%83%98%E1%83%A1-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%98-%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1-%E1%83%90%E1%83%99%E1%83%90%E1%83%93%E1%83%94%E1%83%9B%E1%83%98%E1%83%90?jobDbPVId=291545346&l=en",
+        "error": "No application action"
+      },
+      {
+        "source_id": "tp-georgia",
+        "status": "detail_error",
+        "url": "https://tp-georgia.softgarden.io/job/68543562/TP-Kutaisi-German-Language-Academy-TP-%E1%83%A5%E1%83%A3%E1%83%97%E1%83%90%E1%83%98%E1%83%A1%E1%83%98%E1%83%A1-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%98-%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1-%E1%83%90%E1%83%99%E1%83%90%E1%83%93%E1%83%94%E1%83%9B%E1%83%98%E1%83%90?jobDbPVId=290974185&l=en",
+        "error": "No application action"
+      },
+      {
+        "source_id": "reviewed-postings",
+        "status": "ok",
+        "returned": 1,
+        "name": "Проверенные объявления",
+        "scope": "Повторная проверка конкретных найденных вручную объявлений SOFTSWISS; автоматический поиск по всему каталогу пока не подключён.",
+        "observation": null,
+        "discovery": null
+      }
+    ]
   }
 ]
