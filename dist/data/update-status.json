@@ -1,6 +1,6 @@
 {
-  "last_database_update": "2026-12-03T09:03:20+00:00",
-  "last_run_at": "2026-12-03T09:02:18+00:00",
+  "last_database_update": "2026-12-04T06:01:44+00:00",
+  "last_run_at": "2026-12-04T06:00:45+00:00",
   "automation_enabled": true,
   "source_manual_updated_on": "2026-11-21",
   "imported_jobs": 19,
@@ -19,7 +19,7 @@
     {
       "source_id": "welo",
       "status": "ok",
-      "returned": 470,
+      "returned": 472,
       "name": "Welo Data",
       "scope": "Публичный API; talent pools отдельно от оплачиваемых работ",
       "observation": null,
@@ -28,7 +28,7 @@
     {
       "source_id": "bolt",
       "status": "ok",
-      "returned": 186,
+      "returned": 183,
       "name": "Bolt",
       "scope": "Поиск и проверка конкретных вакансий; отсутствие в списке не закрывает запись",
       "observation": null,
@@ -37,7 +37,7 @@
     {
       "source_id": "rws",
       "status": "ok",
-      "returned": 137,
+      "returned": 135,
       "name": "RWS TrainAI",
       "scope": "Публичный список Lever; базы кандидатов отдельно",
       "observation": null,
@@ -46,7 +46,7 @@
     {
       "source_id": "supportyourapp",
       "status": "ok",
-      "returned": 80,
+      "returned": 77,
       "name": "SupportYourApp",
       "scope": "Публичный список Workable; отсутствие не подтверждает закрытие",
       "observation": null,
@@ -109,7 +109,7 @@
       "scope": "Только доступность публичной страницы. Поиск и проверка отдельных предложений НЕ подключены.",
       "observation": {
         "page_title": "Open Freelance Projects | OneForma",
-        "content_hash": "9dfddd765fddbf84",
+        "content_hash": "b837169de050f81d",
         "url": "https://www.oneforma.com/projects/",
         "evidence": "Public page only; projects, country eligibility, rates and payouts NOT verified"
       },
@@ -158,7 +158,7 @@
       "scope": "Только доступность публичной страницы. Поиск и проверка отдельных предложений НЕ подключены.",
       "observation": {
         "page_title": "Remote Jobs with US & European Companies in Georgia | Stafka",
-        "content_hash": "98b165920e71ecf3",
+        "content_hash": "3179a88c940a9e39",
         "url": "https://stafka.com/ge",
         "evidence": "Public page only; projects, country eligibility, rates and payouts NOT verified"
       },
@@ -259,12 +259,6 @@
       "error": "No application action"
     },
     {
-      "source_id": "tp-georgia",
-      "status": "detail_error",
-      "url": "https://tp-georgia.softgarden.io/job/68521737/TP-Tbilisi-German-Language-Academy-TP-%E1%83%97%E1%83%91%E1%83%98%E1%83%9A%E1%83%98%E1%83%A1%E1%83%98%E1%83%A1-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%98-%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1-%E1%83%90%E1%83%99%E1%83%90%E1%83%93%E1%83%94%E1%83%9B%E1%83%98%E1%83%90?jobDbPVId=291545346&l=en",
-      "error": "No application action"
-    },
-    {
       "source_id": "reviewed-postings",
       "status": "ok",
       "returned": 1,
@@ -281,8 +275,8 @@
   "coverage_note": "Поиск: Wolt, Welo Data, Bolt, RWS TrainAI, SupportYourApp, TELUS Digital AI, Jobs.ge, Concentrix, COLIBRIX ONE, Pharmbills, TP Georgia, Проверенные объявления. Общие страницы платформ не подтверждают проекты. Ограничения и ошибки — в результатах источников.",
   "schedule_configured": true,
   "scheduled_run_confirmed": true,
-  "last_run_event": "schedule",
-  "last_run_id": "47072057269",
+  "last_run_event": "workflow_dispatch",
+  "last_run_id": "47278013854",
   "last_scheduled_attempt_at": "2026-12-03T09:02:18+00:00",
   "last_scheduled_completed_at": "2026-12-03T09:03:20+00:00",
   "last_scheduled_run_id": "47072057269"
