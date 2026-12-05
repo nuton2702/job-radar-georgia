@@ -1126,12 +1126,12 @@
     "id": "job-77d3a33a9cb12012",
     "first_seen_at": "2026-11-22T00:50:17+00:00",
     "source_manual_checked_on": null,
-    "source_status": null,
+    "source_status": "Срок подачи истёк 1 декабря 2026",
     "source_sheet": null,
     "salary": "Не указана",
     "experience": "Смотрите требования источника",
     "schedule": "Смотрите описание источника",
-    "notes": "Обнаружено автоматически. Выплаты и право на оформление требуют подтверждения.",
+    "notes": "Обнаружено автоматически. Выплаты и право на оформление требуют подтверждения. Срок подачи по объявлению Jobs.ge истёк 1 декабря 2026 года.",
     "history": [],
     "source_id": "jobsge",
     "external_id": "769382",
@@ -1156,7 +1156,7 @@
     "payment_eligibility": "needs_review",
     "match_status": "matched",
     "last_checked_at": "2026-12-05T22:28:25+00:00",
-    "status": "needs_review",
+    "status": "archived",
     "last_verified_at": "2026-11-28T06:00:51+00:00",
     "missing_since": null,
     "missing_count": 0,
@@ -1167,7 +1167,7 @@
       "evidence": "Direct posting HTTP 410; source list healthy=False",
       "url": "https://jobs.ge/en/?view=jobs&id=769382"
     },
-    "verification_blocker": "Direct posting HTTP 410; source list healthy=False"
+    "reviewed_deadline_at": "2026-12-01T23:59:59+04:00"
   },
   {
     "id": "job-95875d2f3f81c582",
@@ -1540,7 +1540,7 @@
     "salary": "До 2 178 GEL gross с бонусом первые 6 месяцев; до 2 376 GEL затем",
     "experience": "Опыт не обязателен; обучение оплачивается",
     "schedule": "Смены, выходные и праздничные дни",
-    "notes": "Офис в Тбилиси. Модерация жестокого и другого тяжёлого контента; требуется эмоциональная устойчивость. RU свободно, EN очень хороший. Подать заявку до 04.12.2026.",
+    "notes": "Офис в Тбилиси. Модерация жестокого и другого тяжёлого контента; требуется эмоциональная устойчивость. RU свободно, EN очень хороший. Подать заявку до 10.12.2026.",
     "history": [],
     "source_id": "tp-georgia",
     "external_id": "66864050",
@@ -1574,7 +1574,8 @@
       "outcome": "verified",
       "evidence": "Official career board plus matching JobPosting and application action; application deadline checked",
       "url": "https://tp-georgia.softgarden.io/job/66864050/Russian-and-English-Speaking-Trust-and-Safety-Customer-Expert-%E1%83%A0%E1%83%A3%E1%83%A1%E1%83%A3%E1%83%9A-%E1%83%93%E1%83%90-%E1%83%98%E1%83%9C%E1%83%92%E1%83%9A%E1%83%98%E1%83%A1%E1%83%A3%E1%83%A0%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%97%E1%83%90-%E1%83%9C%E1%83%93%E1%83%9D%E1%83%91%E1%83%98%E1%83%A1%E1%83%90-%E1%83%93%E1%83%90-%E1%83%A3%E1%83%A1%E1%83%90%E1%83%A4%E1%83%A0%E1%83%97%E1%83%AE%E1%83%9D%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A2%E1%83%98?jobDbPVId=292605492&l=en"
-    }
+    },
+    "current_url": "https://tp-georgia.softgarden.io/job/66864050/Russian-and-English-Speaking-Trust-and-Safety-Customer-Expert-%E1%83%A0%E1%83%A3%E1%83%A1%E1%83%A3%E1%83%9A-%E1%83%93%E1%83%90-%E1%83%98%E1%83%9C%E1%83%92%E1%83%9A%E1%83%98%E1%83%A1%E1%83%A3%E1%83%A0%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%97%E1%83%90-%E1%83%9C%E1%83%93%E1%83%9D%E1%83%91%E1%83%98%E1%83%A1%E1%83%90-%E1%83%93%E1%83%90-%E1%83%A3%E1%83%A1%E1%83%90%E1%83%A4%E1%83%A0%E1%83%97%E1%83%AE%E1%83%9D%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A2%E1%83%98?jobDbPVId=292605492&l=en"
   },
   {
     "id": "job-c604bdd9c67535d4",
@@ -1602,8 +1603,8 @@
     "kind": "job",
     "category": "Customer Support",
     "georgia_eligible": "location_supported",
-    "languages": "Уточнить",
-    "priority": "B",
+    "languages": "RU B2+ / EN B2+",
+    "priority": "A",
     "match_notes": "Точные языковые требования, опыт и выплаты необходимо сверить.",
     "payment_eligibility": "needs_review",
     "match_status": "matched",

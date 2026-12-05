@@ -100,7 +100,8 @@ def classify(item,cfg):
     if not geo and not (worldwide and cfg.get('include_worldwide_leads',False)):return None
     for lang in cfg.get('excluded_title_languages',[]):
         if re.search(r'\b'+lang.lower()+r'\b',title):return None
-    known=languages(title)
+    reviewed_languages=item.get('reviewed_languages') if item.get('source_id')=='reviewed-postings' else None
+    known=re.findall(r'\b(?:RU|EN|GE)\b',reviewed_languages) if reviewed_languages else languages(title)
     if known and not set(known).intersection(cfg['languages']):return None
     senior=bool(re.search(r'\b(senior|lead|manager|head|director|principal)\b',title))
     if senior and cfg.get('exclude_senior_titles',True) and title not in cfg.get('allowed_entry_level_titles',[]):return None
@@ -108,7 +109,7 @@ def classify(item,cfg):
     if fmt!='Unknown' and fmt not in cfg['formats']:return None
     employment=item.get('employment_type','Уточнить')
     if employment!='Уточнить' and employment not in cfg['employment']:return None
-    item.update(category=category,georgia_eligible='location_supported' if geo else 'needs_review',languages=' + '.join(known) or 'Уточнить')
+    item.update(category=category,georgia_eligible='location_supported' if geo else 'needs_review',languages=reviewed_languages or ' + '.join(known) or 'Уточнить')
     priority=cfg['priority_rules']['russian_remote'] if 'RU' in known and fmt=='Remote' else cfg['priority_rules']['default']
     if 'GE' in known:priority=cfg['priority_rules']['georgian_required']
     item['priority']=priority;item['match_notes']=('Требуется грузинский: уровень кандидата средний, сверьте требования.' if 'GE' in known else 'Точные языковые требования, опыт и выплаты необходимо сверить.')
@@ -232,6 +233,7 @@ def run(data_dir, client=None, at=None):
         existing=next((j for j in jobs if (j.get('source_id')==rec['source_id'] and j.get('external_id')==rec['external_id']) or canonical(j['url'])==canonical(rec['url']) or (rec['source_id']=='jobsge' and urlsplit(j['url']).hostname in ['jobs.ge','www.jobs.ge'] and dict(parse_qsl(urlsplit(j['url']).query)).get('id')==rec['external_id']) or (j['company']==rec['company'] and re.search(r'/jobs/\d+/'+re.escape(rec['external_id'])+r'/?$',urlsplit(j['url']).path))),None)
         alias=cfg.get('source_aliases',{}).get(rec['source_id']+':'+rec['external_id'])
         if existing is None and alias:existing=next((j for j in jobs if j['id']==alias),None)
+        if existing and existing.get('reviewed_deadline_at') and stamp(existing['reviewed_deadline_at']) < stamp(at):continue
         if not match and not existing:continue
         key=rec['source_id']+':'+rec['external_id']
         if key in seen:continue
@@ -264,6 +266,8 @@ def run(data_dir, client=None, at=None):
             apply_result(existing,'verified',at,rec['evidence'],rec['url'],history)
         updated.add(existing['id'])
     for job in jobs:
+        if job.get('reviewed_deadline_at') and stamp(job['reviewed_deadline_at']) < stamp(at):
+            apply_result(job,'closed',at,'Manually confirmed application deadline passed',job['url'],history);continue
         if canonical(job['url']) in {canonical(u) for u in cfg.get('excluded_posting_urls',[])}:
             apply_result(job,'excluded',at,'Excluded by user: hockey role does not fit',job['url'],history);continue
         if job['company'].lower() in [x.lower() for x in cfg['excluded_employers']]:
@@ -344,4 +348,3 @@ if __name__=='__main__':
         raise SystemExit(1 if result['last_run_outcome']=='failed' else 0)
     except Exception as e:
         p=Path(args.data_dir)/'update-status.json';s=load(p);s.update(last_run_outcome='failed',error=type(e).__name__);atomic(p,s);raise
-
