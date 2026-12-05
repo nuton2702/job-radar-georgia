@@ -1,6 +1,6 @@
 {
-  "last_database_update": "2026-12-04T23:16:49+00:00",
-  "last_run_at": "2026-12-04T23:15:23+00:00",
+  "last_database_update": "2026-12-05T06:01:37+00:00",
+  "last_run_at": "2026-12-05T06:00:38+00:00",
   "automation_enabled": true,
   "source_manual_updated_on": "2026-11-21",
   "imported_jobs": 19,
@@ -158,7 +158,7 @@
       "scope": "Только доступность публичной страницы. Поиск и проверка отдельных предложений НЕ подключены.",
       "observation": {
         "page_title": "Remote Jobs with US & European Companies in Georgia | Stafka",
-        "content_hash": "3179a88c940a9e39",
+        "content_hash": "03114c9df2e86c8d",
         "url": "https://stafka.com/ge",
         "evidence": "Public page only; projects, country eligibility, rates and payouts NOT verified"
       },
@@ -275,8 +275,8 @@
   "coverage_note": "Поиск: Wolt, Welo Data, Bolt, RWS TrainAI, SupportYourApp, TELUS Digital AI, Jobs.ge, Concentrix, COLIBRIX ONE, Pharmbills, TP Georgia, Проверенные объявления. Общие страницы платформ не подтверждают проекты. Ограничения и ошибки — в результатах источников.",
   "schedule_configured": true,
   "scheduled_run_confirmed": true,
-  "last_run_event": "schedule",
-  "last_run_id": "47445218455",
+  "last_run_event": "workflow_dispatch",
+  "last_run_id": "47486669802",
   "last_scheduled_attempt_at": "2026-12-04T23:15:23+00:00",
   "last_scheduled_completed_at": "2026-12-04T23:16:49+00:00",
   "last_scheduled_run_id": "47445218455"
