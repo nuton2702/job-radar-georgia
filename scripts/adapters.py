@@ -91,6 +91,7 @@ def jobsge_missing_detail(status,body):
 
 def jobsge(src,client):
     from radar import SourceError,make_record,text
+    from review_rules import jobsge_deadline
     from urllib.parse import parse_qs,urlsplit
     code,body=client.get(src['url'])
     if code!=200:raise SourceError(f'HTTP {code}')
@@ -149,7 +150,8 @@ def jobsge(src,client):
             fmt='Remote' if re.search(r'fully remote|100% remote|Location:\s*Remote',description,re.I) else ('Hybrid' if re.search(r'\bhybrid\b',description,re.I) else 'Unknown')
             employment='Part-time' if re.search(r'part[ -]time',title,re.I) else ('Full-time' if re.search(r'(?:job type|employment)\s*:\s*full[ -]time',description,re.I) else 'Уточнить')
             rec=make_record({**src,'company':company},id,title,url,loc,description,employment,fmt)
-            rec.update(kind='job',source_published_label=published,source_deadline_label=deadline,evidence='Specific ID in current Jobs.ge list and matching title/employer in detail; source date lacks year and is not inferred')
+            rec.update(kind='job',source_published_label=published,source_deadline_label=deadline,evidence='Specific ID in current Jobs.ge list and matching title/employer in detail; publication year is not inferred')
+            rec['deadline_at']=jobsge_deadline(published,deadline,src.get('_run_at'))
             out.append(rec)
         except SourceError as e:
             errors.append({'url':url,'error':str(e)})

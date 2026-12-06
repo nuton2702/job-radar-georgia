@@ -2,8 +2,10 @@
 import json,re
 from urllib.parse import urlsplit,parse_qs
 
-def check_posting(job,src,client,list_healthy=False):
-    from radar import text,SourceError,stamp,now_iso
+def check_posting(job,src,client,list_healthy=False,at=None):
+    from radar import text,SourceError,now_iso
+    from review_rules import deadline_passed, jobsge_deadline
+    at=at or now_iso()
     from adapters import jobsge_missing_detail
     kind=src['adapter']
     url=job.get('current_url') or job['url']
@@ -31,6 +33,9 @@ def check_posting(job,src,client,list_healthy=False):
     title=job.get('current_source',{}).get('title') or job['title']
     company=job.get('current_source',{}).get('company') or job['company']
     if kind=='jobsge' and all(label in clean for label in ('Ad title:','Provided By:','Deadline:')) and title.casefold() in clean.casefold() and company.casefold() in clean.casefold() and len(clean)>300:
+        labels=re.search(r'Published:\s*([^/]+)\s*/\s*Deadline:\s*(\d{1,2}\s+[A-Za-z]+(?:\s+\d{4}\b)?)',clean)
+        if labels and deadline_passed(jobsge_deadline(labels[1],labels[2],at),at):
+            return 'closed','Application deadline on Jobs.ge has passed',url
         return 'verified','Direct Jobs.ge posting contains matching title, employer and description',url
     if kind=='pharmbills' and title.casefold() in headings.casefold() and '/apply/'+urlsplit(url).path.rstrip('/').split('/')[-1] in body:
         return 'verified','Direct Pharmbills posting has matching heading and specific application link',url
@@ -42,10 +47,7 @@ def check_posting(job,src,client,list_healthy=False):
             if not isinstance(row,dict) or row.get('@type')!='JobPosting':continue
             if text(row.get('title')).casefold()!=title.casefold():continue
             if company.casefold() not in json.dumps(row.get('hiringOrganization',{})).casefold():continue
-            if row.get('validThrough'):
-                try:
-                    if stamp(row['validThrough'])<stamp(now_iso()):return 'closed','JobPosting validThrough has passed',url
-                except (ValueError,TypeError):pass
+            if deadline_passed(row.get('validThrough'),at):return 'closed','JobPosting validThrough has passed',url
             if text(row.get('title')).casefold()==title.casefold() and text(row.get('description')) and company.casefold() in json.dumps(row.get('hiringOrganization',{})).casefold():
                 return 'verified','Specific posting contains matching JobPosting title and employer',url
     return 'unavailable','Direct posting was retrieved but identity/open status could not be confirmed',url

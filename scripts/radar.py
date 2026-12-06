@@ -203,6 +203,7 @@ def run(data_dir, client=None, at=None):
     jobs=load(d/'jobs.json');platforms=load(d/'platforms.json');projects=load(d/'projects.json');history=load(d/'check-history.json');cfg=load(d/'search-config.json');sources=load(d/'sources.json');status=load(d/'update-status.json')
     from adapters import bolt,workable,telus,public_page,jobsge,pharmbills,concentrix
     from curated_sources import softgarden,curated
+    from review_rules import deadline_passed, record_deadline, preserve_reviewed_fields
     client=client or HttpClient({urlsplit(s['url']).hostname for s in sources if s.get('enabled')} | {urlsplit(p['url']).hostname for s in sources if s.get('enabled') for p in s.get('postings',[])} | {'apply.workable.com','careers.wolt.com','cooperation.pharmbills.com'})
     status.update(last_run_at=at,last_run_outcome='running',last_run_event=os.environ.get('GITHUB_EVENT_NAME','local'),last_run_id=os.environ.get('GITHUB_RUN_ID'));
     if os.environ.get('GITHUB_EVENT_NAME')=='schedule':status['last_scheduled_attempt_at']=at
@@ -212,6 +213,7 @@ def run(data_dir, client=None, at=None):
         if not src.get('enabled'):continue
         try:
             src['_config']=cfg
+            src['_run_at']=at
             src['_existing_ids']=[dict(parse_qsl(urlsplit(j['url']).query)).get('id','') for j in jobs if urlsplit(j['url']).hostname in ['jobs.ge','www.jobs.ge']]
             records={'softgarden':softgarden,'curated':curated,'lever':lever,'wolt':wolt,'bolt':bolt,'workable':workable,'telus':telus,'public_page':public_page,'jobsge':jobsge,'pharmbills':pharmbills,'concentrix':concentrix}[src['adapter']](src,client)
             success.add(src['id']);reports.append(dict(source_id=src['id'],status='ok',returned=len(records),name=src.get('company',src['id']),scope=src.get('scope',''),observation=src.get('_observation'),discovery=src.get('_discovery_counts')))
@@ -233,7 +235,13 @@ def run(data_dir, client=None, at=None):
         existing=next((j for j in jobs if (j.get('source_id')==rec['source_id'] and j.get('external_id')==rec['external_id']) or canonical(j['url'])==canonical(rec['url']) or (rec['source_id']=='jobsge' and urlsplit(j['url']).hostname in ['jobs.ge','www.jobs.ge'] and dict(parse_qsl(urlsplit(j['url']).query)).get('id')==rec['external_id']) or (j['company']==rec['company'] and re.search(r'/jobs/\d+/'+re.escape(rec['external_id'])+r'/?$',urlsplit(j['url']).path))),None)
         alias=cfg.get('source_aliases',{}).get(rec['source_id']+':'+rec['external_id'])
         if existing is None and alias:existing=next((j for j in jobs if j['id']==alias),None)
-        if existing and existing.get('reviewed_deadline_at') and stamp(existing['reviewed_deadline_at']) < stamp(at):continue
+        if existing and deadline_passed(existing.get('reviewed_deadline_at'),at):continue
+        if deadline_passed(record_deadline(rec),at):
+            if existing:
+                existing['deadline_at']=record_deadline(rec)
+                apply_result(existing,'closed',at,'Confirmed application deadline passed',rec['url'],history)
+                updated.add(existing['id'])
+            continue
         if not match and not existing:continue
         key=rec['source_id']+':'+rec['external_id']
         if key in seen:continue
@@ -257,6 +265,7 @@ def run(data_dir, client=None, at=None):
             existing['match_notes']=(match or {}).get('match_notes','Соответствие изменённым критериям требует оценки.')
             if not existing.get('published_at'):existing['published_at']=rec.get('published_at')
         else:existing.update(match or rec)
+        preserve_reviewed_fields(existing)
         existing['payment_eligibility']='needs_review';existing['match_status']='matched' if match else 'outside_current_config'
         if blocked_language:
             existing['match_status']='excluded_language';existing['exclusion_reason']=blocked_language;existing['match_notes']=blocked_language
@@ -266,8 +275,9 @@ def run(data_dir, client=None, at=None):
             apply_result(existing,'verified',at,rec['evidence'],rec['url'],history)
         updated.add(existing['id'])
     for job in jobs:
-        if job.get('reviewed_deadline_at') and stamp(job['reviewed_deadline_at']) < stamp(at):
-            apply_result(job,'closed',at,'Manually confirmed application deadline passed',job['url'],history);continue
+        preserve_reviewed_fields(job)
+        if job['id'] not in updated and deadline_passed(record_deadline(job),at):
+            apply_result(job,'closed',at,'Confirmed application deadline passed',job.get('current_url') or job['url'],history);continue
         if canonical(job['url']) in {canonical(u) for u in cfg.get('excluded_posting_urls',[])}:
             apply_result(job,'excluded',at,'Excluded by user: hockey role does not fit',job['url'],history);continue
         if job['company'].lower() in [x.lower() for x in cfg['excluded_employers']]:
@@ -283,7 +293,7 @@ def run(data_dir, client=None, at=None):
             apply_result(job,specific['outcome'],at,specific['evidence'],specific['url'],history,cfg['closure_min_hours']);continue
         if src and src.get('adapter') in ['jobsge','workable','pharmbills','wolt','softgarden','curated']:
             from posting_checks import check_posting
-            outcome,evidence,url=check_posting(job,src,client,src['id'] in success)
+            outcome,evidence,url=check_posting(job,src,client,src['id'] in success,at=at)
             apply_result(job,outcome,at,evidence,url,history,cfg['closure_min_hours'])
             if outcome=='unavailable':job['verification_blocker']=evidence
             else:job.pop('verification_blocker',None)
