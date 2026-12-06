@@ -1,6 +1,6 @@
 {
-  "last_database_update": "2026-12-06T23:05:18+00:00",
-  "last_run_at": "2026-12-06T22:28:58+00:00",
+  "last_database_update": "2026-12-06T23:07:24+00:00",
+  "last_run_at": "2026-12-06T23:06:20+00:00",
   "automation_enabled": true,
   "source_manual_updated_on": "2026-11-21",
   "imported_jobs": 19,
@@ -261,22 +261,22 @@
     {
       "source_id": "reviewed-postings",
       "status": "ok",
-      "returned": 1,
+      "returned": 6,
       "name": "Проверенные объявления",
-      "scope": "Повторная проверка конкретных найденных вручную объявлений SOFTSWISS; автоматический поиск по всему каталогу пока не подключён.",
+      "scope": "Повторная проверка конкретных вручную найденных объявлений; поиск по всему каталогу не подключён.",
       "observation": null,
       "discovery": null
     }
   ],
   "new_jobs": 0,
-  "checked_jobs": 32,
-  "verified_jobs": 13,
+  "checked_jobs": 40,
+  "verified_jobs": 18,
   "total_jobs": 40,
   "coverage_note": "Поиск: Wolt, Welo Data, Bolt, RWS TrainAI, SupportYourApp, TELUS Digital AI, Jobs.ge, Concentrix, COLIBRIX ONE, Pharmbills, TP Georgia, Проверенные объявления. Общие страницы платформ не подтверждают проекты. Ограничения и ошибки — в результатах источников.",
   "schedule_configured": true,
   "scheduled_run_confirmed": true,
-  "last_run_event": "schedule",
-  "last_run_id": "47710329522",
+  "last_run_event": "push",
+  "last_run_id": "47714137523",
   "last_scheduled_attempt_at": "2026-12-06T22:28:58+00:00",
   "last_scheduled_completed_at": "2026-12-06T22:29:48+00:00",
   "last_scheduled_run_id": "47710329522"
