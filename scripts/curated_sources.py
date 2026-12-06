@@ -22,7 +22,8 @@ def curated(src,client):
             closed=bool(re.search(r'no longer accepting applications|vacancy (?:is )?closed|вакансия (?:находится в архиве|закрыта)',clean,re.I))
             if closed or deadline_passed(rec.get('deadline_at')):
                 src['_record_results'][identity]=dict(outcome='closed',url=url,evidence='Explicit closure or reviewed application deadline passed');continue
-            if rec['title'].casefold() not in headings.casefold() or not all(m.casefold() in clean.casefold() for m in rec.pop('open_markers')):
+            heading_title=page_text(rec.pop('heading_title',rec['title']))
+            if not heading_title or heading_title.casefold() not in headings.casefold() or not all(m.casefold() in clean.casefold() for m in rec.pop('open_markers')):
                 raise SourceError('Posting identity or application content changed; review required')
             rec.update(source_id=src['id'],source=urlsplit(url).hostname,evidence='Direct posting: matching heading, employer/requirements and application content; deadline not passed',kind='job')
             out.append(rec)

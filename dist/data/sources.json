@@ -231,7 +231,7 @@
     "adapter": "curated",
     "url": "https://www.hr.ge/",
     "enabled": true,
-    "scope": "Повторная проверка конкретных найденных вручную объявлений SOFTSWISS; автоматический поиск по всему каталогу пока не подключён.",
+    "scope": "Повторная проверка конкретных вручную найденных объявлений; поиск по всему каталогу не подключён.",
     "postings": [
       {
         "external_id": "softswiss-support-manager-junior-11",
@@ -255,6 +255,116 @@
         ],
         "current_url": "https://softswiss.teamtailor.com/jobs/8814638-support-manager-junior/applications/new",
         "reviewed_languages": "RU B2+ / EN B2+"
+      },
+      {
+        "external_id": "hrge-503955",
+        "company": "Beta Soft",
+        "title": "Поддержка клиентов в чате",
+        "url": "https://www.hr.ge/ru/announcement/503955/russian",
+        "geography": "Тбилиси, Грузия / удалённо",
+        "description": "Поддержка клиентов через онлайн-чат: базовые технические вопросы, помощь с аккаунтами и цифровыми сервисами.",
+        "employment_type": "Full-time",
+        "work_format": "Remote",
+        "published_at": "2026-11-25T00:00:00+04:00",
+        "salary": "3 000–4 000 GEL + бонус (до/после налогов не указано)",
+        "experience": "Без опыта; оплачиваемое обучение",
+        "schedule": "4/2, полный день",
+        "notes": "Объявление на русском языке называется Russian, но прямо требует только английский. Уточнить язык чата, юридического работодателя и сумму на руки до оформления. Отклик через HR.ge.",
+        "deadline_at": "2026-12-24T23:59:59+04:00",
+        "open_markers": [
+          "Компания Beta Soft",
+          "Опыт работы не требуется",
+          "Отправить резюме"
+        ],
+        "reviewed_languages": "EN; русский в работе не подтверждён",
+        "heading_title": "Russian"
+      },
+      {
+        "external_id": "hrge-505364",
+        "company": "Forward Executive Solutions",
+        "title": "English/Russian Customer Service Representative",
+        "url": "https://www.hr.ge/en/announcement/505364/english-russian-customer-service-representative",
+        "geography": "Тбилиси, Грузия",
+        "description": "Поддержка клиентов по email, в чате и по телефону; внесение данных, без продаж по телефону.",
+        "employment_type": "Full-time",
+        "work_format": "Unknown",
+        "published_at": "2026-12-03T00:00:00+04:00",
+        "salary": "1 000–1 600 GEL",
+        "experience": "От года профильного опыта",
+        "schedule": "17:00–03:00, полный день; срочный контракт",
+        "notes": "В поле формата HR.ge указана работа из дома, но в тексте обещана развозка. Уточнить удалёнку у работодателя; отклик через Easy Apply.",
+        "deadline_at": "2027-01-01T23:59:59+04:00",
+        "open_markers": [
+          "Forward Executive Solutions",
+          "Easy Apply",
+          "Your level of English must be at C1 proficiency"
+        ],
+        "reviewed_languages": "RU / EN C1"
+      },
+      {
+        "external_id": "teamtailor-8709866",
+        "company": "SOFTSWISS",
+        "title": "First Line Support Specialist",
+        "url": "https://softswiss.teamtailor.com/jobs/8709866-first-line-support-specialist",
+        "geography": "Tbilisi, Georgia",
+        "description": "Первая линия: обработка запросов, работа с внутренними инструментами, передача сложных обращений.",
+        "employment_type": "Full-time",
+        "work_format": "Office",
+        "published_at": null,
+        "salary": "Не указана",
+        "experience": "Опыт в поддержке желателен, не обязателен; обучают",
+        "schedule": "2/2, 12 ч с 2-часовым перерывом; день/ночь",
+        "notes": "Офис в Тбилиси обязателен. Это отдельная вакансия, не удалённый Support Manager – Junior. Срок подачи не указан.",
+        "open_markers": [
+          "Apply for this job",
+          "Work from our office in Tbilisi",
+          "English proficiency (B2 level or higher)"
+        ],
+        "reviewed_languages": "EN B2+; русский не указан"
+      },
+      {
+        "external_id": "hirehive-FTR59E",
+        "company": "Betlive",
+        "title": "Tester (iGaming)",
+        "url": "https://betlivecom.hirehive.com/testeri-tbilisi-FTR59E",
+        "geography": "Tbilisi, Georgia",
+        "description": "Тестирование iGaming-платформы на web, mobile и desktop: функциональное, регрессионное и UI/UX.",
+        "employment_type": "Full-time",
+        "work_format": "Unknown",
+        "published_at": "2026-12-01T00:00:00+04:00",
+        "salary": "Ставка не указана; есть бонус",
+        "experience": "От года опыта; тест-кейсы, DevTools и базовые HTML/CSS",
+        "schedule": "5/2, 09:00–18:00",
+        "notes": "Вариант с порогом входа выше: год опыта обязателен, удалённый формат не заявлен.",
+        "deadline_at": "2026-12-15T23:59:59+04:00",
+        "open_markers": [
+          "გამოაგზავნეთ განაცხადი",
+          "Devtools",
+          "15 დეკემბერი, 2026."
+        ],
+        "reviewed_languages": "Уточнить; объявление на грузинском",
+        "heading_title": "ტესტერი"
+      },
+      {
+        "external_id": "teamtailor-8709925",
+        "company": "SOFTSWISS",
+        "title": "Setup Manager – Junior",
+        "url": "https://softswiss.teamtailor.com/jobs/8709925-setup-manager-junior",
+        "geography": "Tbilisi, Georgia",
+        "description": "Поддержка и подключение B2B-клиентов и игровых провайдеров, сопровождение интеграций.",
+        "employment_type": "Full-time",
+        "work_format": "Remote",
+        "published_at": null,
+        "salary": "Не указана",
+        "experience": "Требуется опыт iGaming, техподдержки или схожих операций; Jira, Confluence, Gmail, GitLab",
+        "schedule": "Не указан",
+        "notes": "Удалённо из Тбилиси. Смежный вариант, не первая линия и не вакансия без опыта. Срок подачи не указан.",
+        "open_markers": [
+          "Apply for this job",
+          "Russian language skills at B2 level or higher",
+          "Fully Remote"
+        ],
+        "reviewed_languages": "RU B2+ / EN B1+"
       }
     ]
   }

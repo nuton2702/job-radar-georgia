@@ -1,5 +1,5 @@
 {
-  "last_database_update": "2026-12-06T22:29:48+00:00",
+  "last_database_update": "2026-12-06T23:05:18+00:00",
   "last_run_at": "2026-12-06T22:28:58+00:00",
   "automation_enabled": true,
   "source_manual_updated_on": "2026-11-21",
@@ -271,7 +271,7 @@
   "new_jobs": 0,
   "checked_jobs": 32,
   "verified_jobs": 13,
-  "total_jobs": 32,
+  "total_jobs": 40,
   "coverage_note": "Поиск: Wolt, Welo Data, Bolt, RWS TrainAI, SupportYourApp, TELUS Digital AI, Jobs.ge, Concentrix, COLIBRIX ONE, Pharmbills, TP Georgia, Проверенные объявления. Общие страницы платформ не подтверждают проекты. Ограничения и ошибки — в результатах источников.",
   "schedule_configured": true,
   "scheduled_run_confirmed": true,
