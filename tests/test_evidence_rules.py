@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from radar import ROOT, SourceError, run
+from radar import ROOT, SourceError, apply_result, run
 from posting_checks import check_posting
 from review_rules import deadline_passed, jobsge_deadline, preserve_reviewed_fields, source_coverage
 
@@ -68,6 +68,21 @@ class EvidenceRules(unittest.TestCase):
             row = json.loads((d / 'jobs.json').read_text())[0]
             self.assertEqual(row['status'], 'needs_review')
             self.assertEqual(row['last_verified_at'], '2026-12-06T06:00:00Z')
+
+    def test_manual_confirmation_survives_unavailable_source_only_while_fresh(self):
+        at = '2026-12-07T07:00:00Z'
+        rec = dict(id='manual', status='verified', manual_verified_at=at, last_verified_at=at)
+        trail = []
+        url = 'https://jobs.ge/en/?id=42&view=jobs'
+        apply_result(rec, 'unavailable', '2026-12-08T07:00:00Z', 'HTTP 410', url, trail)
+        self.assertEqual(rec['status'], 'verified')
+        self.assertEqual(rec['last_check_result']['outcome'], 'unavailable')
+        self.assertEqual(rec['last_verified_at'], at)
+        closed = copy.deepcopy(rec)
+        apply_result(closed, 'closed', '2026-12-08T08:00:00Z', 'Confirmed deadline passed', url, trail)
+        self.assertEqual(closed['status'], 'closed')
+        apply_result(rec, 'unavailable', '2026-12-09T07:00:00Z', 'HTTP 410', url, trail)
+        self.assertEqual(rec['status'], 'needs_review')
 
 
 if __name__ == '__main__':

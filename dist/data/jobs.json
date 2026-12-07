@@ -199,21 +199,21 @@
     "url": "https://jobs.ge/en/?id=766749&view=jobs",
     "priority": "B",
     "notes": "Part-time НЕ гарантирован, нужно согласование. Дневные/ночные смены.",
-    "status": "needs_review",
+    "status": "verified",
     "source_status": "Открыто; дедлайн 07.12",
     "source_sheet": "02 Part-time Тбилиси",
     "source_manual_checked_on": "2026-11-21",
     "first_seen_at": null,
     "published_at": null,
-    "last_checked_at": "2026-12-07T06:00:43+00:00",
-    "last_verified_at": "2026-11-28T06:00:51+00:00",
+    "last_checked_at": "2026-12-07T07:46:25+00:00",
+    "last_verified_at": "2026-12-07T07:46:25+00:00",
     "history": [],
     "last_check_result": {
       "record_id": "job-e1b5328e7a83",
-      "checked_at": "2026-12-07T06:00:43+00:00",
-      "outcome": "unavailable",
-      "evidence": "Direct posting HTTP 410; source list healthy=False",
-      "url": "https://jobs.ge/en/?view=jobs&id=766749"
+      "checked_at": "2026-12-07T07:46:25+00:00",
+      "outcome": "verified",
+      "evidence": "Ручное подтверждение: Оригинал объявления открыт, есть способ отклика. Срок указан на Jobs.ge.",
+      "url": "https://jobs.ge/en/?id=766749&view=jobs"
     },
     "current_source": {
       "source_id": "jobsge",
@@ -235,13 +235,19 @@
     "original_url": "https://jobs.ge/en/?id=766749&view=jobs",
     "source_id": "jobsge",
     "external_id": "766749",
-    "current_url": "https://jobs.ge/en/?view=jobs&id=766749",
+    "current_url": "https://jobs.ge/en/?id=766749&view=jobs",
     "match_notes": "Точные языковые требования, опыт и выплаты необходимо сверить.",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
     "missing_since": null,
     "missing_count": 0,
-    "verification_blocker": "Direct posting HTTP 410; source list healthy=False"
+    "verification_blocker": "Direct posting HTTP 410; source list healthy=False",
+    "reviewed_deadline_at": "2026-12-07T23:59:59+04:00",
+    "manual_verified_at": "2026-12-07T07:46:25+00:00",
+    "reviewed_fields": {
+      "current_url": "https://jobs.ge/en/?id=766749&view=jobs"
+    },
+    "manual_review_evidence": "Оригинал объявления открыт, есть способ отклика. Срок указан на Jobs.ge."
   },
   {
     "id": "job-0e23455ee165",
@@ -579,21 +585,21 @@
     "url": "https://www.jobs.ge/en/?id=768110&view=jobs",
     "priority": "A",
     "notes": "Прямое объявление; офисность не утверждается, адрес/режим уточнить.",
-    "status": "needs_review",
+    "status": "verified",
     "source_status": "Открыто до 13.12",
     "source_sheet": "04 Full-time Тбилиси",
     "source_manual_checked_on": "2026-11-21",
     "first_seen_at": null,
     "published_at": null,
-    "last_checked_at": "2026-12-07T06:00:43+00:00",
-    "last_verified_at": "2026-11-28T06:00:51+00:00",
+    "last_checked_at": "2026-12-07T07:46:25+00:00",
+    "last_verified_at": "2026-12-07T07:46:25+00:00",
     "history": [],
     "last_check_result": {
       "record_id": "job-02e4719170ae",
-      "checked_at": "2026-12-07T06:00:43+00:00",
-      "outcome": "unavailable",
-      "evidence": "Direct posting HTTP 410; source list healthy=False",
-      "url": "https://jobs.ge/en/?view=jobs&id=768110"
+      "checked_at": "2026-12-07T07:46:25+00:00",
+      "outcome": "verified",
+      "evidence": "Ручное подтверждение: Оригинал объявления открыт, есть способ отклика. Срок указан на Jobs.ge.",
+      "url": "https://jobs.ge/en/?id=768110&view=jobs"
     },
     "current_source": {
       "source_id": "jobsge",
@@ -615,13 +621,19 @@
     "original_url": "https://www.jobs.ge/en/?id=768110&view=jobs",
     "source_id": "jobsge",
     "external_id": "768110",
-    "current_url": "https://jobs.ge/en/?view=jobs&id=768110",
+    "current_url": "https://jobs.ge/en/?id=768110&view=jobs",
     "match_notes": "Соответствие изменённым критериям требует оценки.",
     "payment_eligibility": "needs_review",
     "match_status": "outside_current_config",
     "missing_since": null,
     "missing_count": 0,
-    "verification_blocker": "Direct posting HTTP 410; source list healthy=False"
+    "verification_blocker": "Direct posting HTTP 410; source list healthy=False",
+    "reviewed_deadline_at": "2026-12-13T23:59:59+04:00",
+    "manual_verified_at": "2026-12-07T07:46:25+00:00",
+    "reviewed_fields": {
+      "current_url": "https://jobs.ge/en/?id=768110&view=jobs"
+    },
+    "manual_review_evidence": "Оригинал объявления открыт, есть способ отклика. Срок указан на Jobs.ge."
   },
   {
     "id": "job-c32803957a39",
@@ -1202,19 +1214,26 @@
     "match_notes": "Точные языковые требования, опыт и выплаты необходимо сверить.",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
-    "last_checked_at": "2026-12-07T06:00:43+00:00",
-    "status": "needs_review",
-    "last_verified_at": "2026-11-28T06:00:51+00:00",
+    "last_checked_at": "2026-12-07T07:46:25+00:00",
+    "status": "verified",
+    "last_verified_at": "2026-12-07T07:46:25+00:00",
     "missing_since": null,
     "missing_count": 0,
     "last_check_result": {
       "record_id": "job-95875d2f3f81c582",
-      "checked_at": "2026-12-07T06:00:43+00:00",
-      "outcome": "unavailable",
-      "evidence": "Direct posting HTTP 410; source list healthy=False",
-      "url": "https://jobs.ge/en/?view=jobs&id=767014"
+      "checked_at": "2026-12-07T07:46:25+00:00",
+      "outcome": "verified",
+      "evidence": "Ручное подтверждение: Оригинал объявления открыт, есть способ отклика. Срок указан на Jobs.ge.",
+      "url": "https://jobs.ge/en/?id=767014&view=jobs"
     },
-    "verification_blocker": "Direct posting HTTP 410; source list healthy=False"
+    "verification_blocker": "Direct posting HTTP 410; source list healthy=False",
+    "reviewed_deadline_at": "2026-12-09T23:59:59+04:00",
+    "manual_verified_at": "2026-12-07T07:46:25+00:00",
+    "current_url": "https://jobs.ge/en/?id=767014&view=jobs",
+    "reviewed_fields": {
+      "current_url": "https://jobs.ge/en/?id=767014&view=jobs"
+    },
+    "manual_review_evidence": "Оригинал объявления открыт, есть способ отклика. Срок указан на Jobs.ge."
   },
   {
     "id": "job-1623085e71bfbfc4",
@@ -1428,19 +1447,26 @@
     "match_notes": "Точные языковые требования, опыт и выплаты необходимо сверить.",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
-    "last_checked_at": "2026-12-07T06:00:43+00:00",
-    "status": "needs_review",
-    "last_verified_at": "2026-11-28T06:00:51+00:00",
+    "last_checked_at": "2026-12-07T07:46:25+00:00",
+    "status": "verified",
+    "last_verified_at": "2026-12-07T07:46:25+00:00",
     "missing_since": null,
     "missing_count": 0,
     "last_check_result": {
       "record_id": "job-dae1319bc3e9f493",
-      "checked_at": "2026-12-07T06:00:43+00:00",
-      "outcome": "unavailable",
-      "evidence": "Direct posting HTTP 410; source list healthy=False",
-      "url": "https://jobs.ge/en/?view=jobs&id=770813"
+      "checked_at": "2026-12-07T07:46:25+00:00",
+      "outcome": "verified",
+      "evidence": "Ручное подтверждение: Оригинал объявления открыт, есть способ отклика. Срок указан на Jobs.ge.",
+      "url": "https://jobs.ge/ge/?id=770813&view=jobs"
     },
-    "verification_blocker": "Direct posting HTTP 410; source list healthy=False"
+    "verification_blocker": "Direct posting HTTP 410; source list healthy=False",
+    "reviewed_deadline_at": "2026-12-10T23:59:59+04:00",
+    "manual_verified_at": "2026-12-07T07:46:25+00:00",
+    "current_url": "https://jobs.ge/ge/?id=770813&view=jobs",
+    "reviewed_fields": {
+      "current_url": "https://jobs.ge/ge/?id=770813&view=jobs"
+    },
+    "manual_review_evidence": "Оригинал объявления открыт, есть способ отклика. Срок указан на Jobs.ge."
   },
   {
     "id": "job-ed37734b51478112",
@@ -1720,15 +1746,15 @@
     "category": "Customer Support",
     "languages": "RU или украинский; EN плюс",
     "priority": "B",
-    "status": "needs_review",
+    "status": "verified",
     "source_id": "jobsge",
     "source": "jobs.ge",
     "source_status": "Объявление открыто на дату ручной проверки",
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-07",
     "first_seen_at": "2026-12-06T23:05:18+00:00",
-    "last_checked_at": "2026-12-07T06:00:43+00:00",
-    "last_verified_at": "2026-12-06T23:05:18+00:00",
+    "last_checked_at": "2026-12-07T07:46:25+00:00",
+    "last_verified_at": "2026-12-07T07:46:25+00:00",
     "georgia_eligible": "location_supported",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
@@ -1738,10 +1764,10 @@
     "current_url": "https://www.jobs.ge/ge/ads/?id=772277&view=jobs",
     "last_check_result": {
       "record_id": "job-manual-jobsge-772277",
-      "checked_at": "2026-12-07T06:00:43+00:00",
-      "outcome": "unavailable",
-      "evidence": "Direct posting HTTP 410; source list healthy=False",
-      "url": "https://jobs.ge/en/?view=jobs&id=772277"
+      "checked_at": "2026-12-07T07:46:25+00:00",
+      "outcome": "verified",
+      "evidence": "Ручное подтверждение: Оригинал объявления открыт, есть способ отклика. Срок указан на Jobs.ge.",
+      "url": "https://www.jobs.ge/ge/ads/?id=772277&view=jobs"
     },
     "reviewed_fields": {
       "languages": "RU или украинский; EN плюс",
@@ -1749,7 +1775,11 @@
       "current_url": "https://www.jobs.ge/ge/ads/?id=772277&view=jobs"
     },
     "reviewed_deadline_at": "2027-01-02T23:59:59+04:00",
-    "verification_blocker": "Direct posting HTTP 410; source list healthy=False"
+    "verification_blocker": "Direct posting HTTP 410; source list healthy=False",
+    "manual_verified_at": "2026-12-07T07:46:25+00:00",
+    "missing_since": null,
+    "missing_count": 0,
+    "manual_review_evidence": "Оригинал объявления открыт, есть способ отклика. Срок указан на Jobs.ge."
   },
   {
     "external_id": "hrge-505364",
@@ -1913,15 +1943,15 @@
     "category": "QA",
     "languages": "Уточнить; полное объявление на грузинском",
     "priority": "B",
-    "status": "needs_review",
+    "status": "verified",
     "source_id": "jobsge",
     "source": "jobs.ge",
     "source_status": "Объявление открыто на дату ручной проверки",
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-07",
     "first_seen_at": "2026-12-06T23:05:18+00:00",
-    "last_checked_at": "2026-12-07T06:00:43+00:00",
-    "last_verified_at": "2026-12-06T23:05:18+00:00",
+    "last_checked_at": "2026-12-07T07:46:25+00:00",
+    "last_verified_at": "2026-12-07T07:46:25+00:00",
     "georgia_eligible": "needs_review",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
@@ -1931,10 +1961,10 @@
     "current_url": "https://jobs.ge/ge/?id=770150&view=jobs",
     "last_check_result": {
       "record_id": "job-manual-jobsge-770150",
-      "checked_at": "2026-12-07T06:00:43+00:00",
-      "outcome": "unavailable",
-      "evidence": "Direct posting HTTP 410; source list healthy=False",
-      "url": "https://jobs.ge/en/?view=jobs&id=770150"
+      "checked_at": "2026-12-07T07:46:25+00:00",
+      "outcome": "verified",
+      "evidence": "Ручное подтверждение: Оригинал объявления открыт, есть способ отклика. Срок указан на Jobs.ge.",
+      "url": "https://jobs.ge/ge/?id=770150&view=jobs"
     },
     "reviewed_fields": {
       "languages": "Уточнить; полное объявление на грузинском",
@@ -1942,7 +1972,11 @@
       "current_url": "https://jobs.ge/ge/?id=770150&view=jobs"
     },
     "reviewed_deadline_at": "2026-12-25T23:59:59+04:00",
-    "verification_blocker": "Direct posting HTTP 410; source list healthy=False"
+    "verification_blocker": "Direct posting HTTP 410; source list healthy=False",
+    "manual_verified_at": "2026-12-07T07:46:25+00:00",
+    "missing_since": null,
+    "missing_count": 0,
+    "manual_review_evidence": "Оригинал объявления открыт, есть способ отклика. Срок указан на Jobs.ge."
   },
   {
     "external_id": "hirehive-FTR59E",
@@ -2106,15 +2140,15 @@
     "category": "Customer Support",
     "languages": "EN; RU будет плюсом",
     "priority": "B",
-    "status": "needs_review",
+    "status": "verified",
     "source_id": "jobsge",
     "source": "jobs.ge",
     "source_status": "Объявление открыто на дату ручной проверки",
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-07",
     "first_seen_at": "2026-12-06T23:05:18+00:00",
-    "last_checked_at": "2026-12-07T06:00:43+00:00",
-    "last_verified_at": "2026-12-06T23:05:18+00:00",
+    "last_checked_at": "2026-12-07T07:46:25+00:00",
+    "last_verified_at": "2026-12-07T07:46:25+00:00",
     "georgia_eligible": "location_supported",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
@@ -2124,10 +2158,10 @@
     "current_url": "https://jobs.ge/ge/?id=772248&view=jobs",
     "last_check_result": {
       "record_id": "job-manual-jobsge-772248",
-      "checked_at": "2026-12-07T06:00:43+00:00",
-      "outcome": "unavailable",
-      "evidence": "Direct posting HTTP 410; source list healthy=False",
-      "url": "https://jobs.ge/en/?view=jobs&id=772248"
+      "checked_at": "2026-12-07T07:46:25+00:00",
+      "outcome": "verified",
+      "evidence": "Ручное подтверждение: Оригинал объявления открыт, есть способ отклика. Срок указан на Jobs.ge.",
+      "url": "https://jobs.ge/ge/?id=772248&view=jobs"
     },
     "reviewed_fields": {
       "languages": "EN; RU будет плюсом",
@@ -2135,6 +2169,10 @@
       "current_url": "https://jobs.ge/ge/?id=772248&view=jobs"
     },
     "reviewed_deadline_at": "2027-01-02T23:59:59+04:00",
-    "verification_blocker": "Direct posting HTTP 410; source list healthy=False"
+    "verification_blocker": "Direct posting HTTP 410; source list healthy=False",
+    "manual_verified_at": "2026-12-07T07:46:25+00:00",
+    "missing_since": null,
+    "missing_count": 0,
+    "manual_review_evidence": "Оригинал объявления открыт, есть способ отклика. Срок указан на Jobs.ge."
   }
 ]

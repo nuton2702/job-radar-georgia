@@ -193,7 +193,10 @@ def apply_result(record,outcome,at,evidence,url,history,min_hours=12):
         record.update(missing_since=first,missing_count=count)
         record['status']=record['status'] if record.get('status') in ['closed','archived'] else 'closed' if count>=2 and stamp(at)-stamp(first)>=timedelta(hours=min_hours) else 'needs_review'
     elif outcome=='excluded':record['status']='archived'
-    elif record.get('status') not in ['closed','archived']:record['status']='needs_review'
+    elif record.get('status') not in ['closed','archived']:
+        from review_rules import fresh_manual_confirmation
+        if not (outcome=='unavailable' and record.get('status')=='verified' and fresh_manual_confirmation(record,at)):
+            record['status']='needs_review'
     event=dict(record_id=record['id'],checked_at=at,outcome=outcome,evidence=evidence,url=url)
     record['last_check_result']=event
     history.append(event)

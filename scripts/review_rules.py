@@ -17,6 +17,15 @@ def deadline_passed(value, at):
     except (AttributeError, TypeError, ValueError):
         return False
 
+def fresh_manual_confirmation(record, checked_at):
+    """Keep recent human evidence through an unavailable source, not explicit closure."""
+    try:
+        manual = datetime.fromisoformat(record['manual_verified_at'].replace('Z', '+00:00'))
+        now = datetime.fromisoformat(checked_at.replace('Z', '+00:00'))
+        return timedelta(0) <= now - manual < timedelta(hours=48)
+    except (KeyError, AttributeError, TypeError, ValueError):
+        return False
+
 def jobsge_deadline(published, deadline, observed_at):
     """Infer year only from two date labels and the known observation date."""
     try:
