@@ -6,11 +6,17 @@ const browser=await chromium.launch({headless:true,executablePath:process.env.CH
 const page=await browser.newPage({hasTouch:true});
 await page.route('**/*',r=>r.abort());
 const errors=[];page.on('pageerror',e=>errors.push(String(e)));
-const data=JSON.parse(fs.readFileSync(process.argv[2]||'dist/data/bundle.json','utf8'));
-const now=Date.now();
-data.jobs=data.jobs.slice(0,5).map((j,i)=>({...j,id:'fixture-'+i,status:'needs_review',first_seen_at:[now-3600000,now-2*86400000,now-10*86400000,null,now+86400000][i]}));
-data.jobs.forEach(j=>{if(j.first_seen_at)j.first_seen_at=new Date(j.first_seen_at).toISOString()});
-data.jobs.push({...data.jobs[0],id:'closed-fixture',status:'closed',title:'Closed fixture'}, {...data.jobs[0],id:'archived-fixture',status:'archived',title:'Archived fixture'});
+// Use a controlled clock and synthetic rows; production deadlines must not affect test counts.
+const now=Date.UTC(2026,11,7,8);
+await page.clock.setFixedTime(new Date(now));
+const day=86400000;
+const row=(i,firstSeen)=>({id:'fixture-'+i,company:'Example employer',title:'Support fixture '+i,category:'Customer Support',work_format:'Office',employment_type:'Full-time',languages:'EN',salary:'Not specified',priority:'B',status:'needs_review',current_url:'https://example.com/jobs/'+i,first_seen_at:firstSeen===null?null:new Date(firstSeen).toISOString()});
+const data={jobs:[now-3600000,now-2*day,now-10*day,null,now+day].map((seen,i)=>row(i,seen)),platforms:[],excluded:[],projects:[],update:{},config:{}};
+data.jobs.push(
+ {...row(5,now-3600000),id:'closed-fixture',status:'closed',title:'Closed fixture'},
+ {...row(6,now-3600000),id:'archived-fixture',status:'archived',title:'Archived fixture'},
+ {...row(7,now-3600000),id:'expired-fixture',status:'verified',last_verified_at:new Date(now-3600000).toISOString(),effective_deadline_at:new Date(now-1000).toISOString(),title:'Expired by deadline'}
+);
 let html=fs.readFileSync('dist/index.html','utf8').replace(/<script\b[^>]*>[\s\S]*?<\/script>/g,'').replace(/<link\b[^>]*>/g,'');
 await page.setContent(html);await page.addStyleTag({path:'dist/style.css'});
 await page.evaluate(d=>window.RADAR_DATA=d,data);await page.addScriptTag({path:'dist/app.js'});
@@ -50,17 +56,19 @@ for(const width of [390,1440]){
  await page.setViewportSize({width,height:900});
  await page.locator('[data-page="archive"]').click();
  await page.waitForFunction(()=>document.querySelector('#title').textContent==='Архив вакансий');
- assert.match(await page.locator('#resultCount').textContent(),/: 2 из 2/);
- assert.equal(await page.locator('tbody tr').count(),2);
+ assert.match(await page.locator('#resultCount').textContent(),/: 3 из 3/);
+ assert.equal(await page.locator('tbody tr').count(),3);
  assert.equal(await page.locator('tbody').getByText('Closed fixture',{exact:true}).count(),1);
  assert.equal(await page.locator('tbody').getByText('Archived fixture',{exact:true}).count(),1);
+ assert.equal(await page.locator('tbody').getByText('Expired by deadline',{exact:true}).count(),1);
  await page.locator('#reset').click();
- assert.match(await page.locator('#resultCount').textContent(),/: 2 из 2/);
+ assert.match(await page.locator('#resultCount').textContent(),/: 3 из 3/);
  await page.locator('#archiveSwitch [data-page="jobs"]').click();
  await page.waitForFunction(()=>document.querySelector('#title').textContent==='Вакансии');
  assert.match(await page.locator('#resultCount').textContent(),/: 5 из 5/);
  assert.equal(await page.locator('tbody').getByText('Closed fixture',{exact:true}).count(),0);
  assert.equal(await page.locator('tbody').getByText('Archived fixture',{exact:true}).count(),0);
+ assert.equal(await page.locator('tbody').getByText('Expired by deadline',{exact:true}).count(),0);
 }
 assert.deepEqual(errors,[]);
 console.log('PASS: freshness ranges, unknown/future dates, newest sorting, overview shortcut, reset and seven viewport widths');
