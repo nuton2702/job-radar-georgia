@@ -1,6 +1,6 @@
 {
-  "last_database_update": "2026-12-07T07:50:32+00:00",
-  "last_run_at": "2026-12-07T07:49:22+00:00",
+  "last_database_update": "2026-12-08T06:01:54+00:00",
+  "last_run_at": "2026-12-08T06:00:51+00:00",
   "automation_enabled": true,
   "source_manual_updated_on": "2026-11-21",
   "imported_jobs": 19,
@@ -10,7 +10,7 @@
     {
       "source_id": "wolt",
       "status": "ok",
-      "returned": 7,
+      "returned": 9,
       "name": "Wolt",
       "scope": "Официальный список и JobPosting; только доступные на странице позиции",
       "observation": null,
@@ -19,7 +19,7 @@
     {
       "source_id": "welo",
       "status": "ok",
-      "returned": 472,
+      "returned": 468,
       "name": "Welo Data",
       "scope": "Публичный API; talent pools отдельно от оплачиваемых работ",
       "observation": null,
@@ -28,7 +28,7 @@
     {
       "source_id": "bolt",
       "status": "ok",
-      "returned": 183,
+      "returned": 171,
       "name": "Bolt",
       "scope": "Поиск и проверка конкретных вакансий; отсутствие в списке не закрывает запись",
       "observation": null,
@@ -46,7 +46,7 @@
     {
       "source_id": "supportyourapp",
       "status": "ok",
-      "returned": 82,
+      "returned": 75,
       "name": "SupportYourApp",
       "scope": "Публичный список Workable; отсутствие не подтверждает закрытие",
       "observation": null,
@@ -74,7 +74,7 @@
       "scope": "Только доступность публичной страницы. Поиск и проверка отдельных предложений НЕ подключены.",
       "observation": {
         "page_title": "Projects | DataForce Community",
-        "content_hash": "32dbec097aa75c97",
+        "content_hash": "110402d58a46a080",
         "url": "https://dataforcecommunity.transperfect.com/projects",
         "evidence": "Public page only; projects, country eligibility, rates and payouts NOT verified"
       },
@@ -144,7 +144,7 @@
       "scope": "Только доступность публичной страницы. Поиск и проверка отдельных предложений НЕ подключены.",
       "observation": {
         "page_title": "Remote Jobs | Diaspire",
-        "content_hash": "b2ba7de81e65eef5",
+        "content_hash": "30ff899e1b374573",
         "url": "https://jobs.diaspire.app",
         "evidence": "Public page only; projects, country eligibility, rates and payouts NOT verified"
       },
@@ -158,7 +158,7 @@
       "scope": "Только доступность публичной страницы. Поиск и проверка отдельных предложений НЕ подключены.",
       "observation": {
         "page_title": "Remote Jobs with US & European Companies in Georgia | Stafka",
-        "content_hash": "821fc05d31d60486",
+        "content_hash": "41ae6e298bb653b6",
         "url": "https://stafka.com/ge",
         "evidence": "Public page only; projects, country eligibility, rates and payouts NOT verified"
       },
@@ -228,7 +228,7 @@
     {
       "source_id": "tp-georgia",
       "status": "ok",
-      "returned": 3,
+      "returned": 2,
       "name": "TP Georgia",
       "scope": "Официальный каталог: карточки JobPosting, форма отклика и срок подачи; ошибки не закрывают вакансии.",
       "observation": null,
@@ -237,46 +237,52 @@
     {
       "source_id": "tp-georgia",
       "status": "detail_error",
-      "url": "https://tp-georgia.softgarden.io/job/68543562/TP-Kutaisi-German-Language-Academy-TP-%E1%83%A5%E1%83%A3%E1%83%97%E1%83%90%E1%83%98%E1%83%A1%E1%83%98%E1%83%A1-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%98-%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1-%E1%83%90%E1%83%99%E1%83%90%E1%83%93%E1%83%94%E1%83%9B%E1%83%98%E1%83%90?jobDbPVId=292351357&l=en",
+      "url": "https://tp-georgia.softgarden.io/job/66741861/Deutschsprachige-r-Operations-Customer-Expert-Volkswagen-FS-Tbilisi-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%97%E1%83%90-%E1%83%9D%E1%83%9E%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A2%E1%83%98-%E1%83%97%E1%83%91%E1%83%98%E1%83%9A%E1%83%98%E1%83%A1%E1%83%98?jobDbPVId=292823207&l=en",
       "error": "No application action"
     },
     {
       "source_id": "tp-georgia",
       "status": "detail_error",
-      "url": "https://tp-georgia.softgarden.io/job/64298168/Deutschsprachige-r-Kundenexpert-in-Finance-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%97%E1%83%90-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%A1%E1%83%90%E1%83%AE%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A2%E1%83%98?jobDbPVId=291698596&l=en",
+      "url": "https://tp-georgia.softgarden.io/job/64298168/Deutschsprachige-r-Kundenexpert-in-Finance-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%97%E1%83%90-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%A1%E1%83%90%E1%83%AE%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A2%E1%83%98?jobDbPVId=292822852&l=en",
       "error": "No application action"
     },
     {
       "source_id": "tp-georgia",
       "status": "detail_error",
-      "url": "https://tp-georgia.softgarden.io/job/68568532/Deutschsprachige-r-Operations-Customer-Expert-Volkswagen-FS-Kutaisi-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%97%E1%83%90-%E1%83%9D%E1%83%9E%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A2%E1%83%98-%E1%83%A5%E1%83%A3%E1%83%97%E1%83%90%E1%83%98%E1%83%A1%E1%83%98?jobDbPVId=291698516&l=en",
+      "url": "https://tp-georgia.softgarden.io/job/68568532/Deutschsprachige-r-Operations-Customer-Expert-Volkswagen-FS-Kutaisi-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%97%E1%83%90-%E1%83%9D%E1%83%9E%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A2%E1%83%98-%E1%83%A5%E1%83%A3%E1%83%97%E1%83%90%E1%83%98%E1%83%A1%E1%83%98?jobDbPVId=292822767&l=en",
       "error": "No application action"
     },
     {
       "source_id": "tp-georgia",
       "status": "detail_error",
-      "url": "https://tp-georgia.softgarden.io/job/66741861/Deutschsprachige-r-Operations-Customer-Expert-Volkswagen-FS-Tbilisi-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%97%E1%83%90-%E1%83%9D%E1%83%9E%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A2%E1%83%98-%E1%83%97%E1%83%91%E1%83%98%E1%83%9A%E1%83%98%E1%83%A1%E1%83%98?jobDbPVId=291698376&l=en",
+      "url": "https://tp-georgia.softgarden.io/job/68543562/TP-Kutaisi-German-Language-Academy-TP-%E1%83%A5%E1%83%A3%E1%83%97%E1%83%90%E1%83%98%E1%83%A1%E1%83%98%E1%83%A1-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%98-%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1-%E1%83%90%E1%83%99%E1%83%90%E1%83%93%E1%83%94%E1%83%9B%E1%83%98%E1%83%90?jobDbPVId=292822067&l=en",
       "error": "No application action"
     },
     {
       "source_id": "reviewed-postings",
       "status": "ok",
-      "returned": 6,
+      "returned": 5,
       "name": "Проверенные объявления",
       "scope": "Повторная проверка конкретных вручную найденных объявлений; поиск по всему каталогу не подключён.",
       "observation": null,
       "discovery": null
+    },
+    {
+      "source_id": "reviewed-postings",
+      "status": "detail_error",
+      "url": "https://softswiss.teamtailor.com/jobs/8709925-setup-manager-junior",
+      "error": "Posting identity or application content changed; review required"
     }
   ],
-  "new_jobs": 0,
-  "checked_jobs": 40,
-  "verified_jobs": 25,
-  "total_jobs": 40,
+  "new_jobs": 2,
+  "checked_jobs": 42,
+  "verified_jobs": 24,
+  "total_jobs": 42,
   "coverage_note": "Поиск: Wolt, Welo Data, Bolt, RWS TrainAI, SupportYourApp, TELUS Digital AI, Jobs.ge, Concentrix, COLIBRIX ONE, Pharmbills, TP Georgia, Проверенные объявления. Общие страницы платформ не подтверждают проекты. Ограничения и ошибки — в результатах источников.",
   "schedule_configured": true,
   "scheduled_run_confirmed": true,
-  "last_run_event": "push",
-  "last_run_id": "47774941094",
+  "last_run_event": "workflow_dispatch",
+  "last_run_id": "47998680053",
   "last_scheduled_attempt_at": "2026-12-06T22:28:58+00:00",
   "last_scheduled_completed_at": "2026-12-06T22:29:48+00:00",
   "last_scheduled_run_id": "47710329522"
