@@ -14,7 +14,7 @@
     "kyc": "Требования уточнить",
     "projects_status": "Источник недоступен для проверки",
     "verified_rates": null,
-    "last_checked_at": "2026-12-09T06:00:41+00:00",
+    "last_checked_at": "2026-12-09T20:55:33+00:00",
     "last_verified_at": null,
     "availability_status": "needs_review",
     "payment_verification_status": "needs_review"
@@ -34,14 +34,14 @@
     "kyc": "Требования уточнить",
     "projects_status": "Проверена только публичная страница; проекты и выплаты не подтверждены",
     "verified_rates": null,
-    "last_checked_at": "2026-12-09T06:00:41+00:00",
+    "last_checked_at": "2026-12-09T20:55:33+00:00",
     "last_verified_at": null,
     "availability_status": "public_page_accessible",
     "payment_verification_status": "needs_review",
-    "public_page_checked_at": "2026-12-09T06:00:41+00:00",
+    "public_page_checked_at": "2026-12-09T20:55:33+00:00",
     "public_observation": {
       "page_title": "Projects | DataForce Community",
-      "content_hash": "b11aa45a21930179",
+      "content_hash": "196c4a64486d3327",
       "url": "https://dataforcecommunity.transperfect.com/projects",
       "evidence": "Public page only; projects, country eligibility, rates and payouts NOT verified"
     }
@@ -61,7 +61,7 @@
     "kyc": "Требования уточнить",
     "projects_status": "Источник недоступен для проверки",
     "verified_rates": null,
-    "last_checked_at": "2026-12-09T06:00:41+00:00",
+    "last_checked_at": "2026-12-09T20:55:33+00:00",
     "last_verified_at": null,
     "availability_status": "needs_review",
     "payment_verification_status": "needs_review"
@@ -81,7 +81,7 @@
     "kyc": "Требования уточнить",
     "projects_status": "Источник недоступен для проверки",
     "verified_rates": null,
-    "last_checked_at": "2026-12-09T06:00:41+00:00",
+    "last_checked_at": "2026-12-09T20:55:33+00:00",
     "last_verified_at": null,
     "availability_status": "needs_review",
     "payment_verification_status": "needs_review"
@@ -101,11 +101,11 @@
     "kyc": "Требования уточнить",
     "projects_status": "Проверен публичный список; доступность конкретных проектов для вас не гарантирована",
     "verified_rates": null,
-    "last_checked_at": "2026-12-09T06:00:41+00:00",
-    "last_verified_at": "2026-12-09T06:00:41+00:00",
+    "last_checked_at": "2026-12-09T20:55:33+00:00",
+    "last_verified_at": "2026-12-09T20:55:33+00:00",
     "availability_status": "official_board_accessible",
     "payment_verification_status": "needs_review",
-    "public_page_checked_at": "2026-12-09T06:00:41+00:00",
+    "public_page_checked_at": "2026-12-09T20:55:33+00:00",
     "public_observation": null
   },
   {
@@ -123,11 +123,11 @@
     "kyc": "Требования уточнить",
     "projects_status": "Проверен публичный список; доступность конкретных проектов для вас не гарантирована",
     "verified_rates": null,
-    "last_checked_at": "2026-12-09T06:00:41+00:00",
-    "last_verified_at": "2026-12-09T06:00:41+00:00",
+    "last_checked_at": "2026-12-09T20:55:33+00:00",
+    "last_verified_at": "2026-12-09T20:55:33+00:00",
     "availability_status": "official_board_accessible",
     "payment_verification_status": "needs_review",
-    "public_page_checked_at": "2026-12-09T06:00:41+00:00",
+    "public_page_checked_at": "2026-12-09T20:55:33+00:00",
     "public_observation": null
   },
   {
@@ -145,14 +145,14 @@
     "kyc": "Требования уточнить",
     "projects_status": "Проверена только публичная страница; проекты и выплаты не подтверждены",
     "verified_rates": null,
-    "last_checked_at": "2026-12-09T06:00:41+00:00",
+    "last_checked_at": "2026-12-09T20:55:33+00:00",
     "last_verified_at": null,
     "availability_status": "public_page_accessible",
     "payment_verification_status": "needs_review",
-    "public_page_checked_at": "2026-12-09T06:00:41+00:00",
+    "public_page_checked_at": "2026-12-09T20:55:33+00:00",
     "public_observation": {
       "page_title": "Earn Money Training AI — Remote Projects for Experts | Mindrift AI Training Jobs Remote Work",
-      "content_hash": "8bed8947803c8626",
+      "content_hash": "6255d274132fffef",
       "url": "https://mindrift.ai/apply",
       "evidence": "Public page only; projects, country eligibility, rates and payouts NOT verified"
     }
@@ -172,14 +172,14 @@
     "kyc": "Требования уточнить",
     "projects_status": "Проверена только публичная страница; проекты и выплаты не подтверждены",
     "verified_rates": null,
-    "last_checked_at": "2026-12-09T06:00:41+00:00",
+    "last_checked_at": "2026-12-09T20:55:33+00:00",
     "last_verified_at": null,
     "availability_status": "public_page_accessible",
     "payment_verification_status": "needs_review",
-    "public_page_checked_at": "2026-12-09T06:00:41+00:00",
+    "public_page_checked_at": "2026-12-09T20:55:33+00:00",
     "public_observation": {
       "page_title": "Open Freelance Projects | OneForma",
-      "content_hash": "b837169de050f81d",
+      "content_hash": "82a7975b6d06d975",
       "url": "https://www.oneforma.com/projects/",
       "evidence": "Public page only; projects, country eligibility, rates and payouts NOT verified"
     }
@@ -199,7 +199,7 @@
     "kyc": "Требования уточнить",
     "projects_status": "Источник недоступен для проверки",
     "verified_rates": null,
-    "last_checked_at": "2026-12-09T06:00:41+00:00",
+    "last_checked_at": "2026-12-09T20:55:33+00:00",
     "last_verified_at": null,
     "availability_status": "needs_review",
     "payment_verification_status": "needs_review"
@@ -219,11 +219,11 @@
     "kyc": "Требования уточнить",
     "projects_status": "Проверена только публичная страница; проекты и выплаты не подтверждены",
     "verified_rates": null,
-    "last_checked_at": "2026-12-09T06:00:41+00:00",
+    "last_checked_at": "2026-12-09T20:55:33+00:00",
     "last_verified_at": null,
     "availability_status": "public_page_accessible",
     "payment_verification_status": "needs_review",
-    "public_page_checked_at": "2026-12-09T06:00:41+00:00",
+    "public_page_checked_at": "2026-12-09T20:55:33+00:00",
     "public_observation": {
       "page_title": "Where experts shape the future of AI | Outlier",
       "content_hash": "272128aeee3c1d60",
@@ -246,11 +246,11 @@
     "kyc": "Требования уточнить",
     "projects_status": "Проверен публичный список; доступность конкретных проектов для вас не гарантирована",
     "verified_rates": null,
-    "last_checked_at": "2026-12-09T06:00:41+00:00",
-    "last_verified_at": "2026-12-09T06:00:41+00:00",
+    "last_checked_at": "2026-12-09T20:55:33+00:00",
+    "last_verified_at": "2026-12-09T20:55:33+00:00",
     "availability_status": "official_board_accessible",
     "payment_verification_status": "needs_review",
-    "public_page_checked_at": "2026-12-09T06:00:41+00:00",
+    "public_page_checked_at": "2026-12-09T20:55:33+00:00",
     "public_observation": null
   },
   {
@@ -268,11 +268,11 @@
     "kyc": "Требования уточнить",
     "projects_status": "Проверена только публичная страница; проекты и выплаты не подтверждены",
     "verified_rates": null,
-    "last_checked_at": "2026-12-09T06:00:41+00:00",
+    "last_checked_at": "2026-12-09T20:55:33+00:00",
     "last_verified_at": null,
     "availability_status": "public_page_accessible",
     "payment_verification_status": "needs_review",
-    "public_page_checked_at": "2026-12-09T06:00:41+00:00",
+    "public_page_checked_at": "2026-12-09T20:55:33+00:00",
     "public_observation": {
       "page_title": "Remote Jobs | Diaspire",
       "content_hash": "30ff899e1b374573",
@@ -295,11 +295,11 @@
     "kyc": "Требования уточнить",
     "projects_status": "Проверена только публичная страница; проекты и выплаты не подтверждены",
     "verified_rates": null,
-    "last_checked_at": "2026-12-09T06:00:41+00:00",
+    "last_checked_at": "2026-12-09T20:55:33+00:00",
     "last_verified_at": null,
     "availability_status": "public_page_accessible",
     "payment_verification_status": "needs_review",
-    "public_page_checked_at": "2026-12-09T06:00:41+00:00",
+    "public_page_checked_at": "2026-12-09T20:55:33+00:00",
     "public_observation": {
       "page_title": "Remote Jobs with US & European Companies in Georgia | Stafka",
       "content_hash": "32ff6a0edc95e821",
