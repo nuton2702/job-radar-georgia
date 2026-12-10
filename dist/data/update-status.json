@@ -1,6 +1,6 @@
 {
-  "last_database_update": "2026-12-10T06:01:53+00:00",
-  "last_run_at": "2026-12-10T06:00:42+00:00",
+  "last_database_update": "2026-12-10T22:41:38+00:00",
+  "last_run_at": "2026-12-10T22:40:21+00:00",
   "automation_enabled": true,
   "source_manual_updated_on": "2026-11-21",
   "imported_jobs": 19,
@@ -10,7 +10,7 @@
     {
       "source_id": "wolt",
       "status": "ok",
-      "returned": 9,
+      "returned": 10,
       "name": "Wolt",
       "scope": "Официальный список и JobPosting; только доступные на странице позиции",
       "observation": null,
@@ -19,7 +19,7 @@
     {
       "source_id": "welo",
       "status": "ok",
-      "returned": 462,
+      "returned": 473,
       "name": "Welo Data",
       "scope": "Публичный API; talent pools отдельно от оплачиваемых работ",
       "observation": null,
@@ -28,7 +28,7 @@
     {
       "source_id": "bolt",
       "status": "ok",
-      "returned": 165,
+      "returned": 159,
       "name": "Bolt",
       "scope": "Поиск и проверка конкретных вакансий; отсутствие в списке не закрывает запись",
       "observation": null,
@@ -37,7 +37,7 @@
     {
       "source_id": "rws",
       "status": "ok",
-      "returned": 128,
+      "returned": 131,
       "name": "RWS TrainAI",
       "scope": "Публичный список Lever; базы кандидатов отдельно",
       "observation": null,
@@ -46,7 +46,7 @@
     {
       "source_id": "supportyourapp",
       "status": "ok",
-      "returned": 78,
+      "returned": 84,
       "name": "SupportYourApp",
       "scope": "Публичный список Workable; отсутствие не подтверждает закрытие",
       "observation": null,
@@ -74,7 +74,7 @@
       "scope": "Только доступность публичной страницы. Поиск и проверка отдельных предложений НЕ подключены.",
       "observation": {
         "page_title": "Projects | DataForce Community",
-        "content_hash": "d4caffb885e11c3d",
+        "content_hash": "9f588212d6a3c5a5",
         "url": "https://dataforcecommunity.transperfect.com/projects",
         "evidence": "Public page only; projects, country eligibility, rates and payouts NOT verified"
       },
@@ -228,7 +228,7 @@
     {
       "source_id": "tp-georgia",
       "status": "ok",
-      "returned": 2,
+      "returned": 0,
       "name": "TP Georgia",
       "scope": "Официальный каталог: карточки JobPosting, форма отклика и срок подачи; ошибки не закрывают вакансии.",
       "observation": null,
@@ -274,16 +274,16 @@
       "error": "Posting identity or application content changed; review required"
     }
   ],
-  "new_jobs": 0,
-  "checked_jobs": 42,
+  "new_jobs": 1,
+  "checked_jobs": 43,
   "verified_jobs": 17,
-  "total_jobs": 42,
+  "total_jobs": 43,
   "coverage_note": "Поиск: Wolt, Welo Data, Bolt, RWS TrainAI, SupportYourApp, TELUS Digital AI, Jobs.ge, Concentrix, COLIBRIX ONE, Pharmbills, TP Georgia, Проверенные объявления. Общие страницы платформ не подтверждают проекты. Ограничения и ошибки — в результатах источников.",
   "schedule_configured": true,
   "scheduled_run_confirmed": true,
-  "last_run_event": "workflow_dispatch",
-  "last_run_id": "48483888481",
-  "last_scheduled_attempt_at": "2026-12-09T20:55:33+00:00",
-  "last_scheduled_completed_at": "2026-12-09T20:56:37+00:00",
-  "last_scheduled_run_id": "48403198283"
+  "last_run_event": "schedule",
+  "last_run_id": "48664748108",
+  "last_scheduled_attempt_at": "2026-12-10T22:40:21+00:00",
+  "last_scheduled_completed_at": "2026-12-10T22:41:38+00:00",
+  "last_scheduled_run_id": "48664748108"
 }
