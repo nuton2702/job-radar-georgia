@@ -1,6 +1,6 @@
 {
-  "last_database_update": "2026-12-12T06:01:52+00:00",
-  "last_run_at": "2026-12-12T06:00:39+00:00",
+  "last_database_update": "2026-12-12T22:10:06+00:00",
+  "last_run_at": "2026-12-12T22:09:01+00:00",
   "automation_enabled": true,
   "source_manual_updated_on": "2026-11-21",
   "imported_jobs": 19,
@@ -46,7 +46,7 @@
     {
       "source_id": "supportyourapp",
       "status": "ok",
-      "returned": 90,
+      "returned": 89,
       "name": "SupportYourApp",
       "scope": "Публичный список Workable; отсутствие не подтверждает закрытие",
       "observation": null,
@@ -274,16 +274,16 @@
       "error": "Posting identity or application content changed; review required"
     }
   ],
-  "new_jobs": 0,
-  "checked_jobs": 43,
-  "verified_jobs": 17,
-  "total_jobs": 43,
+  "new_jobs": 1,
+  "checked_jobs": 44,
+  "verified_jobs": 18,
+  "total_jobs": 44,
   "coverage_note": "Поиск: Wolt, Welo Data, Bolt, RWS TrainAI, SupportYourApp, TELUS Digital AI, Jobs.ge, Concentrix, COLIBRIX ONE, Pharmbills, TP Georgia, Проверенные объявления. Общие страницы платформ не подтверждают проекты. Ограничения и ошибки — в результатах источников.",
   "schedule_configured": true,
   "scheduled_run_confirmed": true,
-  "last_run_event": "workflow_dispatch",
-  "last_run_id": "48939222603",
-  "last_scheduled_attempt_at": "2026-12-11T23:28:05+00:00",
-  "last_scheduled_completed_at": "2026-12-11T23:29:04+00:00",
-  "last_scheduled_run_id": "48898053895"
+  "last_run_event": "schedule",
+  "last_run_id": "49032532404",
+  "last_scheduled_attempt_at": "2026-12-12T22:09:01+00:00",
+  "last_scheduled_completed_at": "2026-12-12T22:10:06+00:00",
+  "last_scheduled_run_id": "49032532404"
 }
