@@ -1285,7 +1285,7 @@
     "id": "job-12d23c677102f572",
     "first_seen_at": "2026-11-22T00:50:17+00:00",
     "source_manual_checked_on": null,
-    "source_status": null,
+    "source_status": "Объявление больше не принимает отклики",
     "source_sheet": null,
     "salary": "Не указана",
     "experience": "Уточнить",
@@ -1312,19 +1312,21 @@
     "match_notes": "Точные языковые требования, опыт и выплаты необходимо сверить.",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
-    "last_checked_at": "2026-12-14T06:00:48+00:00",
-    "status": "needs_review",
+    "last_checked_at": "2026-12-14T12:15:23.392Z",
+    "status": "closed",
     "last_verified_at": "2026-12-08T06:33:19+00:00",
     "missing_since": null,
     "missing_count": 0,
     "last_check_result": {
       "record_id": "job-12d23c677102f572",
-      "checked_at": "2026-12-14T06:00:48+00:00",
-      "outcome": "unavailable",
-      "evidence": "Direct posting was retrieved but identity/open status could not be confirmed",
+      "checked_at": "2026-12-14T12:15:23.392Z",
+      "outcome": "closed",
+      "evidence": "Workable: ссылка на объявление перенаправляет на текущий список с not_found=true; этой вакансии в списке нет.",
       "url": "https://apply.workable.com/j/1BE58C7765"
     },
-    "verification_blocker": "Direct posting was retrieved but identity/open status could not be confirmed"
+    "manual_reviewed_at": "2026-12-14T12:15:23.392Z",
+    "manual_review_evidence": "Workable: ссылка на объявление перенаправляет на текущий список с not_found=true; этой вакансии в списке нет.",
+    "manual_status": "closed"
   },
   {
     "id": "job-3a6e9e3e0369d25d",
@@ -1747,15 +1749,15 @@
     "category": "Customer Support",
     "languages": "RU или украинский; EN плюс",
     "priority": "B",
-    "status": "needs_review",
+    "status": "verified",
     "source_id": "jobsge",
     "source": "jobs.ge",
     "source_status": "Объявление открыто на дату ручной проверки",
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-07",
     "first_seen_at": "2026-12-06T23:05:18+00:00",
-    "last_checked_at": "2026-12-14T06:00:48+00:00",
-    "last_verified_at": "2026-12-07T07:46:25+00:00",
+    "last_checked_at": "2026-12-14T12:15:23.392Z",
+    "last_verified_at": "2026-12-14T12:15:23.392Z",
     "georgia_eligible": "location_supported",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
@@ -1765,10 +1767,10 @@
     "current_url": "https://www.jobs.ge/ge/ads/?id=772277&view=jobs",
     "last_check_result": {
       "record_id": "job-manual-jobsge-772277",
-      "checked_at": "2026-12-14T06:00:48+00:00",
-      "outcome": "unavailable",
-      "evidence": "Direct posting HTTP 410; source list healthy=False",
-      "url": "https://jobs.ge/en/?view=jobs&id=772277"
+      "checked_at": "2026-12-14T12:15:23.392Z",
+      "outcome": "verified",
+      "evidence": "Объявление Leader-Bet доступно на Jobs.ge; отклики до 2 января 2027.",
+      "url": "https://www.jobs.ge/ge/ads/?id=772277&view=jobs"
     },
     "reviewed_fields": {
       "languages": "RU или украинский; EN плюс",
@@ -1776,11 +1778,11 @@
       "current_url": "https://www.jobs.ge/ge/ads/?id=772277&view=jobs"
     },
     "reviewed_deadline_at": "2027-01-02T23:59:59+04:00",
-    "verification_blocker": "Direct posting HTTP 410; source list healthy=False",
-    "manual_verified_at": "2026-12-07T07:46:25+00:00",
+    "manual_verified_at": "2026-12-14T12:15:23.392Z",
     "missing_since": null,
     "missing_count": 0,
-    "manual_review_evidence": "Оригинал объявления открыт, есть способ отклика. Срок указан на Jobs.ge."
+    "manual_review_evidence": "Объявление Leader-Bet доступно на Jobs.ge; отклики до 2 января 2027.",
+    "manual_reviewed_at": "2026-12-14T12:15:23.392Z"
   },
   {
     "external_id": "hrge-505364",
@@ -1944,15 +1946,15 @@
     "category": "QA",
     "languages": "Уточнить; полное объявление на грузинском",
     "priority": "B",
-    "status": "needs_review",
+    "status": "verified",
     "source_id": "jobsge",
     "source": "jobs.ge",
     "source_status": "Объявление открыто на дату ручной проверки",
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-07",
     "first_seen_at": "2026-12-06T23:05:18+00:00",
-    "last_checked_at": "2026-12-14T06:00:48+00:00",
-    "last_verified_at": "2026-12-07T07:46:25+00:00",
+    "last_checked_at": "2026-12-14T12:15:23.392Z",
+    "last_verified_at": "2026-12-14T12:15:23.392Z",
     "georgia_eligible": "needs_review",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
@@ -1962,10 +1964,10 @@
     "current_url": "https://jobs.ge/ge/?id=770150&view=jobs",
     "last_check_result": {
       "record_id": "job-manual-jobsge-770150",
-      "checked_at": "2026-12-14T06:00:48+00:00",
-      "outcome": "unavailable",
-      "evidence": "Direct posting HTTP 410; source list healthy=False",
-      "url": "https://jobs.ge/en/?view=jobs&id=770150"
+      "checked_at": "2026-12-14T12:15:23.392Z",
+      "outcome": "verified",
+      "evidence": "Объявление ProCredit Junior QA доступно на Jobs.ge; отклики до 25 декабря 2026.",
+      "url": "https://jobs.ge/ge/?id=770150&view=jobs"
     },
     "reviewed_fields": {
       "languages": "Уточнить; полное объявление на грузинском",
@@ -1973,11 +1975,11 @@
       "current_url": "https://jobs.ge/ge/?id=770150&view=jobs"
     },
     "reviewed_deadline_at": "2026-12-25T23:59:59+04:00",
-    "verification_blocker": "Direct posting HTTP 410; source list healthy=False",
-    "manual_verified_at": "2026-12-07T07:46:25+00:00",
+    "manual_verified_at": "2026-12-14T12:15:23.392Z",
     "missing_since": null,
     "missing_count": 0,
-    "manual_review_evidence": "Оригинал объявления открыт, есть способ отклика. Срок указан на Jobs.ge."
+    "manual_review_evidence": "Объявление ProCredit Junior QA доступно на Jobs.ge; отклики до 25 декабря 2026.",
+    "manual_reviewed_at": "2026-12-14T12:15:23.392Z"
   },
   {
     "external_id": "hirehive-FTR59E",
@@ -2070,14 +2072,14 @@
     "category": "Customer Support",
     "languages": "RU B2+ / EN B1+",
     "priority": "C",
-    "status": "needs_review",
+    "status": "closed",
     "source_id": "reviewed-postings",
     "source": "softswiss.teamtailor.com",
-    "source_status": "Объявление открыто на дату ручной проверки",
+    "source_status": "Объявление больше не принимает отклики",
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-07",
     "first_seen_at": "2026-12-06T23:05:18+00:00",
-    "last_checked_at": "2026-12-14T06:00:48+00:00",
+    "last_checked_at": "2026-12-14T12:15:23.392Z",
     "last_verified_at": "2026-12-07T07:49:22+00:00",
     "georgia_eligible": "needs_review",
     "payment_eligibility": "needs_review",
@@ -2088,9 +2090,9 @@
     "current_url": "https://softswiss.teamtailor.com/jobs/8709925-setup-manager-junior",
     "last_check_result": {
       "record_id": "job-manual-teamtailor-8709925",
-      "checked_at": "2026-12-14T06:00:48+00:00",
-      "outcome": "unavailable",
-      "evidence": "Posting identity or application content changed; review required",
+      "checked_at": "2026-12-14T12:15:23.392Z",
+      "outcome": "closed",
+      "evidence": "Teamtailor: This position is no longer active.",
       "url": "https://softswiss.teamtailor.com/jobs/8709925-setup-manager-junior"
     },
     "reviewed_fields": {
@@ -2120,7 +2122,10 @@
     },
     "original_url": "https://softswiss.teamtailor.com/jobs/8709925-setup-manager-junior",
     "missing_since": null,
-    "missing_count": 0
+    "missing_count": 0,
+    "manual_reviewed_at": "2026-12-14T12:15:23.392Z",
+    "manual_review_evidence": "Teamtailor: This position is no longer active.",
+    "manual_status": "closed"
   },
   {
     "external_id": "772248",
@@ -2141,15 +2146,15 @@
     "category": "Customer Support",
     "languages": "EN; RU будет плюсом",
     "priority": "B",
-    "status": "needs_review",
+    "status": "verified",
     "source_id": "jobsge",
     "source": "jobs.ge",
     "source_status": "Объявление открыто на дату ручной проверки",
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-07",
     "first_seen_at": "2026-12-06T23:05:18+00:00",
-    "last_checked_at": "2026-12-14T06:00:48+00:00",
-    "last_verified_at": "2026-12-07T07:46:25+00:00",
+    "last_checked_at": "2026-12-14T12:15:23.392Z",
+    "last_verified_at": "2026-12-14T12:15:23.392Z",
     "georgia_eligible": "location_supported",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
@@ -2159,10 +2164,10 @@
     "current_url": "https://jobs.ge/ge/?id=772248&view=jobs",
     "last_check_result": {
       "record_id": "job-manual-jobsge-772248",
-      "checked_at": "2026-12-14T06:00:48+00:00",
-      "outcome": "unavailable",
-      "evidence": "Direct posting HTTP 410; source list healthy=False",
-      "url": "https://jobs.ge/en/?view=jobs&id=772248"
+      "checked_at": "2026-12-14T12:15:23.392Z",
+      "outcome": "verified",
+      "evidence": "Объявление BS/2 доступно на Jobs.ge; отклики до 2 января 2027.",
+      "url": "https://jobs.ge/ge/?id=772248&view=jobs"
     },
     "reviewed_fields": {
       "languages": "EN; RU будет плюсом",
@@ -2170,11 +2175,11 @@
       "current_url": "https://jobs.ge/ge/?id=772248&view=jobs"
     },
     "reviewed_deadline_at": "2027-01-02T23:59:59+04:00",
-    "verification_blocker": "Direct posting HTTP 410; source list healthy=False",
-    "manual_verified_at": "2026-12-07T07:46:25+00:00",
+    "manual_verified_at": "2026-12-14T12:15:23.392Z",
     "missing_since": null,
     "missing_count": 0,
-    "manual_review_evidence": "Оригинал объявления открыт, есть способ отклика. Срок указан на Jobs.ge."
+    "manual_review_evidence": "Объявление BS/2 доступно на Jobs.ge; отклики до 2 января 2027.",
+    "manual_reviewed_at": "2026-12-14T12:15:23.392Z"
   },
   {
     "id": "job-2ff63c2cf7751309",
@@ -2312,7 +2317,7 @@
     "id": "job-97e9fdb3a5d72404",
     "first_seen_at": "2026-12-12T22:09:01+00:00",
     "source_manual_checked_on": null,
-    "source_status": null,
+    "source_status": "Объявление больше не принимает отклики",
     "source_sheet": null,
     "salary": "Не указана",
     "experience": "Associate",
@@ -2339,17 +2344,20 @@
     "match_notes": "Точные языковые требования, опыт и выплаты необходимо сверить.",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
-    "last_checked_at": "2026-12-14T06:00:48+00:00",
-    "status": "verified",
+    "last_checked_at": "2026-12-14T12:15:23.392Z",
+    "status": "closed",
     "last_verified_at": "2026-12-14T06:00:48+00:00",
     "missing_since": null,
     "missing_count": 0,
     "last_check_result": {
       "record_id": "job-97e9fdb3a5d72404",
-      "checked_at": "2026-12-14T06:00:48+00:00",
-      "outcome": "verified",
-      "evidence": "Specific posting in official public Workable feed",
+      "checked_at": "2026-12-14T12:15:23.392Z",
+      "outcome": "closed",
+      "evidence": "Workable: This job is no longer available.",
       "url": "https://apply.workable.com/j/7B5BFACF89"
-    }
+    },
+    "manual_reviewed_at": "2026-12-14T12:15:23.392Z",
+    "manual_review_evidence": "Workable: This job is no longer available.",
+    "manual_status": "closed"
   }
 ]
