@@ -1,6 +1,6 @@
 {
-  "last_database_update": "2026-12-14T06:01:58+00:00",
-  "last_run_at": "2026-12-14T06:00:48+00:00",
+  "last_database_update": "2026-12-14T12:29:54+00:00",
+  "last_run_at": "2026-12-14T12:28:47+00:00",
   "automation_enabled": true,
   "source_manual_updated_on": "2026-11-21",
   "imported_jobs": 19,
@@ -28,7 +28,7 @@
     {
       "source_id": "bolt",
       "status": "ok",
-      "returned": 156,
+      "returned": 155,
       "name": "Bolt",
       "scope": "Поиск и проверка конкретных вакансий; отсутствие в списке не закрывает запись",
       "observation": null,
@@ -46,7 +46,7 @@
     {
       "source_id": "supportyourapp",
       "status": "ok",
-      "returned": 88,
+      "returned": 80,
       "name": "SupportYourApp",
       "scope": "Публичный список Workable; отсутствие не подтверждает закрытие",
       "observation": null,
@@ -109,7 +109,7 @@
       "scope": "Только доступность публичной страницы. Поиск и проверка отдельных предложений НЕ подключены.",
       "observation": {
         "page_title": "Open Freelance Projects | OneForma",
-        "content_hash": "1620a3d731a3e7a3",
+        "content_hash": "2f980a7e3bdfeda7",
         "url": "https://www.oneforma.com/projects/",
         "evidence": "Public page only; projects, country eligibility, rates and payouts NOT verified"
       },
@@ -181,12 +181,6 @@
       "discovery": null
     },
     {
-      "source_id": "concentrix",
-      "status": "detail_error",
-      "url": "https://jobs.concentrix.com/job-search/?country=Georgia",
-      "error": "Incomplete posting R1762783"
-    },
-    {
       "source_id": "linkedin",
       "status": "error",
       "name": "LinkedIn",
@@ -196,7 +190,7 @@
     {
       "source_id": "colibrix",
       "status": "ok",
-      "returned": 14,
+      "returned": 13,
       "name": "COLIBRIX ONE",
       "scope": "Официальный список Workable вместо LinkedIn",
       "observation": null,
@@ -228,7 +222,7 @@
     {
       "source_id": "tp-georgia",
       "status": "ok",
-      "returned": 1,
+      "returned": 4,
       "name": "TP Georgia",
       "scope": "Официальный каталог: карточки JobPosting, форма отклика и срок подачи; ошибки не закрывают вакансии.",
       "observation": null,
@@ -237,7 +231,7 @@
     {
       "source_id": "tp-georgia",
       "status": "detail_error",
-      "url": "https://tp-georgia.softgarden.io/job/64553393/German-English-Speaking-Operations-Customer-Expert-E-mobility-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A-%E1%83%93%E1%83%90-%E1%83%98%E1%83%9C%E1%83%92%E1%83%9A%E1%83%98%E1%83%A1%E1%83%A3%E1%83%A0%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%97%E1%83%90-%E1%83%9D%E1%83%9E%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A2%E1%83%98?jobDbPVId=292893832&l=en",
+      "url": "https://tp-georgia.softgarden.io/job/64553393/German-English-Speaking-Operations-Customer-Expert-E-mobility-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A-%E1%83%93%E1%83%90-%E1%83%98%E1%83%9C%E1%83%92%E1%83%9A%E1%83%98%E1%83%A1%E1%83%A3%E1%83%A0%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%97%E1%83%90-%E1%83%9D%E1%83%9E%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A2%E1%83%98?jobDbPVId=293437377&l=en",
       "error": "No application action"
     },
     {
@@ -261,7 +255,7 @@
     {
       "source_id": "reviewed-postings",
       "status": "ok",
-      "returned": 5,
+      "returned": 6,
       "name": "Проверенные объявления",
       "scope": "Повторная проверка конкретных вручную найденных объявлений; поиск по всему каталогу не подключён.",
       "observation": null,
@@ -272,17 +266,23 @@
       "status": "detail_error",
       "url": "https://softswiss.teamtailor.com/jobs/8709925-setup-manager-junior",
       "error": "Posting identity or application content changed; review required"
+    },
+    {
+      "source_id": "reviewed-postings",
+      "status": "detail_error",
+      "url": "https://ge.linkedin.com/jobs/view/russian-customer-support-payment-representative-%E2%80%93-junior-at-zenith-limited-4498416371",
+      "error": "robots disallows retrieval"
     }
   ],
   "new_jobs": 0,
-  "checked_jobs": 44,
-  "verified_jobs": 18,
-  "total_jobs": 44,
+  "checked_jobs": 47,
+  "verified_jobs": 23,
+  "total_jobs": 47,
   "coverage_note": "Поиск: Wolt, Welo Data, Bolt, RWS TrainAI, SupportYourApp, TELUS Digital AI, Jobs.ge, Concentrix, COLIBRIX ONE, Pharmbills, TP Georgia, Проверенные объявления. Общие страницы платформ не подтверждают проекты. Ограничения и ошибки — в результатах источников.",
   "schedule_configured": true,
   "scheduled_run_confirmed": true,
-  "last_run_event": "workflow_dispatch",
-  "last_run_id": "49223672307",
+  "last_run_event": "push",
+  "last_run_id": "49286310293",
   "last_scheduled_attempt_at": "2026-12-13T21:32:29+00:00",
   "last_scheduled_completed_at": "2026-12-13T21:33:30+00:00",
   "last_scheduled_run_id": "49166664162"
