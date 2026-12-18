@@ -2385,14 +2385,14 @@
     "category": "Customer Support",
     "languages": "RU + EN свободно",
     "priority": "A",
-    "status": "needs_review",
+    "status": "closed",
     "source_id": "reviewed-postings",
     "source": "ge.linkedin.com",
-    "source_status": "Объявление открыто на дату ручной проверки",
+    "source_status": "LinkedIn для объявления 4498416371 прямо показывает No longer accepting applications.",
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-14",
     "first_seen_at": "2026-12-14T12:28:17.162Z",
-    "last_checked_at": "2026-12-18T06:01:00+00:00",
+    "last_checked_at": "2026-12-18T09:22:20Z",
     "last_verified_at": "2026-12-14T12:28:17.162Z",
     "manual_verified_at": "2026-12-14T12:28:17.162Z",
     "georgia_eligible": "location_supported",
@@ -2410,11 +2410,14 @@
     "reviewed_deadline_at": null,
     "last_check_result": {
       "record_id": "job-manual-linkedin-4498416371",
-      "checked_at": "2026-12-18T06:01:00+00:00",
-      "outcome": "unavailable",
-      "evidence": "robots disallows retrieval",
+      "checked_at": "2026-12-18T09:22:20Z",
+      "outcome": "closed",
+      "evidence": "LinkedIn для объявления 4498416371 прямо показывает No longer accepting applications.",
       "url": "https://ge.linkedin.com/jobs/view/russian-customer-support-payment-representative-%E2%80%93-junior-at-zenith-limited-4498416371"
-    }
+    },
+    "manual_status": "closed",
+    "manual_reviewed_at": "2026-12-18T09:22:20Z",
+    "manual_review_evidence": "LinkedIn для объявления 4498416371 прямо показывает No longer accepting applications."
   },
   {
     "external_id": "774101",
@@ -2435,37 +2438,36 @@
     "category": "Customer Support",
     "languages": "RU C2 / родной + EN B2+",
     "priority": "B",
-    "status": "needs_review",
+    "status": "verified",
     "source_id": "jobsge",
     "source": "jobs.ge",
-    "source_status": "Объявление открыто на дату ручной проверки",
+    "source_status": "То же объявление 774101 подтверждено по грузинской карточке Jobs.ge и полному тексту на JOBX; резюме по email, срок по тексту — 10 января.",
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-14",
     "first_seen_at": "2026-12-14T12:28:17.162Z",
-    "last_checked_at": "2026-12-18T06:01:00+00:00",
-    "last_verified_at": "2026-12-14T12:28:17.162Z",
-    "manual_verified_at": "2026-12-14T12:28:17.162Z",
+    "last_checked_at": "2026-12-18T09:22:20Z",
+    "last_verified_at": "2026-12-18T09:22:20Z",
+    "manual_verified_at": "2026-12-18T09:22:20Z",
     "georgia_eligible": "location_supported",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
     "match_notes": "В тексте дедлайн 10 января, в шапке 11 января; ориентироваться на 10-е.",
     "kind": "job",
     "history": [],
-    "current_url": "https://jobs.ge/en/ads/?id=774101&view=jobs",
+    "current_url": "https://jobx.ge/vacancies/momkhmarebelta-dakhmarebis-spetsialisti-88b19393-b357-49d2-9778-a6d4fffb7d70",
     "reviewed_fields": {
       "languages": "RU C2 / родной + EN B2+",
       "work_format": "Hybrid",
-      "current_url": "https://jobs.ge/en/ads/?id=774101&view=jobs"
+      "current_url": "https://jobx.ge/vacancies/momkhmarebelta-dakhmarebis-spetsialisti-88b19393-b357-49d2-9778-a6d4fffb7d70"
     },
     "reviewed_deadline_at": "2027-01-10T23:59:59+04:00",
     "last_check_result": {
       "record_id": "job-manual-jobsge-774101",
-      "checked_at": "2026-12-18T06:01:00+00:00",
-      "outcome": "unavailable",
-      "evidence": "Direct posting HTTP 410; source list healthy=False",
-      "url": "https://jobs.ge/en/?view=jobs&id=774101"
-    },
-    "verification_blocker": "Direct posting HTTP 410; source list healthy=False"
+      "checked_at": "2026-12-18T09:22:20Z",
+      "outcome": "verified",
+      "evidence": "То же объявление 774101 подтверждено по грузинской карточке Jobs.ge и полному тексту на JOBX; резюме по email, срок по тексту — 10 января.",
+      "url": "https://jobx.ge/vacancies/momkhmarebelta-dakhmarebis-spetsialisti-88b19393-b357-49d2-9778-a6d4fffb7d70"
+    }
   },
   {
     "external_id": "hrge-506147",
@@ -2633,36 +2635,36 @@
     "category": "Customer Support",
     "languages": "Объявление на английском; уровень и требования к русскому не указаны",
     "priority": "B",
-    "status": "needs_review",
+    "status": "verified",
     "source_id": "jobsge",
     "source": "jobs.ge",
-    "source_status": "Объявление открыто на дату ручной проверки",
+    "source_status": "Jobs.ge (www): исходное объявление подтверждено, отклик по email до 30 декабря.",
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-14",
     "first_seen_at": "2026-12-14T19:43:58.577Z",
-    "last_checked_at": "2026-12-18T06:01:00+00:00",
-    "last_verified_at": "2026-12-14T19:43:58.577Z",
-    "manual_verified_at": "2026-12-14T19:43:58.577Z",
+    "last_checked_at": "2026-12-18T09:22:20Z",
+    "last_verified_at": "2026-12-18T09:22:20Z",
+    "manual_verified_at": "2026-12-18T09:22:20Z",
     "georgia_eligible": "location_supported",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
     "match_notes": "Повторная публикация (новый ID 771384); прежнее объявление 766787 остаётся в архиве. Офис на Лиси.",
     "kind": "job",
     "history": [],
-    "current_url": "https://jobs.ge/en/?id=771384&view=jobs",
+    "current_url": "https://www.jobs.ge/en/?id=771384&view=jobs",
     "reviewed_fields": {
       "languages": "Объявление на английском; уровень и требования к русскому не указаны",
       "work_format": "Office",
       "employment_type": "Part-time",
-      "current_url": "https://jobs.ge/en/?id=771384&view=jobs"
+      "current_url": "https://www.jobs.ge/en/?id=771384&view=jobs"
     },
     "reviewed_deadline_at": "2026-12-30T23:59:59+04:00",
     "last_check_result": {
       "record_id": "job-manual-jobsge-771384",
-      "checked_at": "2026-12-18T06:01:00+00:00",
-      "outcome": "unavailable",
-      "evidence": "Direct posting HTTP 410; source list healthy=False",
-      "url": "https://jobs.ge/en/?view=jobs&id=771384"
+      "checked_at": "2026-12-18T09:22:20Z",
+      "outcome": "verified",
+      "evidence": "Jobs.ge (www): исходное объявление подтверждено, отклик по email до 30 декабря.",
+      "url": "https://www.jobs.ge/en/?id=771384&view=jobs"
     },
     "current_source": {
       "external_id": "771384",
@@ -2684,8 +2686,7 @@
       "source": "jobs.ge",
       "evidence": "Direct posting: role, part-time schedule and application details confirmed; deadline not passed",
       "kind": "job"
-    },
-    "verification_blocker": "Direct posting HTTP 410; source list healthy=False"
+    }
   },
   {
     "id": "job-633c360089bbcd33",
