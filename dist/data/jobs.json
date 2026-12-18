@@ -2819,7 +2819,7 @@
     "salary": "До 2 332 GEL gross с бонусом первые 6 мес.; затем до 2 544 GEL gross с бонусом",
     "experience": "Желателен, но не обязателен",
     "schedule": "Смены, включая выходные и праздники; гибрид только после 3 месяцев",
-    "notes": "В объявлении просят отклик на английском через Softgarden. Карточка HR.ge открывается, форма отклика отдельно не подтверждена.",
+    "notes": "Официальная карточка TP Georgia в Softgarden: отклики на английском до 28 декабря. Кнопка Apply Online есть, сама форма не подтверждена.",
     "languages": "Свободный RU + хороший EN",
     "priority": "B",
     "source": "www.hr.ge",
@@ -2829,25 +2829,25 @@
     "id": "job-manual-hrge-506558",
     "category": "Customer Support",
     "status": "verified",
-    "source_status": "Карточка работодателя на HR.ge открыта до 28 декабря; доступность формы Softgarden не подтверждена.",
+    "source_status": "Официальная карточка TP Georgia в Softgarden: отклики на английском до 28 декабря. Кнопка Apply Online есть, сама форма не подтверждена.",
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-18",
     "first_seen_at": "2026-12-18T10:01:15Z",
-    "last_checked_at": "2026-12-18T10:01:15Z",
-    "last_verified_at": "2026-12-18T10:01:15Z",
-    "manual_verified_at": "2026-12-18T10:01:15Z",
+    "last_checked_at": "2026-12-18T10:17:30Z",
+    "last_verified_at": "2026-12-18T10:17:30Z",
+    "manual_verified_at": "2026-12-18T10:17:30Z",
     "georgia_eligible": "location_supported",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
-    "match_notes": "В объявлении просят отклик на английском через Softgarden. Карточка HR.ge открывается, форма отклика отдельно не подтверждена.",
+    "match_notes": "Официальная карточка TP Georgia в Softgarden: отклики на английском до 28 декабря. Кнопка Apply Online есть, сама форма не подтверждена.",
     "history": [],
-    "current_url": "https://www.hr.ge/en/announcement/506558/russian-and-english-speaking-operations-customer-expert",
+    "current_url": "https://tp-georgia.softgarden.io/job/55471017?l=en",
     "original_url": "https://www.hr.ge/en/announcement/506558/russian-and-english-speaking-operations-customer-expert",
     "reviewed_fields": {
       "languages": "Свободный RU + хороший EN",
       "work_format": "Hybrid",
       "employment_type": "Full-time",
-      "current_url": "https://www.hr.ge/en/announcement/506558/russian-and-english-speaking-operations-customer-expert"
+      "current_url": "https://tp-georgia.softgarden.io/job/55471017?l=en"
     },
     "reviewed_deadline_at": "2026-12-28T23:59:59+04:00",
     "missing_since": null,
@@ -2875,10 +2875,10 @@
     },
     "last_check_result": {
       "record_id": "job-manual-hrge-506558",
-      "checked_at": "2026-12-18T10:01:15Z",
+      "checked_at": "2026-12-18T10:17:30Z",
       "outcome": "verified",
-      "evidence": "Карточка работодателя на HR.ge открыта до 28 декабря; доступность формы Softgarden не подтверждена.",
-      "url": "https://www.hr.ge/en/announcement/506558/russian-and-english-speaking-operations-customer-expert"
+      "evidence": "Официальная карточка TP Georgia в Softgarden: отклики на английском до 28 декабря. Кнопка Apply Online есть, сама форма не подтверждена.",
+      "url": "https://tp-georgia.softgarden.io/job/55471017?l=en"
     }
   },
   {
