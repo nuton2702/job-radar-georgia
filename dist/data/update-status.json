@@ -1,6 +1,6 @@
 {
-  "last_database_update": "2026-12-21T15:17:17+00:00",
-  "last_run_at": "2026-12-21T15:16:07+00:00",
+  "last_database_update": "2026-12-21T22:45:45+00:00",
+  "last_run_at": "2026-12-21T22:44:33+00:00",
   "automation_enabled": true,
   "source_manual_updated_on": "2026-11-21",
   "imported_jobs": 19,
@@ -19,7 +19,7 @@
     {
       "source_id": "welo",
       "status": "ok",
-      "returned": 452,
+      "returned": 451,
       "name": "Welo Data",
       "scope": "Публичный API; talent pools отдельно от оплачиваемых работ",
       "observation": null,
@@ -28,7 +28,7 @@
     {
       "source_id": "bolt",
       "status": "ok",
-      "returned": 132,
+      "returned": 133,
       "name": "Bolt",
       "scope": "Поиск и проверка конкретных вакансий; отсутствие в списке не закрывает запись",
       "observation": null,
@@ -46,7 +46,7 @@
     {
       "source_id": "supportyourapp",
       "status": "ok",
-      "returned": 80,
+      "returned": 73,
       "name": "SupportYourApp",
       "scope": "Публичный список Workable; отсутствие не подтверждает закрытие",
       "observation": null,
@@ -282,14 +282,14 @@
   ],
   "new_jobs": 0,
   "checked_jobs": 53,
-  "verified_jobs": 16,
+  "verified_jobs": 15,
   "total_jobs": 53,
   "coverage_note": "Поиск: Wolt, Welo Data, Bolt, RWS TrainAI, SupportYourApp, TELUS Digital AI, Jobs.ge, Concentrix, COLIBRIX ONE, Pharmbills, TP Georgia, Проверенные объявления. Общие страницы платформ не подтверждают проекты. Ограничения и ошибки — в результатах источников.",
   "schedule_configured": true,
   "scheduled_run_confirmed": true,
   "last_run_event": "schedule",
-  "last_run_id": "50831744162",
-  "last_scheduled_attempt_at": "2026-12-21T15:16:07+00:00",
-  "last_scheduled_completed_at": "2026-12-21T15:17:17+00:00",
-  "last_scheduled_run_id": "50831744162"
+  "last_run_id": "50917521719",
+  "last_scheduled_attempt_at": "2026-12-21T22:44:33+00:00",
+  "last_scheduled_completed_at": "2026-12-21T22:45:45+00:00",
+  "last_scheduled_run_id": "50917521719"
 }
