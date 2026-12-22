@@ -1753,15 +1753,15 @@
     "category": "Customer Support",
     "languages": "RU или украинский; EN плюс",
     "priority": "B",
-    "status": "needs_review",
+    "status": "verified",
     "source_id": "jobsge",
     "source": "jobs.ge",
-    "source_status": "Ручная сверка: полное объявление Jobs.ge с адресом для отклика; срок до 2 января.",
+    "source_status": "Полное объявление Jobs.ge открыто 22.12, отклик по email до 2 января.",
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-07",
     "first_seen_at": "2026-12-06T23:05:18+00:00",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
-    "last_verified_at": "2026-12-18T09:31:10Z",
+    "last_checked_at": "2026-12-22T08:25:41.189Z",
+    "last_verified_at": "2026-12-22T08:25:41.189Z",
     "georgia_eligible": "location_supported",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
@@ -1771,10 +1771,10 @@
     "current_url": "https://www.jobs.ge/ge/ads/?id=772277&view=jobs",
     "last_check_result": {
       "record_id": "job-manual-jobsge-772277",
-      "checked_at": "2026-12-22T06:00:44+00:00",
-      "outcome": "unavailable",
-      "evidence": "Direct posting HTTP 410; source list healthy=False",
-      "url": "https://jobs.ge/en/?view=jobs&id=772277"
+      "checked_at": "2026-12-22T08:25:41.189Z",
+      "outcome": "verified",
+      "evidence": "Полное объявление Jobs.ge открыто 22.12, отклик по email до 2 января.",
+      "url": "https://www.jobs.ge/ge/ads/?id=772277&view=jobs"
     },
     "reviewed_fields": {
       "languages": "RU или украинский; EN плюс",
@@ -1782,12 +1782,11 @@
       "current_url": "https://www.jobs.ge/ge/ads/?id=772277&view=jobs"
     },
     "reviewed_deadline_at": "2027-01-02T23:59:59+04:00",
-    "manual_verified_at": "2026-12-18T09:31:10Z",
+    "manual_verified_at": "2026-12-22T08:25:41.189Z",
     "missing_since": null,
     "missing_count": 0,
-    "manual_review_evidence": "Объявление Leader-Bet доступно на Jobs.ge; отклики до 2 января 2027.",
-    "manual_reviewed_at": "2026-12-14T12:15:23.392Z",
-    "verification_blocker": "Direct posting HTTP 410; source list healthy=False"
+    "manual_review_evidence": "Полное объявление Jobs.ge открыто 22.12, отклик по email до 2 января.",
+    "manual_reviewed_at": "2026-12-22T08:25:41.189Z"
   },
   {
     "external_id": "hrge-505364",
@@ -1880,33 +1879,33 @@
     "category": "Customer Support",
     "languages": "EN B2+; русский не указан",
     "priority": "B",
-    "status": "needs_review",
+    "status": "verified",
     "source_id": "reviewed-postings",
     "source": "softswiss.teamtailor.com",
-    "source_status": "Объявление открыто на дату ручной проверки",
+    "source_status": "На официальном сайте два свежих объявления с тем же названием, условиями и кнопкой отклика; актуальная карточка 8905530.",
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-07",
     "first_seen_at": "2026-12-06T23:05:18+00:00",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
-    "last_verified_at": "2026-12-21T06:00:46+00:00",
+    "last_checked_at": "2026-12-22T08:25:41.189Z",
+    "last_verified_at": "2026-12-22T08:25:41.189Z",
     "georgia_eligible": "location_supported",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
     "match_notes": "Точные языковые требования, опыт и выплаты необходимо сверить.",
     "kind": "job",
     "history": [],
-    "current_url": "https://softswiss.teamtailor.com/jobs/8709866-first-line-support-specialist",
+    "current_url": "https://softswiss.teamtailor.com/jobs/8905530-first-line-support-specialist",
     "last_check_result": {
       "record_id": "job-manual-teamtailor-8709866",
-      "checked_at": "2026-12-22T06:00:44+00:00",
-      "outcome": "unavailable",
-      "evidence": "Posting identity or application content changed; review required",
-      "url": "https://softswiss.teamtailor.com/jobs/8709866-first-line-support-specialist"
+      "checked_at": "2026-12-22T08:25:41.189Z",
+      "outcome": "verified",
+      "evidence": "На официальном сайте два свежих объявления с тем же названием, условиями и кнопкой отклика; актуальная карточка 8905530.",
+      "url": "https://softswiss.teamtailor.com/jobs/8905530-first-line-support-specialist"
     },
     "reviewed_fields": {
       "languages": "EN B2+; русский не указан",
       "work_format": "Office",
-      "current_url": "https://softswiss.teamtailor.com/jobs/8709866-first-line-support-specialist"
+      "current_url": "https://softswiss.teamtailor.com/jobs/8905530-first-line-support-specialist"
     },
     "current_source": {
       "external_id": "teamtailor-8709866",
@@ -1930,7 +1929,10 @@
     },
     "original_url": "https://softswiss.teamtailor.com/jobs/8709866-first-line-support-specialist",
     "missing_since": null,
-    "missing_count": 0
+    "missing_count": 0,
+    "manual_reviewed_at": "2026-12-22T08:25:41.189Z",
+    "manual_review_evidence": "На официальном сайте два свежих объявления с тем же названием, условиями и кнопкой отклика; актуальная карточка 8905530.",
+    "manual_verified_at": "2026-12-22T08:25:41.189Z"
   },
   {
     "external_id": "770150",
@@ -1951,15 +1953,15 @@
     "category": "QA",
     "languages": "Уточнить; полное объявление на грузинском",
     "priority": "B",
-    "status": "needs_review",
+    "status": "verified",
     "source_id": "jobsge",
     "source": "jobs.ge",
-    "source_status": "Ручная сверка: полное объявление работодателя Junior QA на Jobs.ge; срок до 25 декабря.",
+    "source_status": "Полное объявление Junior QA на Jobs.ge, отклик по email до 25 декабря.",
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-07",
     "first_seen_at": "2026-12-06T23:05:18+00:00",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
-    "last_verified_at": "2026-12-18T09:31:10Z",
+    "last_checked_at": "2026-12-22T08:25:41.189Z",
+    "last_verified_at": "2026-12-22T08:25:41.189Z",
     "georgia_eligible": "needs_review",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
@@ -1969,10 +1971,10 @@
     "current_url": "https://www.jobs.ge/ge/?id=770150&view=jobs",
     "last_check_result": {
       "record_id": "job-manual-jobsge-770150",
-      "checked_at": "2026-12-22T06:00:44+00:00",
-      "outcome": "unavailable",
-      "evidence": "Direct posting HTTP 410; source list healthy=False",
-      "url": "https://jobs.ge/en/?view=jobs&id=770150"
+      "checked_at": "2026-12-22T08:25:41.189Z",
+      "outcome": "verified",
+      "evidence": "Полное объявление Junior QA на Jobs.ge, отклик по email до 25 декабря.",
+      "url": "https://www.jobs.ge/ge/?id=770150&view=jobs"
     },
     "reviewed_fields": {
       "languages": "Уточнить; полное объявление на грузинском",
@@ -1980,12 +1982,11 @@
       "current_url": "https://www.jobs.ge/ge/?id=770150&view=jobs"
     },
     "reviewed_deadline_at": "2026-12-25T23:59:59+04:00",
-    "manual_verified_at": "2026-12-18T09:31:10Z",
+    "manual_verified_at": "2026-12-22T08:25:41.189Z",
     "missing_since": null,
     "missing_count": 0,
-    "manual_review_evidence": "Объявление ProCredit Junior QA доступно на Jobs.ge; отклики до 25 декабря 2026.",
-    "manual_reviewed_at": "2026-12-14T12:15:23.392Z",
-    "verification_blocker": "Direct posting HTTP 410; source list healthy=False"
+    "manual_review_evidence": "Полное объявление Junior QA на Jobs.ge, отклик по email до 25 декабря.",
+    "manual_reviewed_at": "2026-12-22T08:25:41.189Z"
   },
   {
     "external_id": "hirehive-FTR59E",
@@ -2154,15 +2155,15 @@
     "category": "Customer Support",
     "languages": "EN; RU будет плюсом",
     "priority": "B",
-    "status": "needs_review",
+    "status": "verified",
     "source_id": "jobsge",
     "source": "jobs.ge",
-    "source_status": "Объявление на Jobs.ge доступно до 2 января и ведёт на страницу отклика BS/2 Georgia (hel-ai.com/apply/SYjiBCWd). Отправка не тестировалась.",
+    "source_status": "Объявление Jobs.ge до 2 января, ссылка на форму работодателя Hel AI открывается; отправка не тестировалась.",
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-07",
     "first_seen_at": "2026-12-06T23:05:18+00:00",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
-    "last_verified_at": "2026-12-18T09:31:10Z",
+    "last_checked_at": "2026-12-22T08:25:41.189Z",
+    "last_verified_at": "2026-12-22T08:25:41.189Z",
     "georgia_eligible": "location_supported",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
@@ -2172,10 +2173,10 @@
     "current_url": "https://www.jobs.ge/ge/ads/?id=772248&view=jobs",
     "last_check_result": {
       "record_id": "job-manual-jobsge-772248",
-      "checked_at": "2026-12-22T06:00:44+00:00",
-      "outcome": "unavailable",
-      "evidence": "Direct posting HTTP 410; source list healthy=False",
-      "url": "https://jobs.ge/en/?view=jobs&id=772248"
+      "checked_at": "2026-12-22T08:25:41.189Z",
+      "outcome": "verified",
+      "evidence": "Объявление Jobs.ge до 2 января, ссылка на форму работодателя Hel AI открывается; отправка не тестировалась.",
+      "url": "https://www.jobs.ge/ge/ads/?id=772248&view=jobs"
     },
     "reviewed_fields": {
       "languages": "EN; RU будет плюсом",
@@ -2183,12 +2184,11 @@
       "current_url": "https://www.jobs.ge/ge/ads/?id=772248&view=jobs"
     },
     "reviewed_deadline_at": "2027-01-02T23:59:59+04:00",
-    "manual_verified_at": "2026-12-18T09:31:10Z",
+    "manual_verified_at": "2026-12-22T08:25:41.189Z",
     "missing_since": null,
     "missing_count": 0,
-    "manual_review_evidence": "Объявление BS/2 доступно на Jobs.ge; отклики до 2 января 2027.",
-    "manual_reviewed_at": "2026-12-14T12:15:23.392Z",
-    "verification_blocker": "Direct posting HTTP 410; source list healthy=False"
+    "manual_review_evidence": "Объявление Jobs.ge до 2 января, ссылка на форму работодателя Hel AI открывается; отправка не тестировалась.",
+    "manual_reviewed_at": "2026-12-22T08:25:41.189Z"
   },
   {
     "id": "job-2ff63c2cf7751309",
@@ -2441,16 +2441,16 @@
     "category": "Customer Support",
     "languages": "RU C2 / родной + EN B2+",
     "priority": "B",
-    "status": "needs_review",
+    "status": "verified",
     "source_id": "jobsge",
     "source": "jobs.ge",
-    "source_status": "То же объявление 774101 подтверждено по грузинской карточке Jobs.ge и полному тексту на JOBX; резюме по email, срок по тексту — 10 января.",
+    "source_status": "Полное объявление на JOBX, контакты работодателя, дедлайн в тексте 10 января.",
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-14",
     "first_seen_at": "2026-12-14T12:28:17.162Z",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
-    "last_verified_at": "2026-12-18T09:22:20Z",
-    "manual_verified_at": "2026-12-18T09:22:20Z",
+    "last_checked_at": "2026-12-22T08:25:41.189Z",
+    "last_verified_at": "2026-12-22T08:25:41.189Z",
+    "manual_verified_at": "2026-12-22T08:25:41.189Z",
     "georgia_eligible": "location_supported",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
@@ -2466,12 +2466,15 @@
     "reviewed_deadline_at": "2027-01-10T23:59:59+04:00",
     "last_check_result": {
       "record_id": "job-manual-jobsge-774101",
-      "checked_at": "2026-12-22T06:00:44+00:00",
-      "outcome": "unavailable",
-      "evidence": "Direct posting HTTP 410; source list healthy=False",
-      "url": "https://jobs.ge/en/?view=jobs&id=774101"
+      "checked_at": "2026-12-22T08:25:41.189Z",
+      "outcome": "verified",
+      "evidence": "Полное объявление на JOBX, контакты работодателя, дедлайн в тексте 10 января.",
+      "url": "https://jobx.ge/vacancies/momkhmarebelta-dakhmarebis-spetsialisti-88b19393-b357-49d2-9778-a6d4fffb7d70"
     },
-    "verification_blocker": "Direct posting HTTP 410; source list healthy=False"
+    "manual_reviewed_at": "2026-12-22T08:25:41.189Z",
+    "manual_review_evidence": "Полное объявление на JOBX, контакты работодателя, дедлайн в тексте 10 января.",
+    "missing_since": null,
+    "missing_count": 0
   },
   {
     "external_id": "hrge-506147",
@@ -2639,14 +2642,14 @@
     "category": "Customer Support",
     "languages": "Объявление на английском; уровень и требования к русскому не указаны",
     "priority": "B",
-    "status": "needs_review",
+    "status": "closed",
     "source_id": "jobsge",
     "source": "jobs.ge",
-    "source_status": "Jobs.ge (www): исходное объявление подтверждено, отклик по email до 30 декабря.",
+    "source_status": "Карточка 771384 больше недоступна на Jobs.ge; свежие списки работодателя на обоих языках показывают только Sales Agent. Копия на JOBX ещё доступна, но первоисточник снят.",
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-14",
     "first_seen_at": "2026-12-14T19:43:58.577Z",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T08:25:41.189Z",
     "last_verified_at": "2026-12-18T09:22:20Z",
     "manual_verified_at": "2026-12-18T09:22:20Z",
     "georgia_eligible": "location_supported",
@@ -2665,10 +2668,10 @@
     "reviewed_deadline_at": "2026-12-30T23:59:59+04:00",
     "last_check_result": {
       "record_id": "job-manual-jobsge-771384",
-      "checked_at": "2026-12-22T06:00:44+00:00",
-      "outcome": "unavailable",
-      "evidence": "Direct posting HTTP 410; source list healthy=False",
-      "url": "https://jobs.ge/en/?view=jobs&id=771384"
+      "checked_at": "2026-12-22T08:25:41.189Z",
+      "outcome": "closed",
+      "evidence": "Карточка 771384 больше недоступна на Jobs.ge; свежие списки работодателя на обоих языках показывают только Sales Agent. Копия на JOBX ещё доступна, но первоисточник снят.",
+      "url": "https://www.jobs.ge/en/?client=big-click&view=client"
     },
     "current_source": {
       "external_id": "771384",
@@ -2691,7 +2694,11 @@
       "evidence": "Direct posting: role, part-time schedule and application details confirmed; deadline not passed",
       "kind": "job"
     },
-    "verification_blocker": "Direct posting HTTP 410; source list healthy=False"
+    "manual_reviewed_at": "2026-12-22T08:25:41.189Z",
+    "manual_review_evidence": "Карточка 771384 больше недоступна на Jobs.ge; свежие списки работодателя на обоих языках показывают только Sales Agent. Копия на JOBX ещё доступна, но первоисточник снят.",
+    "missing_since": "2026-12-22T08:25:41.189Z",
+    "closed_at": "2026-12-22T08:25:41.189Z",
+    "closed_reason": "Карточка 771384 больше недоступна на Jobs.ge; свежие списки работодателя на обоих языках показывают только Sales Agent. Копия на JOBX ещё доступна, но первоисточник снят."
   },
   {
     "id": "job-633c360089bbcd33",
@@ -2759,14 +2766,14 @@
     "kind": "job",
     "id": "job-manual-hrge-504985",
     "category": "Customer Support",
-    "status": "needs_review",
-    "source_status": "HR.ge: объявление открыто, работодатель описывает удалёнку и отклик через Easy Apply.",
+    "status": "verified",
+    "source_status": "HR.ge: полное объявление, удалёнка, русский язык, Easy Apply, срок до 30 декабря.",
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-18",
     "first_seen_at": "2026-12-18T10:01:15Z",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
-    "last_verified_at": "2026-12-18T10:01:15Z",
-    "manual_verified_at": "2026-12-18T10:01:15Z",
+    "last_checked_at": "2026-12-22T08:25:41.189Z",
+    "last_verified_at": "2026-12-22T08:25:41.189Z",
+    "manual_verified_at": "2026-12-22T08:25:41.189Z",
     "georgia_eligible": "location_supported",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
@@ -2806,12 +2813,13 @@
     },
     "last_check_result": {
       "record_id": "job-manual-hrge-504985",
-      "checked_at": "2026-12-22T06:00:44+00:00",
-      "outcome": "unavailable",
-      "evidence": "Direct posting was retrieved but identity/open status could not be confirmed",
+      "checked_at": "2026-12-22T08:25:41.189Z",
+      "outcome": "verified",
+      "evidence": "HR.ge: полное объявление, удалёнка, русский язык, Easy Apply, срок до 30 декабря.",
       "url": "https://www.hr.ge/en/announcement/504985/customer-support-online-orders-specialist"
     },
-    "verification_blocker": "Direct posting was retrieved but identity/open status could not be confirmed"
+    "manual_reviewed_at": "2026-12-22T08:25:41.189Z",
+    "manual_review_evidence": "HR.ge: полное объявление, удалёнка, русский язык, Easy Apply, срок до 30 декабря."
   },
   {
     "external_id": "hrge-506558",
@@ -2835,14 +2843,14 @@
     "kind": "job",
     "id": "job-manual-hrge-506558",
     "category": "Customer Support",
-    "status": "needs_review",
-    "source_status": "Официальная карточка TP Georgia в Softgarden: отклики на английском до 28 декабря. Кнопка Apply Online есть, сама форма не подтверждена.",
+    "status": "verified",
+    "source_status": "Официальная карточка Softgarden и HR.ge открыты до 28 декабря; кнопка Apply Online есть, форма отдельно не подтверждена.",
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-18",
     "first_seen_at": "2026-12-18T10:01:15Z",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
-    "last_verified_at": "2026-12-18T10:17:30Z",
-    "manual_verified_at": "2026-12-18T10:17:30Z",
+    "last_checked_at": "2026-12-22T08:25:41.189Z",
+    "last_verified_at": "2026-12-22T08:25:41.189Z",
+    "manual_verified_at": "2026-12-22T08:25:41.189Z",
     "georgia_eligible": "location_supported",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
@@ -2882,12 +2890,13 @@
     },
     "last_check_result": {
       "record_id": "job-manual-hrge-506558",
-      "checked_at": "2026-12-22T06:00:44+00:00",
-      "outcome": "unavailable",
-      "evidence": "Direct posting was retrieved but identity/open status could not be confirmed",
+      "checked_at": "2026-12-22T08:25:41.189Z",
+      "outcome": "verified",
+      "evidence": "Официальная карточка Softgarden и HR.ge открыты до 28 декабря; кнопка Apply Online есть, форма отдельно не подтверждена.",
       "url": "https://tp-georgia.softgarden.io/job/55471017?l=en"
     },
-    "verification_blocker": "Direct posting was retrieved but identity/open status could not be confirmed"
+    "manual_reviewed_at": "2026-12-22T08:25:41.189Z",
+    "manual_review_evidence": "Официальная карточка Softgarden и HR.ge открыты до 28 декабря; кнопка Apply Online есть, форма отдельно не подтверждена."
   },
   {
     "external_id": "775015",
@@ -2911,14 +2920,14 @@
     "kind": "job",
     "id": "job-manual-jobsge-775015",
     "category": "Customer Support",
-    "status": "needs_review",
-    "source_status": "На Jobs.ge открыто полное объявление работодателя, отклик по корпоративной почте до 17 января.",
+    "status": "verified",
+    "source_status": "Полное объявление Jobs.ge, отклик по корпоративной почте до 17 января.",
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-18",
     "first_seen_at": "2026-12-18T10:01:15Z",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
-    "last_verified_at": "2026-12-18T10:01:15Z",
-    "manual_verified_at": "2026-12-18T10:01:15Z",
+    "last_checked_at": "2026-12-22T08:25:41.189Z",
+    "last_verified_at": "2026-12-22T08:25:41.189Z",
+    "manual_verified_at": "2026-12-22T08:25:41.189Z",
     "georgia_eligible": "location_supported",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
@@ -2958,11 +2967,12 @@
     },
     "last_check_result": {
       "record_id": "job-manual-jobsge-775015",
-      "checked_at": "2026-12-22T06:00:44+00:00",
-      "outcome": "unavailable",
-      "evidence": "Direct posting HTTP 410; source list healthy=False",
-      "url": "https://jobs.ge/en/?view=jobs&id=775015"
+      "checked_at": "2026-12-22T08:25:41.189Z",
+      "outcome": "verified",
+      "evidence": "Полное объявление Jobs.ge, отклик по корпоративной почте до 17 января.",
+      "url": "https://www.jobs.ge/ge/?id=775015&view=jobs"
     },
-    "verification_blocker": "Direct posting HTTP 410; source list healthy=False"
+    "manual_reviewed_at": "2026-12-22T08:25:41.189Z",
+    "manual_review_evidence": "Полное объявление Jobs.ge, отклик по корпоративной почте до 17 января."
   }
 ]
