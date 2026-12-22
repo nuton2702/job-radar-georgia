@@ -22,12 +22,12 @@
     "source_manual_checked_on": "2026-11-21",
     "first_seen_at": null,
     "published_at": "2026-11-13T00:00:00.000Z",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": "2026-11-27T06:00:43+00:00",
     "history": [],
     "last_check_result": {
       "record_id": "job-11756e1ac759",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "missing",
       "evidence": "Bolt direct posting HTTP 404",
       "url": "https://bolt.eu/en/careers/positions/0ebabc4e-e4de-42ce-8d1f-0c594f99b117/"
@@ -55,7 +55,7 @@
     "payment_eligibility": "needs_review",
     "match_status": "matched",
     "missing_since": "2026-11-30T09:28:27+00:00",
-    "missing_count": 64,
+    "missing_count": 65,
     "manual_status": "closed",
     "manual_reviewed_at": "2026-11-30T09:28:01.104Z",
     "manual_review_evidence": "Ручная проверка 30.11.2026: пользователь видит сообщение Bolt о недоступности вакансии; независимый запрос исходной ссылки вернул HTTP 404. Исходная запись сохранена в архиве."
@@ -83,8 +83,8 @@
     "source_manual_checked_on": "2026-11-21",
     "first_seen_at": null,
     "published_at": "2026-06-05T10:06:14-04:00",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
-    "last_verified_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
+    "last_verified_at": "2026-12-22T13:58:40+00:00",
     "history": [],
     "current_source": {
       "source_id": "wolt",
@@ -112,7 +112,7 @@
     "missing_count": 0,
     "last_check_result": {
       "record_id": "job-36edd1e60102",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "verified",
       "evidence": "Specific ID in official current list and matching JobPosting detail",
       "url": "https://careers.wolt.com/en/jobs/4/7984874"
@@ -141,12 +141,12 @@
     "source_manual_checked_on": "2026-11-21",
     "first_seen_at": null,
     "published_at": null,
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": "2026-11-28T06:00:51+00:00",
     "history": [],
     "last_check_result": {
       "record_id": "job-3aee2bef674a",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "closed",
       "evidence": "Confirmed application deadline passed",
       "url": "https://jobs.ge/en/?view=jobs&id=766787"
@@ -205,12 +205,12 @@
     "source_manual_checked_on": "2026-11-21",
     "first_seen_at": null,
     "published_at": null,
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": "2026-12-07T07:46:25+00:00",
     "history": [],
     "last_check_result": {
       "record_id": "job-e1b5328e7a83",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "closed",
       "evidence": "Confirmed application deadline passed",
       "url": "https://jobs.ge/en/?id=766749&view=jobs"
@@ -272,12 +272,12 @@
     "source_manual_checked_on": "2026-11-21",
     "first_seen_at": null,
     "published_at": null,
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": "2026-11-28T06:00:51+00:00",
     "history": [],
     "last_check_result": {
       "record_id": "job-0e23455ee165",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "closed",
       "evidence": "Confirmed application deadline passed",
       "url": "https://jobs.ge/en/?view=jobs&id=764254"
@@ -336,7 +336,7 @@
     "source_manual_checked_on": "2026-12-15",
     "first_seen_at": null,
     "published_at": "2026-07-29T04:48:53-04:00",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": "2026-12-20T06:00:43+00:00",
     "history": [],
     "current_source": {
@@ -362,10 +362,10 @@
     "payment_eligibility": "needs_review",
     "match_status": "matched",
     "missing_since": "2026-12-20T12:13:55+00:00",
-    "missing_count": 6,
+    "missing_count": 7,
     "last_check_result": {
       "record_id": "job-45f95693ce67",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "missing",
       "evidence": "Direct posting HTTP 404; source list healthy=True",
       "url": "https://careers.wolt.com/en/jobs/4/8083233"
@@ -397,16 +397,16 @@
     "source_manual_checked_on": "2026-11-21",
     "first_seen_at": null,
     "published_at": null,
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": null,
     "history": [],
     "source_id": "wolt",
     "external_id": "8289319",
     "missing_since": "2026-11-20T23:43:41+00:00",
-    "missing_count": 102,
+    "missing_count": 103,
     "last_check_result": {
       "record_id": "job-f2a8c555a3ce",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "missing",
       "evidence": "Direct posting HTTP 404; source list healthy=True",
       "url": "https://careers.wolt.com/en/jobs/4/8289319"
@@ -435,12 +435,12 @@
     "source_manual_checked_on": "2026-11-21",
     "first_seen_at": null,
     "published_at": null,
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
-    "last_verified_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
+    "last_verified_at": "2026-12-22T13:58:40+00:00",
     "history": [],
     "last_check_result": {
       "record_id": "job-397897a202c0",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "verified",
       "evidence": "Specific opening on official Georgia board, matching detail heading and application link",
       "url": "https://cooperation.pharmbills.com/openings/healthcare-customer-support-georgia-remote"
@@ -493,12 +493,12 @@
     "source_manual_checked_on": "2026-11-21",
     "first_seen_at": null,
     "published_at": "2026-11-13",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": "2026-12-03T09:02:18+00:00",
     "history": [],
     "last_check_result": {
       "record_id": "job-58a8fb720654",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "unavailable",
       "evidence": "Direct posting was retrieved but identity/open status could not be confirmed",
       "url": "https://apply.workable.com/j/80C546D3CC"
@@ -553,12 +553,12 @@
     "source_manual_checked_on": "2026-11-21",
     "first_seen_at": null,
     "published_at": null,
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": null,
     "history": [],
     "last_check_result": {
       "record_id": "job-607b3376c5e2",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "unavailable",
       "evidence": "robots disallows retrieval",
       "url": "https://ge.linkedin.com/jobs/view/customer-service-specialist-at-alps2alps-ski-transfers-4488841432"
@@ -592,12 +592,12 @@
     "source_manual_checked_on": "2026-11-21",
     "first_seen_at": null,
     "published_at": null,
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": "2026-12-07T07:46:25+00:00",
     "history": [],
     "last_check_result": {
       "record_id": "job-02e4719170ae",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "closed",
       "evidence": "Confirmed application deadline passed",
       "url": "https://jobs.ge/en/?id=768110&view=jobs"
@@ -659,8 +659,8 @@
     "source_manual_checked_on": "2026-11-21",
     "first_seen_at": null,
     "published_at": "2026-05-18T07:03:51-04:00",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
-    "last_verified_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
+    "last_verified_at": "2026-12-22T13:58:40+00:00",
     "history": [],
     "current_source": {
       "source_id": "wolt",
@@ -688,7 +688,7 @@
     "missing_count": 0,
     "last_check_result": {
       "record_id": "job-c32803957a39",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "verified",
       "evidence": "Specific ID in official current list and matching JobPosting detail",
       "url": "https://careers.wolt.com/en/jobs/4/7925981"
@@ -717,12 +717,12 @@
     "source_manual_checked_on": "2026-11-21",
     "first_seen_at": null,
     "published_at": null,
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": null,
     "history": [],
     "last_check_result": {
       "record_id": "job-4a7e7b8f4ca7",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "unavailable",
       "evidence": "No matching specific opening in connected sources; original record retained",
       "url": "https://careers.wolt.com/en/jobs?location=Tbilisi%2C+Georgia"
@@ -755,12 +755,12 @@
     "source_manual_checked_on": "2026-11-21",
     "first_seen_at": null,
     "published_at": "2026-08-13T00:00:00.000Z",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
-    "last_verified_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
+    "last_verified_at": "2026-12-22T13:58:40+00:00",
     "history": [],
     "last_check_result": {
       "record_id": "job-8794d7cdc2c0",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "verified",
       "evidence": "Specific ID, role and location in official Bolt current list; format not inferred",
       "url": "https://bolt.eu/en/careers/positions/40fb31d4-d082-4a8d-96c0-f05e570d184e/"
@@ -813,12 +813,12 @@
     "source_manual_checked_on": "2026-11-21",
     "first_seen_at": null,
     "published_at": null,
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": "2026-11-28T06:00:51+00:00",
     "history": [],
     "last_check_result": {
       "record_id": "job-3b78b937a9cc",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "closed",
       "evidence": "Confirmed application deadline passed",
       "url": "https://jobs.ge/en/?view=jobs&id=765175"
@@ -874,12 +874,12 @@
     "source_manual_checked_on": "2026-11-21",
     "first_seen_at": null,
     "published_at": null,
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": "2026-11-28T06:00:51+00:00",
     "history": [],
     "last_check_result": {
       "record_id": "job-ecb0946c9de3",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "closed",
       "evidence": "Confirmed application deadline passed",
       "url": "https://jobs.ge/en/?view=jobs&id=765333"
@@ -935,12 +935,12 @@
     "source_manual_checked_on": "2026-11-21",
     "first_seen_at": null,
     "published_at": null,
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": null,
     "history": [],
     "last_check_result": {
       "record_id": "job-ac70cf34c382",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "unavailable",
       "evidence": "robots disallows retrieval",
       "url": "https://ge.linkedin.com/jobs/view/qa-engineer-at-voki-games-4484960725"
@@ -973,12 +973,12 @@
     "source_manual_checked_on": "2026-11-21",
     "first_seen_at": null,
     "published_at": null,
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
-    "last_verified_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
+    "last_verified_at": "2026-12-22T13:58:40+00:00",
     "history": [],
     "last_check_result": {
       "record_id": "job-b93de9d2b257",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "verified",
       "evidence": "Specific opening on official Georgia board, matching detail heading and application link",
       "url": "https://cooperation.pharmbills.com/openings/authorizations-representative-georgia-remote"
@@ -1031,12 +1031,12 @@
     "source_manual_checked_on": "2026-11-21",
     "first_seen_at": null,
     "published_at": null,
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": null,
     "history": [],
     "last_check_result": {
       "record_id": "job-d82837a79bd8",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "unavailable",
       "evidence": "No matching specific opening in connected sources; original record retained",
       "url": "https://jobs.concentrix.com/"
@@ -1066,7 +1066,7 @@
     "description": "Who are we? SupportYourApp is a global Intelligent Support-as-a-Service leader, partnering with tech companies and industry leaders like MasterCard, Calm and MacPaw in 30+ countries since 2010 to deliver secure customer and technical support. We operate globally, supporting clients in 60 languages across diverse industries. So what if you had a chance to be a part of the world’s leading SaaS, software, or hardware solutions? Join our community as a Technical Support Consultant today and thrive in a multicultural and multilingual environment while enjoying your home office. Unlock your potential by mastering new skills and achieving challenging goals in cooperation with our People First management approach. Excited? Let’s see what it takes. What you will do: Deliver outstanding technical support via emails and chats; Build strong and lasting customer relationships; Keep up with evolving tools and technology; Handle sensitive customer data with care and security; Apply the latest and greatest customer happiness practices; Maintain deep understanding of client solutions and meet KPI; Communicate with developers and cross-functional specialists. What you need to succeed in this role: Excellent English communication skills (at least C1 level); Experience in a technical support role; Experience with VPS setup and management; Strong understanding of Windows Server administration ; Familiarity with trading platforms such as TradingView, TradeStation, and NinjaTrader ; Strong analytical thinking and research skills; Positive, proactive and responsible attitude; Personal computer (at least 8Gb of RAM) with a stable internet connection (minimum 50 Mbps–download and 40 Mbps–upload). Will be a great plus: CRM systems expertise. Benefits: Flexible schedule; Opportunity to cooperate fully remotely; Inclusive international environment; Compensation in USD; Rewards for referring friends; Balance between project workload and personal time, but also – internal health policy; Responsive leadership interested in your development and long-lasting cooperation; Greenhouse conditions for self-development; A culture built on trust, with no time-tracking requirements. *The items listed in this section may vary depending on the terms of your engagement. Certain benefits and conditions typically apply to employees; independent contractors may not be eligible for all of these. The specific terms, including compensation, benefits, and work conditions, will be clearly defined in your agreement if selected. You can learn more about the company and its culture by visiting our official website and social pages on Facebook , Instagram , and LinkedIn . So if you're a proactive Support Specialist who thrives on solving problems, ensuring customer satisfaction, and delivering outstanding service, don't miss this opportunity and send us your CV in English to collaborate with us! Over 1500+ specialists who already deliver exceptional customer experiences collaborating with SupportYourApp. Know someone perfect for the role? Refer them and get rewarded! We adhere to the principles of equal treatment of candidates and prohibit discrimination on any grounds protected by law. Your personal data will be processed as described in the SupportYourApp Candidate Privacy Notice . Internal job code:4MF",
     "employment_type": "Contract",
     "work_format": "Remote",
-    "published_at": "2026-11-30",
+    "published_at": "2026-12-22",
     "source": "apply.workable.com",
     "kind": "job",
     "evidence": "Specific posting in official public Workable feed",
@@ -1077,16 +1077,16 @@
     "match_notes": "Точные языковые требования, опыт и выплаты необходимо сверить.",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
-    "status": "closed",
-    "last_verified_at": "2026-12-21T15:16:07+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
+    "status": "verified",
+    "last_verified_at": "2026-12-22T13:58:40+00:00",
     "missing_since": null,
     "missing_count": 0,
     "last_check_result": {
       "record_id": "job-5de32b8f363c5aab",
-      "checked_at": "2026-12-22T06:00:44+00:00",
-      "outcome": "closed",
-      "evidence": "Workable redirects this specific posting to not_found=true",
+      "checked_at": "2026-12-22T13:58:40+00:00",
+      "outcome": "verified",
+      "evidence": "Specific posting in official public Workable feed",
       "url": "https://apply.workable.com/j/C763FC5D0A"
     }
   },
@@ -1121,14 +1121,14 @@
     "match_notes": "Точные языковые требования, опыт и выплаты необходимо сверить. Возможен обязательный профильный опыт.",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "status": "closed",
     "last_verified_at": "2026-12-17T06:00:38+00:00",
     "missing_since": null,
     "missing_count": 0,
     "last_check_result": {
       "record_id": "job-97516d9861f845fb",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "unavailable",
       "evidence": "Direct posting was retrieved but identity/open status could not be confirmed",
       "url": "https://apply.workable.com/j/9CF2A9029B"
@@ -1171,14 +1171,14 @@
     "match_notes": "Точные языковые требования, опыт и выплаты необходимо сверить.",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "status": "closed",
     "last_verified_at": "2026-11-28T06:00:51+00:00",
     "missing_since": null,
     "missing_count": 0,
     "last_check_result": {
       "record_id": "job-77d3a33a9cb12012",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "closed",
       "evidence": "Confirmed application deadline passed",
       "url": "https://jobs.ge/en/?view=jobs&id=769382"
@@ -1218,14 +1218,14 @@
     "match_notes": "Точные языковые требования, опыт и выплаты необходимо сверить.",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "status": "closed",
     "last_verified_at": "2026-12-07T07:46:25+00:00",
     "missing_since": null,
     "missing_count": 0,
     "last_check_result": {
       "record_id": "job-95875d2f3f81c582",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "closed",
       "evidence": "Confirmed application deadline passed",
       "url": "https://jobs.ge/en/?id=767014&view=jobs"
@@ -1271,14 +1271,14 @@
     "match_notes": "Языковое требование не подходит: German. Become a German-speaking Customer Support Specialist",
     "payment_eligibility": "needs_review",
     "match_status": "excluded_language",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "status": "archived",
     "last_verified_at": "2026-11-22T00:50:17+00:00",
     "missing_since": null,
     "missing_count": 0,
     "last_check_result": {
       "record_id": "job-1623085e71bfbfc4",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "excluded",
       "evidence": "Языковое требование не подходит: German. Become a German-speaking Customer Support Specialist",
       "url": "https://jobs.concentrix.com/job/?id=GE-53"
@@ -1316,14 +1316,14 @@
     "match_notes": "Точные языковые требования, опыт и выплаты необходимо сверить.",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "status": "closed",
     "last_verified_at": "2026-12-08T06:33:19+00:00",
     "missing_since": null,
     "missing_count": 0,
     "last_check_result": {
       "record_id": "job-12d23c677102f572",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "unavailable",
       "evidence": "Direct posting was retrieved but identity/open status could not be confirmed",
       "url": "https://apply.workable.com/j/1BE58C7765"
@@ -1364,14 +1364,14 @@
     "match_notes": "Точные языковые требования, опыт и выплаты необходимо сверить.",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "status": "closed",
     "last_verified_at": "2026-11-26T06:00:42+00:00",
     "missing_since": "2026-11-30T10:11:06+00:00",
-    "missing_count": 63,
+    "missing_count": 64,
     "last_check_result": {
       "record_id": "job-3a6e9e3e0369d25d",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "missing",
       "evidence": "Direct posting HTTP 404; source list healthy=True",
       "url": "https://cooperation.pharmbills.com/openings/data-entry-georgia-remote"
@@ -1408,14 +1408,14 @@
     "match_notes": "Точные языковые требования, опыт и выплаты необходимо сверить.",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "status": "verified",
-    "last_verified_at": "2026-12-22T06:00:44+00:00",
+    "last_verified_at": "2026-12-22T13:58:40+00:00",
     "missing_since": null,
     "missing_count": 0,
     "last_check_result": {
       "record_id": "job-446856cd6cc06071",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "verified",
       "evidence": "Specific posting in official public Workable feed",
       "url": "https://apply.workable.com/j/0D07002955"
@@ -1454,14 +1454,14 @@
     "match_notes": "Точные языковые требования, опыт и выплаты необходимо сверить.",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "status": "closed",
     "last_verified_at": "2026-12-07T07:46:25+00:00",
     "missing_since": null,
     "missing_count": 0,
     "last_check_result": {
       "record_id": "job-dae1319bc3e9f493",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "closed",
       "evidence": "Confirmed application deadline passed",
       "url": "https://jobs.ge/ge/?id=770813&view=jobs"
@@ -1506,14 +1506,14 @@
     "match_notes": "Точные языковые требования, опыт и выплаты необходимо сверить.",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "status": "closed",
     "last_verified_at": "2026-12-02T06:54:25+00:00",
     "missing_since": "2026-12-03T06:00:52+00:00",
-    "missing_count": 55,
+    "missing_count": 56,
     "last_check_result": {
       "record_id": "job-ed37734b51478112",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "missing",
       "evidence": "Direct posting HTTP 404; source list healthy=True",
       "url": "https://cooperation.pharmbills.com/openings/data-entry-specialist-medical-records-georgia-remote"
@@ -1551,14 +1551,14 @@
     "match_notes": "Точные языковые требования, опыт и выплаты необходимо сверить.",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "status": "closed",
     "last_verified_at": "2026-12-07T07:49:22+00:00",
     "missing_since": null,
     "missing_count": 0,
     "last_check_result": {
       "record_id": "job-cda5d12d907aad88",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "closed",
       "evidence": "Confirmed application deadline passed",
       "url": "https://tp-georgia.softgarden.io/job/64517763/English-Speaking-Back-Office-Expert-in-the-Automotive-Industry?jobDbPVId=292101106&l=en"
@@ -1596,14 +1596,14 @@
     "match_notes": "Точные языковые требования, опыт и выплаты необходимо сверить.",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "status": "closed",
     "last_verified_at": "2026-12-10T06:00:42+00:00",
     "missing_since": null,
     "missing_count": 0,
     "last_check_result": {
       "record_id": "job-6cc70ee5bc7c79fa",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "closed",
       "evidence": "Confirmed application deadline passed",
       "url": "https://tp-georgia.softgarden.io/job/66864050/Russian-and-English-Speaking-Trust-and-Safety-Customer-Expert-%E1%83%A0%E1%83%A3%E1%83%A1%E1%83%A3%E1%83%9A-%E1%83%93%E1%83%90-%E1%83%98%E1%83%9C%E1%83%92%E1%83%9A%E1%83%98%E1%83%A1%E1%83%A3%E1%83%A0%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%97%E1%83%90-%E1%83%9C%E1%83%93%E1%83%9D%E1%83%91%E1%83%98%E1%83%A1%E1%83%90-%E1%83%93%E1%83%90-%E1%83%A3%E1%83%A1%E1%83%90%E1%83%A4%E1%83%A0%E1%83%97%E1%83%AE%E1%83%9D%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A2%E1%83%98?jobDbPVId=292605492&l=en"
@@ -1641,14 +1641,14 @@
     "match_notes": "Точные языковые требования, опыт и выплаты необходимо сверить.",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "status": "closed",
     "last_verified_at": "2026-12-15T06:00:40+00:00",
     "missing_since": null,
     "missing_count": 0,
     "last_check_result": {
       "record_id": "job-c604bdd9c67535d4",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "closed",
       "evidence": "Explicit closure or reviewed application deadline passed",
       "url": "https://careers.softswiss.com/vacancies/support-manager-junior-11/"
@@ -1687,8 +1687,8 @@
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-07",
     "first_seen_at": "2026-12-06T23:05:18+00:00",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
-    "last_verified_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
+    "last_verified_at": "2026-12-22T13:58:40+00:00",
     "georgia_eligible": "needs_review",
     "payment_eligibility": "needs_review",
     "match_status": "outside_current_config",
@@ -1698,7 +1698,7 @@
     "current_url": "https://www.hr.ge/ru/announcement/503955/russian",
     "last_check_result": {
       "record_id": "job-manual-hrge-503955",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "verified",
       "evidence": "Direct posting: matching heading, employer/requirements and application content; deadline not passed",
       "url": "https://www.hr.ge/ru/announcement/503955/russian"
@@ -1760,7 +1760,7 @@
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-07",
     "first_seen_at": "2026-12-06T23:05:18+00:00",
-    "last_checked_at": "2026-12-22T08:25:41.189Z",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": "2026-12-22T08:25:41.189Z",
     "georgia_eligible": "location_supported",
     "payment_eligibility": "needs_review",
@@ -1771,10 +1771,10 @@
     "current_url": "https://www.jobs.ge/ge/ads/?id=772277&view=jobs",
     "last_check_result": {
       "record_id": "job-manual-jobsge-772277",
-      "checked_at": "2026-12-22T08:25:41.189Z",
-      "outcome": "verified",
-      "evidence": "Полное объявление Jobs.ge открыто 22.12, отклик по email до 2 января.",
-      "url": "https://www.jobs.ge/ge/ads/?id=772277&view=jobs"
+      "checked_at": "2026-12-22T13:58:40+00:00",
+      "outcome": "unavailable",
+      "evidence": "Direct posting HTTP 410; source list healthy=False",
+      "url": "https://jobs.ge/en/?view=jobs&id=772277"
     },
     "reviewed_fields": {
       "languages": "RU или украинский; EN плюс",
@@ -1786,7 +1786,8 @@
     "missing_since": null,
     "missing_count": 0,
     "manual_review_evidence": "Полное объявление Jobs.ge открыто 22.12, отклик по email до 2 января.",
-    "manual_reviewed_at": "2026-12-22T08:25:41.189Z"
+    "manual_reviewed_at": "2026-12-22T08:25:41.189Z",
+    "verification_blocker": "Direct posting HTTP 410; source list healthy=False"
   },
   {
     "external_id": "hrge-505364",
@@ -1814,8 +1815,8 @@
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-07",
     "first_seen_at": "2026-12-06T23:05:18+00:00",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
-    "last_verified_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
+    "last_verified_at": "2026-12-22T13:58:40+00:00",
     "georgia_eligible": "needs_review",
     "payment_eligibility": "needs_review",
     "match_status": "outside_current_config",
@@ -1825,7 +1826,7 @@
     "current_url": "https://www.hr.ge/en/announcement/505364/english-russian-customer-service-representative",
     "last_check_result": {
       "record_id": "job-manual-hrge-505364",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "verified",
       "evidence": "Direct posting: matching heading, employer/requirements and application content; deadline not passed",
       "url": "https://www.hr.ge/en/announcement/505364/english-russian-customer-service-representative"
@@ -1886,7 +1887,7 @@
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-07",
     "first_seen_at": "2026-12-06T23:05:18+00:00",
-    "last_checked_at": "2026-12-22T08:25:41.189Z",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": "2026-12-22T08:25:41.189Z",
     "georgia_eligible": "location_supported",
     "payment_eligibility": "needs_review",
@@ -1897,10 +1898,10 @@
     "current_url": "https://softswiss.teamtailor.com/jobs/8905530-first-line-support-specialist",
     "last_check_result": {
       "record_id": "job-manual-teamtailor-8709866",
-      "checked_at": "2026-12-22T08:25:41.189Z",
-      "outcome": "verified",
-      "evidence": "На официальном сайте два свежих объявления с тем же названием, условиями и кнопкой отклика; актуальная карточка 8905530.",
-      "url": "https://softswiss.teamtailor.com/jobs/8905530-first-line-support-specialist"
+      "checked_at": "2026-12-22T13:58:40+00:00",
+      "outcome": "unavailable",
+      "evidence": "Posting identity or application content changed; review required",
+      "url": "https://softswiss.teamtailor.com/jobs/8709866-first-line-support-specialist"
     },
     "reviewed_fields": {
       "languages": "EN B2+; русский не указан",
@@ -1960,7 +1961,7 @@
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-07",
     "first_seen_at": "2026-12-06T23:05:18+00:00",
-    "last_checked_at": "2026-12-22T08:25:41.189Z",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": "2026-12-22T08:25:41.189Z",
     "georgia_eligible": "needs_review",
     "payment_eligibility": "needs_review",
@@ -1971,10 +1972,10 @@
     "current_url": "https://www.jobs.ge/ge/?id=770150&view=jobs",
     "last_check_result": {
       "record_id": "job-manual-jobsge-770150",
-      "checked_at": "2026-12-22T08:25:41.189Z",
-      "outcome": "verified",
-      "evidence": "Полное объявление Junior QA на Jobs.ge, отклик по email до 25 декабря.",
-      "url": "https://www.jobs.ge/ge/?id=770150&view=jobs"
+      "checked_at": "2026-12-22T13:58:40+00:00",
+      "outcome": "unavailable",
+      "evidence": "Direct posting HTTP 410; source list healthy=False",
+      "url": "https://jobs.ge/en/?view=jobs&id=770150"
     },
     "reviewed_fields": {
       "languages": "Уточнить; полное объявление на грузинском",
@@ -1986,7 +1987,8 @@
     "missing_since": null,
     "missing_count": 0,
     "manual_review_evidence": "Полное объявление Junior QA на Jobs.ge, отклик по email до 25 декабря.",
-    "manual_reviewed_at": "2026-12-22T08:25:41.189Z"
+    "manual_reviewed_at": "2026-12-22T08:25:41.189Z",
+    "verification_blocker": "Direct posting HTTP 410; source list healthy=False"
   },
   {
     "external_id": "hirehive-FTR59E",
@@ -2014,8 +2016,8 @@
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-15",
     "first_seen_at": "2026-12-06T23:05:18+00:00",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
-    "last_verified_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
+    "last_verified_at": "2026-12-22T13:58:40+00:00",
     "georgia_eligible": "needs_review",
     "payment_eligibility": "needs_review",
     "match_status": "outside_current_config",
@@ -2025,7 +2027,7 @@
     "current_url": "https://betlivecom.hirehive.com/testeri-tbilisi-FTR59E",
     "last_check_result": {
       "record_id": "job-manual-hirehive-ftr59e",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "verified",
       "evidence": "Direct posting: matching heading, employer/requirements and application content; deadline not passed",
       "url": "https://betlivecom.hirehive.com/testeri-tbilisi-FTR59E"
@@ -2088,7 +2090,7 @@
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-07",
     "first_seen_at": "2026-12-06T23:05:18+00:00",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": "2026-12-07T07:49:22+00:00",
     "georgia_eligible": "needs_review",
     "payment_eligibility": "needs_review",
@@ -2099,7 +2101,7 @@
     "current_url": "https://softswiss.teamtailor.com/jobs/8709925-setup-manager-junior",
     "last_check_result": {
       "record_id": "job-manual-teamtailor-8709925",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "unavailable",
       "evidence": "Posting identity or application content changed; review required",
       "url": "https://softswiss.teamtailor.com/jobs/8709925-setup-manager-junior"
@@ -2162,7 +2164,7 @@
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-07",
     "first_seen_at": "2026-12-06T23:05:18+00:00",
-    "last_checked_at": "2026-12-22T08:25:41.189Z",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": "2026-12-22T08:25:41.189Z",
     "georgia_eligible": "location_supported",
     "payment_eligibility": "needs_review",
@@ -2173,10 +2175,10 @@
     "current_url": "https://www.jobs.ge/ge/ads/?id=772248&view=jobs",
     "last_check_result": {
       "record_id": "job-manual-jobsge-772248",
-      "checked_at": "2026-12-22T08:25:41.189Z",
-      "outcome": "verified",
-      "evidence": "Объявление Jobs.ge до 2 января, ссылка на форму работодателя Hel AI открывается; отправка не тестировалась.",
-      "url": "https://www.jobs.ge/ge/ads/?id=772248&view=jobs"
+      "checked_at": "2026-12-22T13:58:40+00:00",
+      "outcome": "unavailable",
+      "evidence": "Direct posting HTTP 410; source list healthy=False",
+      "url": "https://jobs.ge/en/?view=jobs&id=772248"
     },
     "reviewed_fields": {
       "languages": "EN; RU будет плюсом",
@@ -2188,7 +2190,8 @@
     "missing_since": null,
     "missing_count": 0,
     "manual_review_evidence": "Объявление Jobs.ge до 2 января, ссылка на форму работодателя Hel AI открывается; отправка не тестировалась.",
-    "manual_reviewed_at": "2026-12-22T08:25:41.189Z"
+    "manual_reviewed_at": "2026-12-22T08:25:41.189Z",
+    "verification_blocker": "Direct posting HTTP 410; source list healthy=False"
   },
   {
     "id": "job-2ff63c2cf7751309",
@@ -2221,14 +2224,14 @@
     "match_notes": "Требуется грузинский: уровень кандидата средний, сверьте требования.",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "status": "verified",
-    "last_verified_at": "2026-12-22T06:00:44+00:00",
+    "last_verified_at": "2026-12-22T13:58:40+00:00",
     "missing_since": null,
     "missing_count": 0,
     "last_check_result": {
       "record_id": "job-2ff63c2cf7751309",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "verified",
       "evidence": "Specific ID in official current list and matching JobPosting detail",
       "url": "https://careers.wolt.com/en/jobs/4/8289008"
@@ -2265,14 +2268,14 @@
     "match_notes": "Требуется грузинский: уровень кандидата средний, сверьте требования.",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "status": "verified",
-    "last_verified_at": "2026-12-22T06:00:44+00:00",
+    "last_verified_at": "2026-12-22T13:58:40+00:00",
     "missing_since": null,
     "missing_count": 0,
     "last_check_result": {
       "record_id": "job-9b487af9334badfd",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "verified",
       "evidence": "Specific ID in official current list and matching JobPosting detail",
       "url": "https://careers.wolt.com/en/jobs/4/7989072"
@@ -2309,14 +2312,14 @@
     "match_notes": "Точные языковые требования, опыт и выплаты необходимо сверить.",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "status": "verified",
-    "last_verified_at": "2026-12-22T06:00:44+00:00",
+    "last_verified_at": "2026-12-22T13:58:40+00:00",
     "missing_since": null,
     "missing_count": 0,
     "last_check_result": {
       "record_id": "job-06c1cfb3ce1f7d39",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "verified",
       "evidence": "Specific ID, role and location in official Bolt current list; format not inferred",
       "url": "https://bolt.eu/en/careers/positions/16c181b9-2790-418d-ad7e-2ba0222b8908/"
@@ -2353,14 +2356,14 @@
     "match_notes": "Точные языковые требования, опыт и выплаты необходимо сверить.",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "status": "closed",
     "last_verified_at": "2026-12-14T06:00:48+00:00",
     "missing_since": null,
     "missing_count": 0,
     "last_check_result": {
       "record_id": "job-97e9fdb3a5d72404",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "closed",
       "evidence": "Workable redirects this specific posting to not_found=true",
       "url": "https://apply.workable.com/j/7B5BFACF89"
@@ -2395,7 +2398,7 @@
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-14",
     "first_seen_at": "2026-12-14T12:28:17.162Z",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": "2026-12-14T12:28:17.162Z",
     "manual_verified_at": "2026-12-14T12:28:17.162Z",
     "georgia_eligible": "location_supported",
@@ -2413,7 +2416,7 @@
     "reviewed_deadline_at": null,
     "last_check_result": {
       "record_id": "job-manual-linkedin-4498416371",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "unavailable",
       "evidence": "robots disallows retrieval",
       "url": "https://ge.linkedin.com/jobs/view/russian-customer-support-payment-representative-%E2%80%93-junior-at-zenith-limited-4498416371"
@@ -2448,7 +2451,7 @@
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-14",
     "first_seen_at": "2026-12-14T12:28:17.162Z",
-    "last_checked_at": "2026-12-22T08:25:41.189Z",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": "2026-12-22T08:25:41.189Z",
     "manual_verified_at": "2026-12-22T08:25:41.189Z",
     "georgia_eligible": "location_supported",
@@ -2466,15 +2469,16 @@
     "reviewed_deadline_at": "2027-01-10T23:59:59+04:00",
     "last_check_result": {
       "record_id": "job-manual-jobsge-774101",
-      "checked_at": "2026-12-22T08:25:41.189Z",
-      "outcome": "verified",
-      "evidence": "Полное объявление на JOBX, контакты работодателя, дедлайн в тексте 10 января.",
-      "url": "https://jobx.ge/vacancies/momkhmarebelta-dakhmarebis-spetsialisti-88b19393-b357-49d2-9778-a6d4fffb7d70"
+      "checked_at": "2026-12-22T13:58:40+00:00",
+      "outcome": "unavailable",
+      "evidence": "Direct posting HTTP 410; source list healthy=False",
+      "url": "https://jobs.ge/en/?view=jobs&id=774101"
     },
     "manual_reviewed_at": "2026-12-22T08:25:41.189Z",
     "manual_review_evidence": "Полное объявление на JOBX, контакты работодателя, дедлайн в тексте 10 января.",
     "missing_since": null,
-    "missing_count": 0
+    "missing_count": 0,
+    "verification_blocker": "Direct posting HTTP 410; source list healthy=False"
   },
   {
     "external_id": "hrge-506147",
@@ -2502,8 +2506,8 @@
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-14",
     "first_seen_at": "2026-12-14T12:28:17.162Z",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
-    "last_verified_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
+    "last_verified_at": "2026-12-22T13:58:40+00:00",
     "manual_verified_at": "2026-12-14T12:28:17.162Z",
     "georgia_eligible": "needs_review",
     "payment_eligibility": "needs_review",
@@ -2520,7 +2524,7 @@
     "reviewed_deadline_at": "2027-01-08T23:59:59+04:00",
     "last_check_result": {
       "record_id": "job-manual-hrge-506147",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "verified",
       "evidence": "Direct posting: matching heading, employer/requirements and application content; deadline not passed",
       "url": "https://www.hr.ge/en/announcement/506147/customer-support-specialist"
@@ -2575,8 +2579,8 @@
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-14",
     "first_seen_at": "2026-12-14T19:43:58.577Z",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
-    "last_verified_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
+    "last_verified_at": "2026-12-22T13:58:40+00:00",
     "manual_verified_at": "2026-12-14T19:43:58.577Z",
     "georgia_eligible": "needs_review",
     "payment_eligibility": "needs_review",
@@ -2594,7 +2598,7 @@
     "reviewed_deadline_at": "2026-12-30T23:59:59+04:00",
     "last_check_result": {
       "record_id": "job-manual-hrge-505036",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "verified",
       "evidence": "Direct posting: matching heading, employer/requirements and application content; deadline not passed",
       "url": "https://www.hr.ge/en/announcement/505036/call-center-operator"
@@ -2649,7 +2653,7 @@
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-14",
     "first_seen_at": "2026-12-14T19:43:58.577Z",
-    "last_checked_at": "2026-12-22T08:25:41.189Z",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": "2026-12-18T09:22:20Z",
     "manual_verified_at": "2026-12-18T09:22:20Z",
     "georgia_eligible": "location_supported",
@@ -2668,10 +2672,10 @@
     "reviewed_deadline_at": "2026-12-30T23:59:59+04:00",
     "last_check_result": {
       "record_id": "job-manual-jobsge-771384",
-      "checked_at": "2026-12-22T08:25:41.189Z",
-      "outcome": "closed",
-      "evidence": "Карточка 771384 больше недоступна на Jobs.ge; свежие списки работодателя на обоих языках показывают только Sales Agent. Копия на JOBX ещё доступна, но первоисточник снят.",
-      "url": "https://www.jobs.ge/en/?client=big-click&view=client"
+      "checked_at": "2026-12-22T13:58:40+00:00",
+      "outcome": "unavailable",
+      "evidence": "Direct posting HTTP 410; source list healthy=False",
+      "url": "https://jobs.ge/en/?view=jobs&id=771384"
     },
     "current_source": {
       "external_id": "771384",
@@ -2698,7 +2702,8 @@
     "manual_review_evidence": "Карточка 771384 больше недоступна на Jobs.ge; свежие списки работодателя на обоих языках показывают только Sales Agent. Копия на JOBX ещё доступна, но первоисточник снят.",
     "missing_since": "2026-12-22T08:25:41.189Z",
     "closed_at": "2026-12-22T08:25:41.189Z",
-    "closed_reason": "Карточка 771384 больше недоступна на Jobs.ge; свежие списки работодателя на обоих языках показывают только Sales Agent. Копия на JOBX ещё доступна, но первоисточник снят."
+    "closed_reason": "Карточка 771384 больше недоступна на Jobs.ge; свежие списки работодателя на обоих языках показывают только Sales Agent. Копия на JOBX ещё доступна, но первоисточник снят.",
+    "verification_blocker": "Direct posting HTTP 410; source list healthy=False"
   },
   {
     "id": "job-633c360089bbcd33",
@@ -2731,14 +2736,14 @@
     "match_notes": "Точные языковые требования, опыт и выплаты необходимо сверить. Возможен обязательный профильный опыт.",
     "payment_eligibility": "needs_review",
     "match_status": "matched",
-    "last_checked_at": "2026-12-22T06:00:44+00:00",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "status": "verified",
-    "last_verified_at": "2026-12-22T06:00:44+00:00",
+    "last_verified_at": "2026-12-22T13:58:40+00:00",
     "missing_since": null,
     "missing_count": 0,
     "last_check_result": {
       "record_id": "job-633c360089bbcd33",
-      "checked_at": "2026-12-22T06:00:44+00:00",
+      "checked_at": "2026-12-22T13:58:40+00:00",
       "outcome": "verified",
       "evidence": "Specific posting in official public Workable feed",
       "url": "https://apply.workable.com/j/E363D03CC2"
@@ -2771,7 +2776,7 @@
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-18",
     "first_seen_at": "2026-12-18T10:01:15Z",
-    "last_checked_at": "2026-12-22T08:25:41.189Z",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": "2026-12-22T08:25:41.189Z",
     "manual_verified_at": "2026-12-22T08:25:41.189Z",
     "georgia_eligible": "location_supported",
@@ -2813,13 +2818,14 @@
     },
     "last_check_result": {
       "record_id": "job-manual-hrge-504985",
-      "checked_at": "2026-12-22T08:25:41.189Z",
-      "outcome": "verified",
-      "evidence": "HR.ge: полное объявление, удалёнка, русский язык, Easy Apply, срок до 30 декабря.",
+      "checked_at": "2026-12-22T13:58:40+00:00",
+      "outcome": "unavailable",
+      "evidence": "Direct posting was retrieved but identity/open status could not be confirmed",
       "url": "https://www.hr.ge/en/announcement/504985/customer-support-online-orders-specialist"
     },
     "manual_reviewed_at": "2026-12-22T08:25:41.189Z",
-    "manual_review_evidence": "HR.ge: полное объявление, удалёнка, русский язык, Easy Apply, срок до 30 декабря."
+    "manual_review_evidence": "HR.ge: полное объявление, удалёнка, русский язык, Easy Apply, срок до 30 декабря.",
+    "verification_blocker": "Direct posting was retrieved but identity/open status could not be confirmed"
   },
   {
     "external_id": "hrge-506558",
@@ -2848,7 +2854,7 @@
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-18",
     "first_seen_at": "2026-12-18T10:01:15Z",
-    "last_checked_at": "2026-12-22T08:25:41.189Z",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": "2026-12-22T08:25:41.189Z",
     "manual_verified_at": "2026-12-22T08:25:41.189Z",
     "georgia_eligible": "location_supported",
@@ -2890,13 +2896,14 @@
     },
     "last_check_result": {
       "record_id": "job-manual-hrge-506558",
-      "checked_at": "2026-12-22T08:25:41.189Z",
-      "outcome": "verified",
-      "evidence": "Официальная карточка Softgarden и HR.ge открыты до 28 декабря; кнопка Apply Online есть, форма отдельно не подтверждена.",
+      "checked_at": "2026-12-22T13:58:40+00:00",
+      "outcome": "unavailable",
+      "evidence": "Direct posting was retrieved but identity/open status could not be confirmed",
       "url": "https://tp-georgia.softgarden.io/job/55471017?l=en"
     },
     "manual_reviewed_at": "2026-12-22T08:25:41.189Z",
-    "manual_review_evidence": "Официальная карточка Softgarden и HR.ge открыты до 28 декабря; кнопка Apply Online есть, форма отдельно не подтверждена."
+    "manual_review_evidence": "Официальная карточка Softgarden и HR.ge открыты до 28 декабря; кнопка Apply Online есть, форма отдельно не подтверждена.",
+    "verification_blocker": "Direct posting was retrieved but identity/open status could not be confirmed"
   },
   {
     "external_id": "775015",
@@ -2925,7 +2932,7 @@
     "source_sheet": null,
     "source_manual_checked_on": "2026-12-18",
     "first_seen_at": "2026-12-18T10:01:15Z",
-    "last_checked_at": "2026-12-22T08:25:41.189Z",
+    "last_checked_at": "2026-12-22T13:58:40+00:00",
     "last_verified_at": "2026-12-22T08:25:41.189Z",
     "manual_verified_at": "2026-12-22T08:25:41.189Z",
     "georgia_eligible": "location_supported",
@@ -2967,12 +2974,13 @@
     },
     "last_check_result": {
       "record_id": "job-manual-jobsge-775015",
-      "checked_at": "2026-12-22T08:25:41.189Z",
-      "outcome": "verified",
-      "evidence": "Полное объявление Jobs.ge, отклик по корпоративной почте до 17 января.",
-      "url": "https://www.jobs.ge/ge/?id=775015&view=jobs"
+      "checked_at": "2026-12-22T13:58:40+00:00",
+      "outcome": "unavailable",
+      "evidence": "Direct posting HTTP 410; source list healthy=False",
+      "url": "https://jobs.ge/en/?view=jobs&id=775015"
     },
     "manual_reviewed_at": "2026-12-22T08:25:41.189Z",
-    "manual_review_evidence": "Полное объявление Jobs.ge, отклик по корпоративной почте до 17 января."
+    "manual_review_evidence": "Полное объявление Jobs.ge, отклик по корпоративной почте до 17 января.",
+    "verification_blocker": "Direct posting HTTP 410; source list healthy=False"
   }
 ]
