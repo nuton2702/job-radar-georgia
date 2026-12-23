@@ -1,6 +1,6 @@
 {
-  "last_database_update": "2026-12-23T06:01:58+00:00",
-  "last_run_at": "2026-12-23T06:00:43+00:00",
+  "last_database_update": "2026-12-23T13:47:22+00:00",
+  "last_run_at": "2026-12-23T13:46:13+00:00",
   "automation_enabled": true,
   "source_manual_updated_on": "2026-11-21",
   "imported_jobs": 19,
@@ -19,7 +19,7 @@
     {
       "source_id": "welo",
       "status": "ok",
-      "returned": 432,
+      "returned": 421,
       "name": "Welo Data",
       "scope": "Публичный API; talent pools отдельно от оплачиваемых работ",
       "observation": null,
@@ -28,7 +28,7 @@
     {
       "source_id": "bolt",
       "status": "ok",
-      "returned": 127,
+      "returned": 117,
       "name": "Bolt",
       "scope": "Поиск и проверка конкретных вакансий; отсутствие в списке не закрывает запись",
       "observation": null,
@@ -46,7 +46,7 @@
     {
       "source_id": "supportyourapp",
       "status": "ok",
-      "returned": 81,
+      "returned": 79,
       "name": "SupportYourApp",
       "scope": "Публичный список Workable; отсутствие не подтверждает закрытие",
       "observation": null,
@@ -222,11 +222,17 @@
     {
       "source_id": "tp-georgia",
       "status": "ok",
-      "returned": 4,
+      "returned": 5,
       "name": "TP Georgia",
       "scope": "Официальный каталог: карточки JobPosting, форма отклика и срок подачи; ошибки не закрывают вакансии.",
       "observation": null,
       "discovery": null
+    },
+    {
+      "source_id": "tp-georgia",
+      "status": "detail_error",
+      "url": "https://tp-georgia.softgarden.io/job/69597168/Relocation-to-Georgia-German-English-Speaking-Operations-Customer-Expert-for-Booking.com-?jobDbPVId=294423533&l=en",
+      "error": "No application action"
     },
     {
       "source_id": "tp-georgia",
@@ -282,14 +288,14 @@
   ],
   "new_jobs": 0,
   "checked_jobs": 53,
-  "verified_jobs": 24,
+  "verified_jobs": 25,
   "total_jobs": 53,
   "coverage_note": "Поиск: Wolt, Welo Data, Bolt, RWS TrainAI, SupportYourApp, TELUS Digital AI, Jobs.ge, Concentrix, COLIBRIX ONE, Pharmbills, TP Georgia, Проверенные объявления. Общие страницы платформ не подтверждают проекты. Ограничения и ошибки — в результатах источников.",
   "schedule_configured": true,
   "scheduled_run_confirmed": true,
-  "last_run_event": "workflow_dispatch",
-  "last_run_id": "51261487346",
-  "last_scheduled_attempt_at": "2026-12-22T20:25:03+00:00",
-  "last_scheduled_completed_at": "2026-12-22T20:26:25+00:00",
-  "last_scheduled_run_id": "51161197312"
+  "last_run_event": "schedule",
+  "last_run_id": "51347464483",
+  "last_scheduled_attempt_at": "2026-12-23T13:46:13+00:00",
+  "last_scheduled_completed_at": "2026-12-23T13:47:22+00:00",
+  "last_scheduled_run_id": "51347464483"
 }
