@@ -1,6 +1,6 @@
 {
-  "last_database_update": "2026-12-24T06:02:17+00:00",
-  "last_run_at": "2026-12-24T06:01:03+00:00",
+  "last_database_update": "2026-12-24T13:24:16+00:00",
+  "last_run_at": "2026-12-24T13:22:54+00:00",
   "automation_enabled": true,
   "source_manual_updated_on": "2026-11-21",
   "imported_jobs": 19,
@@ -10,7 +10,7 @@
     {
       "source_id": "wolt",
       "status": "ok",
-      "returned": 11,
+      "returned": 10,
       "name": "Wolt",
       "scope": "Официальный список и JobPosting; только доступные на странице позиции",
       "observation": null,
@@ -19,7 +19,7 @@
     {
       "source_id": "welo",
       "status": "ok",
-      "returned": 419,
+      "returned": 421,
       "name": "Welo Data",
       "scope": "Публичный API; talent pools отдельно от оплачиваемых работ",
       "observation": null,
@@ -46,7 +46,7 @@
     {
       "source_id": "supportyourapp",
       "status": "ok",
-      "returned": 79,
+      "returned": 72,
       "name": "SupportYourApp",
       "scope": "Публичный список Workable; отсутствие не подтверждает закрытие",
       "observation": null,
@@ -95,7 +95,7 @@
       "scope": "Только доступность публичной страницы. Поиск и проверка отдельных предложений НЕ подключены.",
       "observation": {
         "page_title": "Earn Money Training AI — Remote Projects for Experts | Mindrift AI Training Jobs Remote Work",
-        "content_hash": "de8e5806a78bae9f",
+        "content_hash": "543c6908e8ab6ab0",
         "url": "https://mindrift.ai/apply",
         "evidence": "Public page only; projects, country eligibility, rates and payouts NOT verified"
       },
@@ -231,41 +231,35 @@
     {
       "source_id": "tp-georgia",
       "status": "detail_error",
-      "url": "https://tp-georgia.softgarden.io/job/69597168/Relocation-to-Georgia-German-English-Speaking-Operations-Customer-Expert-for-Booking.com-?jobDbPVId=294423533&l=en",
+      "url": "https://tp-georgia.softgarden.io/job/66741861/Deutschsprachige-r-Operations-Customer-Expert-Volkswagen-FS-Tbilisi-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%97%E1%83%90-%E1%83%9D%E1%83%9E%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A2%E1%83%98-%E1%83%97%E1%83%91%E1%83%98%E1%83%9A%E1%83%98%E1%83%A1%E1%83%98?jobDbPVId=294476823&l=en",
       "error": "No application action"
     },
     {
       "source_id": "tp-georgia",
       "status": "detail_error",
-      "url": "https://tp-georgia.softgarden.io/job/68568532/Deutschsprachige-r-Operations-Customer-Expert-Volkswagen-FS-Kutaisi-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%97%E1%83%90-%E1%83%9D%E1%83%9E%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A2%E1%83%98-%E1%83%A5%E1%83%A3%E1%83%97%E1%83%90%E1%83%98%E1%83%A1%E1%83%98?jobDbPVId=293667518&l=en",
+      "url": "https://tp-georgia.softgarden.io/job/64553393/German-English-Speaking-Operations-Customer-Expert-E-mobility-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A-%E1%83%93%E1%83%90-%E1%83%98%E1%83%9C%E1%83%92%E1%83%9A%E1%83%98%E1%83%A1%E1%83%A3%E1%83%A0%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%97%E1%83%90-%E1%83%9D%E1%83%9E%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A2%E1%83%98?jobDbPVId=294476473&l=en",
       "error": "No application action"
     },
     {
       "source_id": "tp-georgia",
       "status": "detail_error",
-      "url": "https://tp-georgia.softgarden.io/job/66741861/Deutschsprachige-r-Operations-Customer-Expert-Volkswagen-FS-Tbilisi-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%97%E1%83%90-%E1%83%9D%E1%83%9E%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A2%E1%83%98-%E1%83%97%E1%83%91%E1%83%98%E1%83%9A%E1%83%98%E1%83%A1%E1%83%98?jobDbPVId=293666923&l=en",
+      "url": "https://tp-georgia.softgarden.io/job/64298168/Deutschsprachige-r-Kundenexpert-in-Finance-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%97%E1%83%90-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%A1%E1%83%90%E1%83%AE%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A2%E1%83%98?jobDbPVId=294476223&l=en",
       "error": "No application action"
     },
     {
       "source_id": "tp-georgia",
       "status": "detail_error",
-      "url": "https://tp-georgia.softgarden.io/job/64298168/Deutschsprachige-r-Kundenexpert-in-Finance-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%97%E1%83%90-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%A1%E1%83%90%E1%83%AE%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A2%E1%83%98?jobDbPVId=292822852&l=en",
+      "url": "https://tp-georgia.softgarden.io/job/68568532/Deutschsprachige-r-Operations-Customer-Expert-Volkswagen-FS-Kutaisi-%E1%83%92%E1%83%94%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%94%E1%83%9C%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%97%E1%83%90-%E1%83%9D%E1%83%9E%E1%83%94%E1%83%A0%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%94%E1%83%A0%E1%83%A2%E1%83%98-%E1%83%A5%E1%83%A3%E1%83%97%E1%83%90%E1%83%98%E1%83%A1%E1%83%98?jobDbPVId=294476388&l=en",
       "error": "No application action"
     },
     {
       "source_id": "reviewed-postings",
       "status": "ok",
-      "returned": 5,
+      "returned": 7,
       "name": "Проверенные объявления",
       "scope": "Повторная проверка конкретных вручную найденных объявлений; поиск по всему каталогу не подключён.",
       "observation": null,
       "discovery": null
-    },
-    {
-      "source_id": "reviewed-postings",
-      "status": "detail_error",
-      "url": "https://softswiss.teamtailor.com/jobs/8709866-first-line-support-specialist",
-      "error": "Posting identity or application content changed; review required"
     },
     {
       "source_id": "reviewed-postings",
@@ -281,14 +275,14 @@
     }
   ],
   "new_jobs": 0,
-  "checked_jobs": 53,
-  "verified_jobs": 25,
-  "total_jobs": 53,
+  "checked_jobs": 54,
+  "verified_jobs": 19,
+  "total_jobs": 54,
   "coverage_note": "Поиск: Wolt, Welo Data, Bolt, RWS TrainAI, SupportYourApp, TELUS Digital AI, Jobs.ge, Concentrix, COLIBRIX ONE, Pharmbills, TP Georgia, Проверенные объявления. Общие страницы платформ не подтверждают проекты. Ограничения и ошибки — в результатах источников.",
   "schedule_configured": true,
   "scheduled_run_confirmed": true,
-  "last_run_event": "workflow_dispatch",
-  "last_run_id": "51522601594",
+  "last_run_event": "push",
+  "last_run_id": "51593886844",
   "last_scheduled_attempt_at": "2026-12-23T13:46:13+00:00",
   "last_scheduled_completed_at": "2026-12-23T13:47:22+00:00",
   "last_scheduled_run_id": "51347464483"
