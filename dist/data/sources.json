@@ -305,7 +305,7 @@
         "external_id": "teamtailor-8709866",
         "company": "SOFTSWISS",
         "title": "First Line Support Specialist",
-        "url": "https://softswiss.teamtailor.com/jobs/8709866-first-line-support-specialist",
+        "url": "https://softswiss.teamtailor.com/jobs/8905529-first-line-support-specialist",
         "geography": "Tbilisi, Georgia",
         "description": "Первая линия: обработка запросов, работа с внутренними инструментами, передача сложных обращений.",
         "employment_type": "Full-time",
@@ -320,7 +320,8 @@
           "Work from our office in Tbilisi",
           "English proficiency (B2 level or higher)"
         ],
-        "reviewed_languages": "EN B2+; русский не указан"
+        "reviewed_languages": "EN B2+; русский не указан",
+        "current_url": "https://softswiss.teamtailor.com/jobs/8905529-first-line-support-specialist"
       },
       {
         "external_id": "hirehive-FTR59E",
@@ -430,6 +431,30 @@
           "მაილაინი",
           "HR@MYLINE.GE",
           "3 დღე ადგილზე"
+        ]
+      },
+      {
+        "external_id": "hrge-507736",
+        "company": "Gabi 2018",
+        "title": "Online Consultant",
+        "url": "https://www.hr.ge/en/announcement/507736/onlain-konsultanti",
+        "geography": "Грузия, удалённо",
+        "description": "Входящие обращения в WhatsApp, Telegram и чате сайта; консультации по подбору автозапчастей и аксессуаров. Без холодных звонков и поиска клиентов.",
+        "employment_type": "Full-time",
+        "work_format": "Remote",
+        "published_at": "2026-12-23T00:00:00+04:00",
+        "deadline_at": "2027-01-21T23:59:59+04:00",
+        "salary": "2 300 GEL фикс + бонусы (до/после налогов не указано)",
+        "experience": "Без опыта; обучение предусмотрено",
+        "schedule": "Full-time; часы уточнить",
+        "notes": "Русский письменный и устный; нужен свой компьютер и стабильный интернет. Уточнить график смен, сумму на руки и условия оформления. Отклик через HR.ge.",
+        "reviewed_languages": "RU",
+        "heading_title": "ონლაინ კონსულტანტი",
+        "open_markers": [
+          "Gabi 2018",
+          "Fully remote work format",
+          "Apply now",
+          "2300 GEL"
         ]
       }
     ]
