@@ -1,6 +1,6 @@
 {
-  "last_database_update": "2026-12-24T13:52:15+00:00",
-  "last_run_at": "2026-12-24T13:51:07+00:00",
+  "last_database_update": "2026-12-25T06:02:29+00:00",
+  "last_run_at": "2026-12-25T06:00:47+00:00",
   "automation_enabled": true,
   "source_manual_updated_on": "2026-11-21",
   "imported_jobs": 19,
@@ -19,7 +19,7 @@
     {
       "source_id": "welo",
       "status": "ok",
-      "returned": 421,
+      "returned": 419,
       "name": "Welo Data",
       "scope": "Публичный API; talent pools отдельно от оплачиваемых работ",
       "observation": null,
@@ -37,7 +37,7 @@
     {
       "source_id": "rws",
       "status": "ok",
-      "returned": 124,
+      "returned": 125,
       "name": "RWS TrainAI",
       "scope": "Публичный список Lever; базы кандидатов отдельно",
       "observation": null,
@@ -109,7 +109,7 @@
       "scope": "Только доступность публичной страницы. Поиск и проверка отдельных предложений НЕ подключены.",
       "observation": {
         "page_title": "Open Freelance Projects | OneForma",
-        "content_hash": "19bae1087367f08b",
+        "content_hash": "699f6048b86b6272",
         "url": "https://www.oneforma.com/projects/",
         "evidence": "Public page only; projects, country eligibility, rates and payouts NOT verified"
       },
@@ -158,7 +158,7 @@
       "scope": "Только доступность публичной страницы. Поиск и проверка отдельных предложений НЕ подключены.",
       "observation": {
         "page_title": "Remote Jobs with US & European Companies in Georgia | Stafka",
-        "content_hash": "2a32c31a97e34d3b",
+        "content_hash": "1666e2026dc5c884",
         "url": "https://stafka.com/ge",
         "evidence": "Public page only; projects, country eligibility, rates and payouts NOT verified"
       },
@@ -255,11 +255,17 @@
     {
       "source_id": "reviewed-postings",
       "status": "ok",
-      "returned": 7,
+      "returned": 6,
       "name": "Проверенные объявления",
       "scope": "Повторная проверка конкретных вручную найденных объявлений; поиск по всему каталогу не подключён.",
       "observation": null,
       "discovery": null
+    },
+    {
+      "source_id": "reviewed-postings",
+      "status": "detail_error",
+      "url": "https://www.hr.ge/ru/announcement/503955/russian",
+      "error": "HTTP 410"
     },
     {
       "source_id": "reviewed-postings",
@@ -276,13 +282,13 @@
   ],
   "new_jobs": 0,
   "checked_jobs": 54,
-  "verified_jobs": 19,
+  "verified_jobs": 18,
   "total_jobs": 54,
   "coverage_note": "Поиск: Wolt, Welo Data, Bolt, RWS TrainAI, SupportYourApp, TELUS Digital AI, Jobs.ge, Concentrix, COLIBRIX ONE, Pharmbills, TP Georgia, Проверенные объявления. Общие страницы платформ не подтверждают проекты. Ограничения и ошибки — в результатах источников.",
   "schedule_configured": true,
   "scheduled_run_confirmed": true,
-  "last_run_event": "schedule",
-  "last_run_id": "51598489904",
+  "last_run_event": "workflow_dispatch",
+  "last_run_id": "51736048480",
   "last_scheduled_attempt_at": "2026-12-24T13:51:07+00:00",
   "last_scheduled_completed_at": "2026-12-24T13:52:15+00:00",
   "last_scheduled_run_id": "51598489904"
