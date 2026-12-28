@@ -1,6 +1,6 @@
 {
-  "last_database_update": "2026-12-28T06:01:58+00:00",
-  "last_run_at": "2026-12-28T06:00:46+00:00",
+  "last_database_update": "2026-12-28T16:38:20+00:00",
+  "last_run_at": "2026-12-28T16:37:11+00:00",
   "automation_enabled": true,
   "source_manual_updated_on": "2026-11-21",
   "imported_jobs": 19,
@@ -10,7 +10,7 @@
     {
       "source_id": "wolt",
       "status": "ok",
-      "returned": 10,
+      "returned": 9,
       "name": "Wolt",
       "scope": "Официальный список и JobPosting; только доступные на странице позиции",
       "observation": null,
@@ -19,7 +19,7 @@
     {
       "source_id": "welo",
       "status": "ok",
-      "returned": 395,
+      "returned": 396,
       "name": "Welo Data",
       "scope": "Публичный API; talent pools отдельно от оплачиваемых работ",
       "observation": null,
@@ -28,7 +28,7 @@
     {
       "source_id": "bolt",
       "status": "ok",
-      "returned": 118,
+      "returned": 113,
       "name": "Bolt",
       "scope": "Поиск и проверка конкретных вакансий; отсутствие в списке не закрывает запись",
       "observation": null,
@@ -37,7 +37,7 @@
     {
       "source_id": "rws",
       "status": "ok",
-      "returned": 137,
+      "returned": 135,
       "name": "RWS TrainAI",
       "scope": "Публичный список Lever; базы кандидатов отдельно",
       "observation": null,
@@ -46,7 +46,7 @@
     {
       "source_id": "supportyourapp",
       "status": "ok",
-      "returned": 70,
+      "returned": 67,
       "name": "SupportYourApp",
       "scope": "Публичный список Workable; отсутствие не подтверждает закрытие",
       "observation": null,
@@ -74,7 +74,7 @@
       "scope": "Только доступность публичной страницы. Поиск и проверка отдельных предложений НЕ подключены.",
       "observation": {
         "page_title": "Projects | DataForce Community",
-        "content_hash": "717917bc9439495b",
+        "content_hash": "2c6f23036adb4131",
         "url": "https://dataforcecommunity.transperfect.com/projects",
         "evidence": "Public page only; projects, country eligibility, rates and payouts NOT verified"
       },
@@ -190,7 +190,7 @@
     {
       "source_id": "colibrix",
       "status": "ok",
-      "returned": 12,
+      "returned": 11,
       "name": "COLIBRIX ONE",
       "scope": "Официальный список Workable вместо LinkedIn",
       "observation": null,
@@ -249,7 +249,7 @@
     {
       "source_id": "reviewed-postings",
       "status": "ok",
-      "returned": 6,
+      "returned": 5,
       "name": "Проверенные объявления",
       "scope": "Повторная проверка конкретных вручную найденных объявлений; поиск по всему каталогу не подключён.",
       "observation": null,
@@ -260,6 +260,12 @@
       "status": "detail_error",
       "url": "https://www.hr.ge/ru/announcement/503955/russian",
       "error": "HTTP 410"
+    },
+    {
+      "source_id": "reviewed-postings",
+      "status": "detail_error",
+      "url": "https://softswiss.teamtailor.com/jobs/8905529-first-line-support-specialist",
+      "error": "Posting identity or application content changed; review required"
     },
     {
       "source_id": "reviewed-postings",
@@ -276,14 +282,14 @@
   ],
   "new_jobs": 0,
   "checked_jobs": 54,
-  "verified_jobs": 16,
+  "verified_jobs": 15,
   "total_jobs": 54,
   "coverage_note": "Поиск: Wolt, Welo Data, Bolt, RWS TrainAI, SupportYourApp, TELUS Digital AI, Jobs.ge, Concentrix, COLIBRIX ONE, Pharmbills, TP Georgia, Проверенные объявления. Общие страницы платформ не подтверждают проекты. Ограничения и ошибки — в результатах источников.",
   "schedule_configured": true,
   "scheduled_run_confirmed": true,
-  "last_run_event": "workflow_dispatch",
-  "last_run_id": "52235925758",
-  "last_scheduled_attempt_at": "2026-12-27T22:40:13+00:00",
-  "last_scheduled_completed_at": "2026-12-27T22:41:23+00:00",
-  "last_scheduled_run_id": "52182604910"
+  "last_run_event": "schedule",
+  "last_run_id": "52338478332",
+  "last_scheduled_attempt_at": "2026-12-28T16:37:11+00:00",
+  "last_scheduled_completed_at": "2026-12-28T16:38:20+00:00",
+  "last_scheduled_run_id": "52338478332"
 }
