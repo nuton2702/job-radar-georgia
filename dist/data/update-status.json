@@ -1,6 +1,6 @@
 {
-  "last_database_update": "2026-12-30T14:18:51+00:00",
-  "last_run_at": "2026-12-30T14:17:41+00:00",
+  "last_database_update": "2026-12-30T20:55:07+00:00",
+  "last_run_at": "2026-12-30T20:54:04+00:00",
   "automation_enabled": true,
   "source_manual_updated_on": "2026-11-21",
   "imported_jobs": 19,
@@ -19,7 +19,7 @@
     {
       "source_id": "welo",
       "status": "ok",
-      "returned": 386,
+      "returned": 385,
       "name": "Welo Data",
       "scope": "Публичный API; talent pools отдельно от оплачиваемых работ",
       "observation": null,
@@ -28,7 +28,7 @@
     {
       "source_id": "bolt",
       "status": "ok",
-      "returned": 115,
+      "returned": 114,
       "name": "Bolt",
       "scope": "Поиск и проверка конкретных вакансий; отсутствие в списке не закрывает запись",
       "observation": null,
@@ -37,7 +37,7 @@
     {
       "source_id": "rws",
       "status": "ok",
-      "returned": 136,
+      "returned": 112,
       "name": "RWS TrainAI",
       "scope": "Публичный список Lever; базы кандидатов отдельно",
       "observation": null,
@@ -46,7 +46,7 @@
     {
       "source_id": "supportyourapp",
       "status": "ok",
-      "returned": 67,
+      "returned": 68,
       "name": "SupportYourApp",
       "scope": "Публичный список Workable; отсутствие не подтверждает закрытие",
       "observation": null,
@@ -249,7 +249,7 @@
     {
       "source_id": "reviewed-postings",
       "status": "ok",
-      "returned": 4,
+      "returned": 3,
       "name": "Проверенные объявления",
       "scope": "Повторная проверка конкретных вручную найденных объявлений; поиск по всему каталогу не подключён.",
       "observation": null,
@@ -278,18 +278,24 @@
       "status": "detail_error",
       "url": "https://ge.linkedin.com/jobs/view/russian-customer-support-payment-representative-%E2%80%93-junior-at-zenith-limited-4498416371",
       "error": "robots disallows retrieval"
+    },
+    {
+      "source_id": "reviewed-postings",
+      "status": "detail_error",
+      "url": "https://www.hr.ge/en/announcement/505036/call-center-operator",
+      "error": "HTTP 410"
     }
   ],
   "new_jobs": 0,
   "checked_jobs": 54,
-  "verified_jobs": 14,
+  "verified_jobs": 13,
   "total_jobs": 54,
   "coverage_note": "Поиск: Wolt, Welo Data, Bolt, RWS TrainAI, SupportYourApp, TELUS Digital AI, Jobs.ge, Concentrix, COLIBRIX ONE, Pharmbills, TP Georgia, Проверенные объявления. Общие страницы платформ не подтверждают проекты. Ограничения и ошибки — в результатах источников.",
   "schedule_configured": true,
   "scheduled_run_confirmed": true,
   "last_run_event": "schedule",
-  "last_run_id": "52768199823",
-  "last_scheduled_attempt_at": "2026-12-30T14:17:41+00:00",
-  "last_scheduled_completed_at": "2026-12-30T14:18:51+00:00",
-  "last_scheduled_run_id": "52768199823"
+  "last_run_id": "52837943346",
+  "last_scheduled_attempt_at": "2026-12-30T20:54:04+00:00",
+  "last_scheduled_completed_at": "2026-12-30T20:55:07+00:00",
+  "last_scheduled_run_id": "52837943346"
 }
